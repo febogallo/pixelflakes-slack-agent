@@ -29,12 +29,6 @@
     "refused": "Moss no puede ayudar con esta.",
     "storage": "Verdia no puede abrir su almacenamiento aquí. La navegación privada puede bloquearlo. Prueba en una ventana normal."
   },
-  "placeholder": {
-    "title": "Moss todavía está construyendo esta pantalla",
-    "text": "Esta parte de Verdia llega muy pronto.",
-    "home": "Volver a Hoy",
-    "scanIntro": "¿Qué quieres revisar?"
-  },
   "scan": {
     "light": "Medidor de luz",
     "history": "Escaneos recientes",
@@ -64,10 +58,305 @@
         "title": "Medidor de luz",
         "text": "¿Cuánta luz hay aquí?"
       }
+    },
+    "hub": {
+      "intro": "¿Qué quieres comprobar?",
+      "exhaustedTitle": "Has usado tus escaneos gratis",
+      "exhaustedText": "Pásate a Premium para escaneos ilimitados. Es una demo, sin pago."
+    },
+    "quota": {
+      "left_week": "Quedan {{left}} de {{total}} esta semana",
+      "left_day": "Quedan {{left}} de {{total}} hoy",
+      "none": "Ninguno · se renueva {{date}}",
+      "unlimited": "Premium: ilimitado"
+    },
+    "hint": {
+      "identify": "Llena el encuadre con hojas o una flor",
+      "diagnose": "Muestra de cerca la zona afectada",
+      "weed": "Muestra las hojas y la flor",
+      "water": "Muestra la superficie del sustrato y la planta",
+      "toxicity": "Foto de la planta (o escribe su nombre)"
+    },
+    "camera": {
+      "starting": "Iniciando la cámara…",
+      "denied": "El acceso a la cámara está bloqueado. Aun así puedes subir una foto.",
+      "unavailable": "No hay cámara disponible. Sube una foto."
+    },
+    "cameraPreview": "Vista previa de la cámara",
+    "shutter": "Hacer foto",
+    "upload": "Subir foto",
+    "addAngle": "Añadir otro ángulo",
+    "photoCount": "{{n}} de {{max}} fotos",
+    "photos": "Fotos para analizar",
+    "photoN": "Foto {{n}}",
+    "removePhoto": "Quitar la foto {{n}}",
+    "yourPhoto": "Tu foto",
+    "demoPhotoAlt": "Ilustración de una Monstera con las hojas de abajo amarillas y caídas y el sustrato mojado",
+    "whichPlant": "¿Qué planta? (opcional)",
+    "noPlant": "Sin vincular a una planta",
+    "whichPlantHint": "Si vinculas una planta, uso su especie y puedo actualizar su calendario.",
+    "symptoms": "¿Qué has notado? (opcional)",
+    "symptomsPlaceholder": "Hojas amarillas, manchas marrones…",
+    "analyze": "Analizar",
+    "analyzing": "Moss lo está mirando con calma…",
+    "analyzingTips": {
+      "tip1": "Consejo: casi todas las plantas de interior mueren por exceso de cariño (agua), no por falta.",
+      "tip2": "Consejo: limpia el polvo de las hojas para que capten más luz.",
+      "tip3": "Consejo: toca el sustrato con un dedo antes de regar.",
+      "tip4": "Consejo: gira las macetas un cuarto de vuelta cada semana para que crezcan parejas."
+    },
+    "again": "Escanear otra vez",
+    "retake": "Repetir la foto",
+    "confidence": "Confianza",
+    "openPlant": "Abrir {{name}}",
+    "picker": {
+      "empty": "Todavía no tienes plantas."
+    },
+    "status": {
+      "confident": "Seguro",
+      "likely": "Probable",
+      "uncertain": "No estoy seguro",
+      "not_plant": "No es una planta"
+    },
+    "error": {
+      "refused": {
+        "title": "Moss no puede ayudar con esta",
+        "text": "No puedo mirar esta foto. Prueba con otra foto de una planta."
+      },
+      "validation": {
+        "title": "No se pudo leer la foto",
+        "text": "Prueba con otra foto o repítela con mejor luz."
+      },
+      "network": {
+        "title": "Sin conexión",
+        "text": "No he podido contactar con Moss. Revisa tu conexión e inténtalo de nuevo."
+      },
+      "timeout": {
+        "title": "Ha tardado demasiado",
+        "text": "Se agotó el tiempo de espera. Inténtalo de nuevo en un momento."
+      },
+      "rate": {
+        "title": "Más despacio",
+        "text": "Hay demasiadas peticiones ahora mismo. Espera un minuto e inténtalo de nuevo."
+      },
+      "upstream": {
+        "title": "Moss tiene un mal momento",
+        "text": "Algo ha fallado por mi parte. No se ha gastado tu escaneo gratis. Inténtalo de nuevo."
+      }
+    },
+    "notPlant": {
+      "title": "Eso no parece una planta",
+      "text": "Prueba otra vez con la planta llenando el encuadre y buena luz."
+    },
+    "identify": {
+      "confident": "Coincidencia segura",
+      "likely": "Coincidencia probable",
+      "uncertain": "No estoy seguro. Prueba con otra foto",
+      "alternative": "Coincidencia alternativa",
+      "probably": "Probablemente {{name}}",
+      "possible": "Posible coincidencia: {{name}}",
+      "anotherPhoto": "Una foto más cercana de las hojas o la flor ayudaría.",
+      "alternatives": "Otras posibles coincidencias",
+      "alternativesHint": "Toca una para cambiar. Pediré su plan de cuidados.",
+      "care": "Cuidados de un vistazo",
+      "waterEvery_one": "Riega cada {{count}} día",
+      "waterEvery_other": "Riega cada {{count}} días",
+      "difficulty": {
+        "easy": "Fácil",
+        "moderate": "Moderada",
+        "hard": "Exigente"
+      },
+      "loadingCare": "Buscando los cuidados…",
+      "careOnAdd": "Los cuidados se generan cuando la añades.",
+      "demoCare": "Los cuidados se cargan en escaneos reales.",
+      "addToGarden": "Añadir al jardín",
+      "addToWishlist": "Añadir a deseos"
+    },
+    "diagnose": {
+      "overall": "Salud general",
+      "health": {
+        "healthy": "Se ve sana",
+        "minor_issues": "Problemas leves",
+        "sick": "Necesita ayuda",
+        "critical": "Crítica"
+      },
+      "anotherPhoto": "Una segunda foto, más de cerca, ayudaría.",
+      "uncertain": "Son posibilidades, no un diagnóstico seguro. Considera una segunda foto o consultar en un vivero.",
+      "possible": "Posible: {{name}}",
+      "healthyTitle": "Sigue así",
+      "healthyTip1": "Toca el sustrato antes de regar.",
+      "healthyTip2": "Dale luz constante y buena ventilación.",
+      "healthyTip3": "Mira el envés de las hojas de vez en cuando por si hay plagas.",
+      "issues": "Lo que veo",
+      "category": {
+        "fungal": "Hongos",
+        "bacterial": "Bacterias",
+        "viral": "Virus",
+        "pest": "Plagas",
+        "nutrient": "Nutrientes",
+        "watering": "Riego",
+        "light": "Luz",
+        "temperature": "Temperatura",
+        "physical": "Daño físico",
+        "other": "Otro"
+      },
+      "severity": {
+        "low": "Baja",
+        "medium": "Media",
+        "high": "Alta"
+      },
+      "causes": "Causas probables",
+      "plan": "Plan de tratamiento",
+      "today": "Hoy",
+      "inDays_one": "En {{count}} día",
+      "inDays_other": "En {{count}} días",
+      "repeat": "cada {{every}} d, {{times}} veces",
+      "prevention": "Prevención",
+      "expert": "Cuándo consultar a un experto:",
+      "addTreatment": "Añadir tratamiento al calendario",
+      "saveOnly": "Guardar sin plan",
+      "saved": "Guardado en tu historial de escaneos",
+      "started": "Tratamiento añadido a tu calendario",
+      "viewTreatment": "Ver tratamiento",
+      "pickPlant": "¿Qué planta es?"
+    },
+    "weed": {
+      "unknownName": "Planta desconocida",
+      "class": {
+        "weed": "Mala hierba",
+        "wildflower": "Flor silvestre",
+        "cultivated": "Cultivada",
+        "uncertain": "No estoy seguro"
+      },
+      "invasiveness": "Invasividad",
+      "pollinators": "Valor para polinizadores",
+      "level": {
+        "none": "Ninguno",
+        "low": "Bajo",
+        "medium": "Medio",
+        "high": "Alto",
+        "unknown": "Desconocido"
+      },
+      "rec": {
+        "keep": "Déjala",
+        "remove": "Arráncala",
+        "monitor": "Vigílala"
+      }
+    },
+    "water": {
+      "verdict": {
+        "now": "Riega ahora",
+        "soon": "Riega pronto",
+        "not_yet": "Todavía no",
+        "overwatered": "Exceso de riego",
+        "unclear": "No se puede saber"
+      },
+      "moisture": {
+        "dry": "El sustrato parece seco",
+        "slightly_moist": "El sustrato parece algo húmedo",
+        "moist": "El sustrato parece húmedo",
+        "wet": "El sustrato parece mojado",
+        "unknown": "No se ve bien la humedad"
+      },
+      "signs": "Lo que he notado",
+      "checkAgain_one": "Vuelve a comprobar en {{count}} día.",
+      "checkAgain_other": "Vuelve a comprobar en {{count}} días.",
+      "updateSchedule": "Actualizar calendario",
+      "scheduleUpdated": "Calendario actualizado",
+      "updated": "El riego de {{name}} está actualizado.",
+      "noTask": "Esta planta no tiene tarea de riego que actualizar.",
+      "logWatering": "Registrar riego",
+      "linkHint": "La próxima vez elige una planta para actualizar su calendario.",
+      "overwateredNote": "Comprobación de riego: el sustrato estaba demasiado mojado. Riego aplazado."
+    },
+    "tox": {
+      "thisPlant": "Esta planta",
+      "overall": "Riesgo general",
+      "uncertain": "No estoy seguro de qué planta es. Trátala como posiblemente tóxica hasta confirmarlo.",
+      "ifIngested": "Si alguien la ha comido",
+      "emergency": "Contactos de emergencia",
+      "forPets": "Para mascotas",
+      "forPeople": "Para personas",
+      "groups": "Quién corre riesgo",
+      "group": {
+        "cats": "Gatos",
+        "dogs": "Perros",
+        "horses": "Caballos",
+        "birds": "Aves",
+        "small_mammals": "Pequeños mamíferos",
+        "children": "Niños",
+        "adults": "Adultos"
+      },
+      "parts": "Partes tóxicas",
+      "symptoms": "Síntomas",
+      "skin": "Contacto con la piel",
+      "safeAlternatives": "Alternativas más seguras para mascotas",
+      "typeName": "O escribe el nombre de la planta",
+      "typePlaceholder": "Monstera, lirio, aloe…",
+      "typeHint": "Útil cuando no puedes hacer una foto."
+    },
+    "historyEmpty": {
+      "title": "Aún no hay escaneos",
+      "text": "Identifica una planta y aparecerá aquí.",
+      "cta": "Empezar a escanear"
     }
   },
   "moss": {
-    "history": "Chats"
+    "history": "Chats",
+    "newThread": "Nuevo chat",
+    "emptyTitle": "Hola, soy Moss",
+    "emptyText": "Pregúntame lo que quieras sobre tus plantas. Cuéntame qué has hecho y te propondré registrarlo.",
+    "suggest": {
+      "week": "¿Qué necesita cuidados esta semana?",
+      "yellow": "¿Por qué tienen amarillas las hojas?",
+      "pets": "¿Mi jardín es seguro para mascotas?",
+      "watered": "He regado los helechos"
+    },
+    "placeholder": "Escribe a Moss…",
+    "messageLabel": "Mensaje para Moss",
+    "send": "Enviar",
+    "stop": "Parar",
+    "stopped": "Detenido",
+    "typing": "Moss está escribiendo",
+    "log": "Conversación con Moss",
+    "attach": "Adjuntar una foto",
+    "attached": "Foto adjunta",
+    "removePhoto": "Quitar la foto adjunta",
+    "yourPhoto": "Foto que enviaste",
+    "photoPrompt": "¿Qué me puedes decir de esta planta?",
+    "aboutPlant": "Cuéntame sobre {{name}}: ",
+    "error": "Moss perdió el hilo. Inténtalo de nuevo.",
+    "deleteThread": "Borrar el chat {{title}}",
+    "deleteTitle": "¿Borrar este chat?",
+    "deleteText": "La conversación se borra de este dispositivo. Los cuidados que confirmaste se quedan.",
+    "deleteConfirm": "Borrar chat",
+    "deleted": "Chat borrado",
+    "historyEmpty": {
+      "title": "Aún no hay chats",
+      "text": "Empieza uno y lo recordaré aquí."
+    },
+    "proposal": {
+      "label": "Sugerencia de registro de cuidado",
+      "ask": "¿Registrar <b>{{type}}</b> de <b>{{plant}}</b> para <b>{{date}}</b>?",
+      "type": {
+        "water": "riego",
+        "fertilize": "abonado",
+        "mist": "pulverizado",
+        "prune": "poda",
+        "rotate": "giro",
+        "repot": "trasplante",
+        "treatment": "tratamiento"
+      },
+      "today": "hoy",
+      "yesterday": "ayer",
+      "unknownPlant": "una planta desconocida",
+      "confirm": "Confirmar",
+      "decline": "Ahora no",
+      "logged": "Registrado ✓",
+      "dismissed": "Descartado",
+      "loggedToast": "Cuidado registrado",
+      "plantMissing": "Planta no encontrada"
+    }
   },
   "profile": {
     "wishlist": "Lista de deseos",
@@ -682,5 +971,135 @@
       "title": "Primera charla con Moss",
       "body": "Pregúntame lo que quieras, cuando quieras."
     }
+  },
+  "lightMeter": {
+    "instructions": "Apunta la cámara trasera hacia la ventana desde donde están las hojas de la planta, a mediodía.",
+    "starting": "Iniciando el medidor de luz…",
+    "denied": {
+      "title": "El acceso a la cámara está bloqueado",
+      "text": "Permite la cámara en los ajustes del navegador o elige el brillo tú mismo abajo."
+    },
+    "unsupported": {
+      "title": "Aquí no hay cámara ni sensor de luz",
+      "text": "Este dispositivo no puede medir la luz. Elige el brillo tú mismo abajo."
+    },
+    "failed": {
+      "title": "No se pudo iniciar la cámara",
+      "text": "Algo ha fallado. Elige el brillo tú mismo abajo o inténtalo más tarde."
+    },
+    "manualTitle": "¿Cuánta luz hay?",
+    "sourceCamera": "Estimación con la cámara",
+    "sourceSensor": "Sensor de luz",
+    "sourceManual": "Elegido por ti",
+    "held": "fijada",
+    "hold": "Fijar",
+    "resume": "Reanudar",
+    "calibrate": "Calibrar",
+    "calibrateText": "Las cámaras del móvil ajustan la exposición solas, así que las lecturas son estimaciones. Si marca demasiado oscuro o claro frente a un sitio que conoces, ajústalo aquí.",
+    "note": "Las cámaras del móvil ajustan la exposición solas, así que es una estimación (±1 nivel). Para mejores resultados, mide a mediodía y compara con un punto luminoso conocido. Usa Calibrar para ajustar las lecturas.",
+    "under": "menos de {{max}} lux",
+    "between": "de {{min}} a {{max}} lux",
+    "over": "más de {{min}} lux",
+    "short": {
+      "low": "Baja",
+      "medium": "Media",
+      "bright_indirect": "Brillante",
+      "direct": "Sol"
+    },
+    "advice": {
+      "low": "Bien para helechos, sansevierias y potos. A la mayoría de plantas con flor les costará.",
+      "medium": "Vale para muchas plantas de hoja. Acerca a la ventana las que aman la luz.",
+      "bright_indirect": "El punto ideal para monstera, calatea y la mayoría de plantas de interior.",
+      "direct": "Genial para cactus, suculentas y aromáticas. Las hojas delicadas pueden quemarse."
+    },
+    "save": "Guardar lectura",
+    "saveToPlant": "Guardar en una planta",
+    "saveToGarden": "Guardar en un jardín",
+    "savedPlant": "Luz guardada para {{name}}",
+    "savedGarden": "Luz guardada para {{name}}",
+    "suitability": "Tus plantas aquí",
+    "noPlants": "Añade una planta para ver cómo le iría con esta luz."
+  },
+  "demo": {
+    "ribbon": "Demo",
+    "intro": "Ejemplo con una Monstera enferma",
+    "view": "Vista del ejemplo",
+    "add": "Añadir este ejemplo a mi jardín",
+    "added": "Planta de ejemplo añadida. Echa un vistazo a su tratamiento.",
+    "openAdded": "Abrir la planta de ejemplo",
+    "scanOwn": "Escanear mi propia planta",
+    "nickname": "Monstera de ejemplo"
+  },
+  "search": {
+    "label": "Buscar plantas, consejos y problemas",
+    "placeholder": "Buscar plantas, consejos, enfermedades…",
+    "clear": "Borrar búsqueda",
+    "hint": "Prueba \"poca luz\", \"poto\" o \"podredumbre de raíz\".",
+    "recent": "Búsquedas recientes",
+    "clearRecent": "Borrar",
+    "inGarden": "En tu jardín",
+    "explore": "Explorar",
+    "error": "No se pudieron cargar los resultados ahora mismo.",
+    "nothingTitle": "No se ha encontrado nada",
+    "nothingText": "Prueba otra palabra o revisa la ortografía.",
+    "kind": {
+      "species": "Planta",
+      "care_tip": "Consejo",
+      "disease": "Problema"
+    },
+    "addToGarden": "Añadir al jardín",
+    "checkToxicity": "Comprobar toxicidad"
+  },
+  "wishlist": {
+    "add": "Añadir a deseos",
+    "name": "Nombre de la planta",
+    "note": "Nota (opcional)",
+    "priority": "Prioridad",
+    "priorityFor": "Prioridad de {{name}}",
+    "p": {
+      "low": "Baja",
+      "medium": "Media",
+      "high": "Alta"
+    },
+    "added": "{{name}} añadida a tu lista de deseos",
+    "exists": "{{name}} ya está en tu lista de deseos",
+    "removed": "{{name}} eliminada",
+    "undo": "Deshacer",
+    "remove": "Quitar {{name}}",
+    "gotIt": "¡La tengo!",
+    "difficulty": "Cuidados: {{level}}",
+    "emptyTitle": "Tu lista de deseos está vacía",
+    "emptyText": "Guarda las plantas que te encantaría tener. Planearé sus cuidados cuando las lleves a casa.",
+    "searchCta": "Buscar plantas"
+  },
+  "memories": {
+    "kind": {
+      "milestone": "Hito",
+      "chapter": "Capítulo"
+    },
+    "newChapter": "Nuevo capítulo",
+    "emptyTitle": "Aún no hay recuerdos",
+    "emptyText": "Tu primer recuerdo aparece cuando añades una planta.",
+    "titleLabel": "Título",
+    "titleError": "Ponle un título al capítulo.",
+    "bodyLabel": "¿Qué pasó?",
+    "dateLabel": "Fecha",
+    "photosLabel": "Fotos (hasta 6)",
+    "photoN": "Foto {{n}}",
+    "noPhotos": "Aún no hay fotos. Añade primero una foto de una planta.",
+    "created": "Capítulo guardado",
+    "notFound": "No encuentro ese recuerdo",
+    "back": "Volver a recuerdos",
+    "coverAlt": "Foto de portada de {{title}}",
+    "share": "Compartir tarjeta",
+    "preparing": "Preparando…",
+    "shared": "Tarjeta compartida",
+    "downloaded": "Tarjeta descargada",
+    "shareError": "No se pudo crear la tarjeta. Inténtalo de nuevo.",
+    "lastShared": "Compartida por última vez el {{date}}",
+    "delete": "Borrar recuerdo",
+    "deleteTitle": "¿Borrar este recuerdo?",
+    "deleteText": "El recuerdo desaparece. Tus plantas y fotos se quedan.",
+    "deleted": "Recuerdo borrado"
   }
 }

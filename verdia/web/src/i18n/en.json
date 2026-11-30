@@ -29,12 +29,6 @@
     "refused": "Moss can't help with this one.",
     "storage": "Verdia can't open its storage here. Private browsing can block it. Try a normal window."
   },
-  "placeholder": {
-    "title": "Moss is still building this one",
-    "text": "This part of Verdia is coming very soon.",
-    "home": "Back to Today",
-    "scanIntro": "What would you like to check?"
-  },
   "scan": {
     "light": "Light meter",
     "history": "Recent scans",
@@ -64,10 +58,305 @@
         "title": "Light meter",
         "text": "How bright is it here?"
       }
+    },
+    "hub": {
+      "intro": "What would you like to check?",
+      "exhaustedTitle": "You've used your free scans",
+      "exhaustedText": "Go Premium for unlimited scans. It's a demo, no payment."
+    },
+    "quota": {
+      "left_week": "{{left}} of {{total}} left this week",
+      "left_day": "{{left}} of {{total}} left today",
+      "none": "None left · resets {{date}}",
+      "unlimited": "Premium: unlimited"
+    },
+    "hint": {
+      "identify": "Fill the frame with leaves or a flower",
+      "diagnose": "Show the affected area up close",
+      "weed": "Show the leaves and flower",
+      "water": "Show the soil surface and the plant",
+      "toxicity": "Photo of the plant (or type its name)"
+    },
+    "camera": {
+      "starting": "Starting the camera…",
+      "denied": "Camera access is blocked. You can still upload a photo.",
+      "unavailable": "No camera available here. Upload a photo instead."
+    },
+    "cameraPreview": "Live camera preview",
+    "shutter": "Take photo",
+    "upload": "Upload photo",
+    "addAngle": "Add another angle",
+    "photoCount": "{{n}} of {{max}} photos",
+    "photos": "Photos to analyze",
+    "photoN": "Photo {{n}}",
+    "removePhoto": "Remove photo {{n}}",
+    "yourPhoto": "Your photo",
+    "demoPhotoAlt": "Illustration of a Monstera with yellowing, drooping lower leaves and wet soil",
+    "whichPlant": "Which plant? (optional)",
+    "noPlant": "Not linked to a plant",
+    "whichPlantHint": "Linking a plant lets me use its species and update its schedule.",
+    "symptoms": "What have you noticed? (optional)",
+    "symptomsPlaceholder": "Yellow leaves, brown spots…",
+    "analyze": "Analyze",
+    "analyzing": "Moss is taking a good look…",
+    "analyzingTips": {
+      "tip1": "Tip: most houseplants die from too much love (water), not too little.",
+      "tip2": "Tip: wipe dusty leaves so they can soak up more light.",
+      "tip3": "Tip: check the soil with a finger before you water.",
+      "tip4": "Tip: rotate pots a quarter turn each week for even growth."
+    },
+    "again": "Scan again",
+    "retake": "Retake photo",
+    "confidence": "Confidence",
+    "openPlant": "Open {{name}}",
+    "picker": {
+      "empty": "You don't have any plants yet."
+    },
+    "status": {
+      "confident": "Confident",
+      "likely": "Likely",
+      "uncertain": "Not sure",
+      "not_plant": "Not a plant"
+    },
+    "error": {
+      "refused": {
+        "title": "Moss can't help with this one",
+        "text": "I can't look at this photo. Try another plant photo."
+      },
+      "validation": {
+        "title": "Photo couldn't be read",
+        "text": "Try a different photo, or retake it in better light."
+      },
+      "network": {
+        "title": "No connection",
+        "text": "I couldn't reach Moss. Check your connection and try again."
+      },
+      "timeout": {
+        "title": "That took too long",
+        "text": "The request timed out. Try again in a moment."
+      },
+      "rate": {
+        "title": "Slow down a little",
+        "text": "Too many requests right now. Wait a minute and try again."
+      },
+      "upstream": {
+        "title": "Moss is having a moment",
+        "text": "Something went wrong on my side. Your free scan wasn't used. Try again."
+      }
+    },
+    "notPlant": {
+      "title": "That doesn't look like a plant",
+      "text": "Try again with the plant filling the frame, in good light."
+    },
+    "identify": {
+      "confident": "Confident match",
+      "likely": "Likely match",
+      "uncertain": "Not sure. Try another photo",
+      "alternative": "Alternative match",
+      "probably": "Probably {{name}}",
+      "possible": "Possible match: {{name}}",
+      "anotherPhoto": "A closer photo of the leaves or flower would help.",
+      "alternatives": "Other possible matches",
+      "alternativesHint": "Tap one to swap. I'll fetch its care plan.",
+      "care": "Care at a glance",
+      "waterEvery_one": "Water every {{count}} day",
+      "waterEvery_other": "Water every {{count}} days",
+      "difficulty": {
+        "easy": "Easy",
+        "moderate": "Moderate",
+        "hard": "Challenging"
+      },
+      "loadingCare": "Fetching care details…",
+      "careOnAdd": "Care details will be generated when you add it.",
+      "demoCare": "Care details load for real scans.",
+      "addToGarden": "Add to garden",
+      "addToWishlist": "Add to wishlist"
+    },
+    "diagnose": {
+      "overall": "Overall health",
+      "health": {
+        "healthy": "Looks healthy",
+        "minor_issues": "Minor issues",
+        "sick": "Needs help",
+        "critical": "Critical"
+      },
+      "anotherPhoto": "A second, closer photo would help.",
+      "uncertain": "These are possibilities, not a certain diagnosis. Consider a second photo or a local nursery.",
+      "possible": "Possible: {{name}}",
+      "healthyTitle": "Keep it up",
+      "healthyTip1": "Check the soil before watering.",
+      "healthyTip2": "Give it steady light and good airflow.",
+      "healthyTip3": "Look under the leaves now and then for pests.",
+      "issues": "What I see",
+      "category": {
+        "fungal": "Fungal",
+        "bacterial": "Bacterial",
+        "viral": "Viral",
+        "pest": "Pests",
+        "nutrient": "Nutrients",
+        "watering": "Watering",
+        "light": "Light",
+        "temperature": "Temperature",
+        "physical": "Physical damage",
+        "other": "Other"
+      },
+      "severity": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      },
+      "causes": "Likely causes",
+      "plan": "Treatment plan",
+      "today": "Today",
+      "inDays_one": "In {{count}} day",
+      "inDays_other": "In {{count}} days",
+      "repeat": "every {{every}} d, {{times}} times",
+      "prevention": "Prevention",
+      "expert": "When to ask an expert:",
+      "addTreatment": "Add treatment to schedule",
+      "saveOnly": "Save without plan",
+      "saved": "Saved to your scan history",
+      "started": "Treatment added to your schedule",
+      "viewTreatment": "View treatment",
+      "pickPlant": "Which plant is this?"
+    },
+    "weed": {
+      "unknownName": "Unknown plant",
+      "class": {
+        "weed": "Weed",
+        "wildflower": "Wildflower",
+        "cultivated": "Cultivated",
+        "uncertain": "Not sure"
+      },
+      "invasiveness": "Invasiveness",
+      "pollinators": "Pollinator value",
+      "level": {
+        "none": "None",
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High",
+        "unknown": "Unknown"
+      },
+      "rec": {
+        "keep": "Keep it",
+        "remove": "Pull it",
+        "monitor": "Keep an eye on it"
+      }
+    },
+    "water": {
+      "verdict": {
+        "now": "Water now",
+        "soon": "Water soon",
+        "not_yet": "Not yet",
+        "overwatered": "Overwatered",
+        "unclear": "Can't tell"
+      },
+      "moisture": {
+        "dry": "Soil looks dry",
+        "slightly_moist": "Soil looks slightly moist",
+        "moist": "Soil looks moist",
+        "wet": "Soil looks wet",
+        "unknown": "Soil moisture unclear"
+      },
+      "signs": "What I noticed",
+      "checkAgain_one": "Check again in {{count}} day.",
+      "checkAgain_other": "Check again in {{count}} days.",
+      "updateSchedule": "Update schedule",
+      "scheduleUpdated": "Schedule updated",
+      "updated": "{{name}}'s watering schedule is updated.",
+      "noTask": "This plant has no watering task to update.",
+      "logWatering": "Log watering",
+      "linkHint": "Pick a plant next time to update its schedule.",
+      "overwateredNote": "Water check: soil looked too wet. Watering postponed."
+    },
+    "tox": {
+      "thisPlant": "This plant",
+      "overall": "Overall risk",
+      "uncertain": "Not sure which plant this is. Treat it as potentially toxic until confirmed.",
+      "ifIngested": "If someone ate it",
+      "emergency": "Emergency contacts",
+      "forPets": "For pets",
+      "forPeople": "For people",
+      "groups": "Who's at risk",
+      "group": {
+        "cats": "Cats",
+        "dogs": "Dogs",
+        "horses": "Horses",
+        "birds": "Birds",
+        "small_mammals": "Small mammals",
+        "children": "Children",
+        "adults": "Adults"
+      },
+      "parts": "Toxic parts",
+      "symptoms": "Symptoms",
+      "skin": "Skin contact",
+      "safeAlternatives": "Pet-safer alternatives",
+      "typeName": "Or type the plant's name",
+      "typePlaceholder": "Monstera, lily, aloe…",
+      "typeHint": "Handy when you can't take a photo."
+    },
+    "historyEmpty": {
+      "title": "No scans yet",
+      "text": "Identify a plant and it shows up here.",
+      "cta": "Start scanning"
     }
   },
   "moss": {
-    "history": "Chats"
+    "history": "Chats",
+    "newThread": "New chat",
+    "emptyTitle": "Hi, I'm Moss",
+    "emptyText": "Ask me anything about your plants. Tell me what you did and I'll offer to log it.",
+    "suggest": {
+      "week": "What needs care this week?",
+      "yellow": "Why are my leaves yellow?",
+      "pets": "Is my garden pet-safe?",
+      "watered": "I watered the ferns"
+    },
+    "placeholder": "Message Moss…",
+    "messageLabel": "Message to Moss",
+    "send": "Send",
+    "stop": "Stop",
+    "stopped": "Stopped",
+    "typing": "Moss is typing",
+    "log": "Conversation with Moss",
+    "attach": "Attach a photo",
+    "attached": "Attached photo",
+    "removePhoto": "Remove attached photo",
+    "yourPhoto": "Photo you sent",
+    "photoPrompt": "What can you tell me about this plant?",
+    "aboutPlant": "Tell me about {{name}}: ",
+    "error": "Moss lost the thread. Try again.",
+    "deleteThread": "Delete chat {{title}}",
+    "deleteTitle": "Delete this chat?",
+    "deleteText": "The conversation is erased from this device. Care logs you confirmed stay.",
+    "deleteConfirm": "Delete chat",
+    "deleted": "Chat deleted",
+    "historyEmpty": {
+      "title": "No chats yet",
+      "text": "Start one and I'll remember it here."
+    },
+    "proposal": {
+      "label": "Care log suggestion",
+      "ask": "Log <b>{{type}}</b> for <b>{{plant}}</b> on <b>{{date}}</b>?",
+      "type": {
+        "water": "watering",
+        "fertilize": "fertilizing",
+        "mist": "misting",
+        "prune": "pruning",
+        "rotate": "rotating",
+        "repot": "repotting",
+        "treatment": "treatment"
+      },
+      "today": "today",
+      "yesterday": "yesterday",
+      "unknownPlant": "an unknown plant",
+      "confirm": "Confirm",
+      "decline": "Not now",
+      "logged": "Logged ✓",
+      "dismissed": "Dismissed",
+      "loggedToast": "Care logged",
+      "plantMissing": "Plant not found"
+    }
   },
   "profile": {
     "wishlist": "Wishlist",
@@ -682,5 +971,135 @@
       "title": "First chat with Moss",
       "body": "Ask me anything, any time."
     }
+  },
+  "lightMeter": {
+    "instructions": "Point the back camera toward the window from where the plant's leaves are, at midday.",
+    "starting": "Starting the light meter…",
+    "denied": {
+      "title": "Camera access is blocked",
+      "text": "Allow the camera in your browser settings, or pick the brightness yourself below."
+    },
+    "unsupported": {
+      "title": "No camera or light sensor here",
+      "text": "This device can't measure light. Pick the brightness yourself below."
+    },
+    "failed": {
+      "title": "Couldn't start the camera",
+      "text": "Something went wrong. Pick the brightness yourself below, or try again later."
+    },
+    "manualTitle": "How bright is it?",
+    "sourceCamera": "Camera estimate",
+    "sourceSensor": "Light sensor",
+    "sourceManual": "Picked by you",
+    "held": "held",
+    "hold": "Hold",
+    "resume": "Resume",
+    "calibrate": "Calibrate",
+    "calibrateText": "Phone cameras auto-adjust exposure, so readings are estimates. If it reads too dark or too bright compared with a spot you know, nudge it here.",
+    "note": "Phone cameras auto-adjust exposure, so this is an estimate (±1 band). For best results, measure at midday and compare with a known bright spot. Use Calibrate to nudge readings.",
+    "under": "under {{max}} lux",
+    "between": "{{min}} to {{max}} lux",
+    "over": "over {{min}} lux",
+    "short": {
+      "low": "Low",
+      "medium": "Medium",
+      "bright_indirect": "Bright",
+      "direct": "Sun"
+    },
+    "advice": {
+      "low": "Good for ferns, snake plants and pothos. Most flowering plants will struggle here.",
+      "medium": "Fine for many foliage plants. Move light-lovers closer to the window.",
+      "bright_indirect": "The sweet spot for monstera, calathea and most houseplants.",
+      "direct": "Great for cacti, succulents and herbs. Delicate leaves may scorch."
+    },
+    "save": "Save reading",
+    "saveToPlant": "Save to a plant",
+    "saveToGarden": "Save to a garden",
+    "savedPlant": "Light saved for {{name}}",
+    "savedGarden": "Light saved for {{name}}",
+    "suitability": "Your plants here",
+    "noPlants": "Add a plant to see how it would do in this light."
+  },
+  "demo": {
+    "ribbon": "Demo",
+    "intro": "Example with a sick Monstera",
+    "view": "Example view",
+    "add": "Add this example to my garden",
+    "added": "Example plant added. Have a look at its treatment.",
+    "openAdded": "Open the example plant",
+    "scanOwn": "Scan my own plant",
+    "nickname": "Example Monstera"
+  },
+  "search": {
+    "label": "Search plants, care tips and problems",
+    "placeholder": "Search plants, tips, diseases…",
+    "clear": "Clear search",
+    "hint": "Try \"low light\", \"pothos\" or \"root rot\".",
+    "recent": "Recent searches",
+    "clearRecent": "Clear",
+    "inGarden": "In your garden",
+    "explore": "Explore",
+    "error": "Couldn't load results right now.",
+    "nothingTitle": "Nothing found",
+    "nothingText": "Try another word, or check the spelling.",
+    "kind": {
+      "species": "Plant",
+      "care_tip": "Care tip",
+      "disease": "Problem"
+    },
+    "addToGarden": "Add to garden",
+    "checkToxicity": "Check toxicity"
+  },
+  "wishlist": {
+    "add": "Add to wishlist",
+    "name": "Plant name",
+    "note": "Note (optional)",
+    "priority": "Priority",
+    "priorityFor": "Priority for {{name}}",
+    "p": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "added": "{{name}} added to your wishlist",
+    "exists": "{{name}} is already on your wishlist",
+    "removed": "{{name}} removed",
+    "undo": "Undo",
+    "remove": "Remove {{name}}",
+    "gotIt": "I got it!",
+    "difficulty": "Care: {{level}}",
+    "emptyTitle": "Your wishlist is empty",
+    "emptyText": "Save plants you'd love to own. I'll plan their care when you bring them home.",
+    "searchCta": "Search plants"
+  },
+  "memories": {
+    "kind": {
+      "milestone": "Milestone",
+      "chapter": "Chapter"
+    },
+    "newChapter": "New chapter",
+    "emptyTitle": "No memories yet",
+    "emptyText": "Your first memory appears when you add a plant.",
+    "titleLabel": "Title",
+    "titleError": "Give your chapter a title.",
+    "bodyLabel": "What happened?",
+    "dateLabel": "Date",
+    "photosLabel": "Photos (up to 6)",
+    "photoN": "Photo {{n}}",
+    "noPhotos": "No photos yet. Add a plant photo first.",
+    "created": "Chapter saved",
+    "notFound": "Can't find that memory",
+    "back": "Back to memories",
+    "coverAlt": "Cover photo for {{title}}",
+    "share": "Share card",
+    "preparing": "Preparing…",
+    "shared": "Card shared",
+    "downloaded": "Card downloaded",
+    "shareError": "Couldn't make the card. Try again.",
+    "lastShared": "Last shared {{date}}",
+    "delete": "Delete memory",
+    "deleteTitle": "Delete this memory?",
+    "deleteText": "The memory goes away. Your plants and photos stay.",
+    "deleted": "Memory deleted"
   }
 }

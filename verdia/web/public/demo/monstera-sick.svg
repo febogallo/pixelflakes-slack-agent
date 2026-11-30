@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Illustration of a Monstera with yellowing, drooping lower leaves in a pot with wet soil">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef0e3"/><stop offset="1" stop-color="#dfe5d3"/></linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f8a4a"/><stop offset="1" stop-color="#2d6a45"/></linearGradient>
+    <linearGradient id="sick" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9c24a"/><stop offset="1" stop-color="#a98d2c"/></linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d98a5c"/><stop offset="1" stop-color="#b9683f"/></linearGradient>
+    <g id="holes"><ellipse cx="0" cy="0" rx="10" ry="18"/></g>
+  </defs>
+  <rect width="800" height="1000" fill="url(#wall)"/>
+  <rect y="820" width="800" height="180" fill="#c9b79b"/>
+  <ellipse cx="400" cy="905" rx="190" ry="26" fill="#000" opacity=".14"/>
+  <!-- stems -->
+  <g stroke="#3f7a48" stroke-width="14" stroke-linecap="round" fill="none">
+    <path d="M400 700 C400 560 380 430 330 330"/>
+    <path d="M400 700 C410 580 470 470 560 390"/>
+    <path d="M400 700 C390 640 300 600 215 600" stroke="#8a8a3a"/>
+    <path d="M400 700 C420 650 520 640 600 650" stroke="#8a8a3a"/>
+  </g>
+  <!-- healthy upper leaves -->
+  <g fill="url(#leaf)">
+    <path d="M330 330 C230 320 160 230 190 130 C300 120 380 210 330 330Z"/>
+    <path d="M560 390 C650 380 720 300 690 200 C590 200 520 290 560 390Z"/>
+  </g>
+  <g stroke="#a9d39a" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M330 330 C290 270 250 210 200 140"/><path d="M560 390 C610 330 650 270 685 205"/>
+  </g>
+  <!-- cuts -->
+  <g fill="#eef0e3">
+    <path d="M246 245 l-34 -8 l30 -14z"/><path d="M280 290 l-40 4 l34 -20z"/>
+    <path d="M626 300 l34 -10 l-26 -16z"/><path d="M596 345 l40 0 l-30 -18z"/>
+  </g>
+  <!-- yellowing, drooping lower leaves -->
+  <g fill="url(#sick)">
+    <path d="M215 600 C130 600 80 680 100 770 C190 790 260 700 215 600Z"/>
+    <path d="M600 650 C690 640 740 710 720 800 C630 815 560 740 600 650Z"/>
+  </g>
+  <g fill="#7b5a1f" opacity=".75">
+    <circle cx="150" cy="690" r="14"/><circle cx="185" cy="730" r="9"/><circle cx="670" cy="725" r="13"/><circle cx="640" cy="765" r="8"/>
+  </g>
+  <g stroke="#f1e7a6" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M215 600 C180 650 140 710 105 765"/><path d="M600 650 C640 700 680 750 715 795"/>
+  </g>
+  <!-- pot -->
+  <path d="M290 760 H510 L488 900 Q485 915 470 915 H330 Q315 915 312 900Z" fill="url(#pot)"/>
+  <rect x="280" y="745" width="240" height="34" rx="12" fill="#c9764b"/>
+  <ellipse cx="400" cy="748" rx="110" ry="14" fill="#3b2a20"/>
+  <ellipse cx="370" cy="746" rx="34" ry="5" fill="#59473a" opacity=".6"/>
+  <!-- saucer with standing water -->
+  <ellipse cx="400" cy="918" rx="150" ry="20" fill="#bfa27e"/>
+  <ellipse cx="400" cy="914" rx="128" ry="12" fill="#9fc6d6" opacity=".85"/>
+</svg>

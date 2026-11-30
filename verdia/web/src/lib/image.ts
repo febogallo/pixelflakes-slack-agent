@@ -46,7 +46,7 @@ function toBlob(canvas: HTMLCanvasElement, quality: number): Promise<Blob> {
   );
 }
 
-function blobToBase64(blob: Blob): Promise<string> {
+export function blobToBase64(blob: Blob): Promise<string> {
   return new Promise((resolve, reject) => {
     const fr = new FileReader();
     fr.onload = () => {

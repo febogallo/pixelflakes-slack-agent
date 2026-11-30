@@ -8,6 +8,8 @@ import { PhotoImg } from "../../components/PhotoImg";
 import { listGardens } from "../../db/repos/gardens";
 import { getPlant } from "../../db/repos/plants";
 import { getScan } from "../../db/repos/scans";
+import { deleteWishlist } from "../../db/repos/wishlist";
+import { getDb } from "../../db/db";
 import { savePhoto } from "../../db/repos/photos";
 import * as api from "../../api/endpoints";
 import { ApiClientError } from "../../api/client";
@@ -67,6 +69,7 @@ export default function PlantForm() {
   const [planSummary, setPlanSummary] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
+  const autoPlan = useRef(false);
   const cameraRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -124,11 +127,36 @@ export default function PlantForm() {
             setSource(scan.isDemo ? "manual" : "identify");
             setScanId(scan.id);
             if (scan.photoIds[0]) setCoverPhotoId(scan.photoIds[0]);
+            // an alternative was picked on the result screen: its care plan is re-requested below
+            const altIdx = qs.get("alt");
+            const alt = altIdx != null ? r.alternatives[Number(altIdx)] : undefined;
+            if (alt) {
+              setCommonName(alt.commonName);
+              setScientificName(alt.scientificName);
+              setFamily(null);
+              setNickname(alt.commonName);
+              setCareProfile(DEFAULT_CARE_PROFILE);
+              setProfileSource("default");
+              setToxicity(null);
+              setFunFact(null);
+              autoPlan.current = true;
+            }
           }
         } else if (species) {
           setCommonName(species);
           setNickname(species);
           setSource(qs.get("from") === "wishlist" ? "wishlist" : "search");
+          const wid = qs.get("wishlistId");
+          const w = wid ? await (await getDb()).get("wishlist", wid) : undefined;
+          if (w) {
+            setScientificName(w.scientificName);
+            if (w.careProfile) {
+              setCareProfile(w.careProfile);
+              setProfileSource(w.source === "identify" ? "identify" : "care_plan");
+            }
+            setToxicity(w.toxicity);
+            if (w.photoId) setCoverPhotoId(w.photoId);
+          }
         }
       }
       setLoading(false);
@@ -180,6 +208,14 @@ export default function PlantForm() {
     }
   };
 
+  useEffect(() => {
+    if (!loading && autoPlan.current && online) {
+      autoPlan.current = false;
+      void generatePlan();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [loading]);
+
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     const errs: typeof errors = {};
@@ -217,6 +253,8 @@ export default function PlantForm() {
         navigate(`/plant/${existing.id}`, { replace: true });
       } else {
         const p = await createPlant({ ...base, source, scanId }, lastWatered);
+        const wid = qs.get("wishlistId");
+        if (wid) await deleteWishlist(wid).catch(() => undefined);
         toast(t("plant.added", { name: p.nickname }));
         navigate(`/plant/${p.id}`, { replace: true });
       }

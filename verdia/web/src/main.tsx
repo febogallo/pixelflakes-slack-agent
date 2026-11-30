@@ -4,6 +4,7 @@ import "./styles/tokens.css";
 import "./styles/global.css";
 import "./styles/components.css";
 import "./styles/screens.css";
+import "./styles/scan.css";
 import { initI18n } from "./i18n";
 import { App } from "./App";
 

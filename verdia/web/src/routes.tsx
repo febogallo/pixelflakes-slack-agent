@@ -19,7 +19,17 @@ const Profile = lazy(() => import("./screens/profile/Profile"));
 const Settings = lazy(() => import("./screens/profile/Settings"));
 const NotFound = lazy(() => import("./screens/profile/NotFound"));
 const Paywall = lazy(() => import("./screens/premium/Paywall"));
-const Placeholder = lazy(() => import("./screens/misc/Placeholder"));
+const ScanHub = lazy(() => import("./screens/scan/ScanHub"));
+const ScanFlow = lazy(() => import("./screens/scan/ScanFlow"));
+const LightMeter = lazy(() => import("./screens/scan/LightMeter"));
+const ScanHistory = lazy(() => import("./screens/scan/ScanHistory"));
+const Demo = lazy(() => import("./screens/demo/Demo"));
+const MossChat = lazy(() => import("./screens/moss/MossChat"));
+const ChatHistory = lazy(() => import("./screens/moss/ChatHistory"));
+const Search = lazy(() => import("./screens/search/Search"));
+const Wishlist = lazy(() => import("./screens/wishlist/Wishlist"));
+const Memories = lazy(() => import("./screens/memories/Memories"));
+const MemoryDetail = lazy(() => import("./screens/memories/MemoryDetail"));
 
 /** Routes where the tab bar is hidden (SPEC 2.1): onboarding, capture, paywall. */
 function hidesTabBar(path: string): boolean {
@@ -96,19 +106,18 @@ export function AppRoutes() {
         <Route path="/plant/:plantId" element={<PlantDetail />} />
         <Route path="/plant/:plantId/edit" element={<PlantForm />} />
         <Route path="/plant/:plantId/journal/new" element={<JournalEntryForm />} />
-        {/* T4 screens: routed placeholders */}
-        <Route path="/scan" element={<Placeholder kind="scanHub" />} />
-        <Route path="/scan/light" element={<Placeholder kind="light" />} />
-        <Route path="/scan/history" element={<Placeholder kind="scanHistory" />} />
-        <Route path="/scan/:mode" element={<Placeholder kind="scanFlow" />} />
-        <Route path="/demo" element={<Placeholder kind="demo" />} />
-        <Route path="/moss" element={<Placeholder kind="moss" />} />
-        <Route path="/moss/history" element={<Placeholder kind="mossHistory" />} />
-        <Route path="/moss/:threadId" element={<Placeholder kind="moss" />} />
-        <Route path="/search" element={<Placeholder kind="search" />} />
-        <Route path="/wishlist" element={<Placeholder kind="wishlist" />} />
-        <Route path="/memories" element={<Placeholder kind="memories" />} />
-        <Route path="/memories/:memoryId" element={<Placeholder kind="memories" />} />
+        <Route path="/scan" element={<ScanHub />} />
+        <Route path="/scan/light" element={<LightMeter />} />
+        <Route path="/scan/history" element={<ScanHistory />} />
+        <Route path="/scan/:mode" element={<ScanFlow />} />
+        <Route path="/demo" element={<Demo />} />
+        <Route path="/moss" element={<MossChat />} />
+        <Route path="/moss/history" element={<ChatHistory />} />
+        <Route path="/moss/:threadId" element={<MossChat />} />
+        <Route path="/search" element={<Search />} />
+        <Route path="/wishlist" element={<Wishlist />} />
+        <Route path="/memories" element={<Memories />} />
+        <Route path="/memories/:memoryId" element={<MemoryDetail />} />
         <Route path="/premium" element={<Paywall />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/settings" element={<Settings />} />
