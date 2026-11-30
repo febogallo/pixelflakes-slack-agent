@@ -16,9 +16,23 @@ export function CelebrationProvider({ children }: { children: ReactNode }) {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const okRef = useRef<HTMLButtonElement>(null);
+  const returnFocus = useRef<HTMLElement | null>(null);
   const celebrate = useCallback((e: MilestoneEvent) => setQueue((q) => [...q, e]), []);
   useEffect(() => onMilestone(celebrate), [celebrate]);
   const current = queue[0];
+  const open = Boolean(current);
+  useEffect(() => {
+    if (!open) return;
+    // Remember what the user was looking at (e.g. a fresh diagnose result) so closing the overlay returns there.
+    const active = document.activeElement;
+    returnFocus.current = active instanceof HTMLElement && active !== document.body ? active : null;
+    okRef.current?.focus();
+    return () => {
+      const el = returnFocus.current;
+      returnFocus.current = null;
+      if (el && el.isConnected) el.focus({ preventScroll: true });
+    };
+  }, [open]);
   useEffect(() => {
     if (current) okRef.current?.focus();
   }, [current]);

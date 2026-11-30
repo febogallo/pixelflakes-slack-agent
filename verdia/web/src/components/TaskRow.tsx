@@ -58,9 +58,10 @@ export function TaskRow({
       if (res.treatmentCompleted) toast(t("care.treatmentFinished"));
       void checkMilestones();
     } catch {
-      setLeaving(false);
       toast(t("errors.generic"));
     } finally {
+      // Rows that stay mounted (plant Care tab, "Coming up") must become visible again with the new due date.
+      setLeaving(false);
       setBusy(false);
     }
   };

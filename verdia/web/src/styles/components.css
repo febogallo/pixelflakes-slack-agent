@@ -7,6 +7,8 @@
   background: var(--bg);
   display: flex;
   flex-direction: column;
+  /* Animated rows (e.g. a task sliding out) must never widen the layout viewport on mobile. */
+  overflow-x: clip;
 }
 @media (min-width: 600px) {
   body {
@@ -586,10 +588,12 @@ textarea.input {
 
 /* ---------- Toasts ---------- */
 .toasts {
+  /* Sits above the tab bar and the raised Scan orb (which pokes ~30px above it), inside the safe area.
+     The host never takes pointer events; only an individual toast (it may carry an action) does. */
   position: fixed;
-  left: 0;
-  right: 0;
-  bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 14px);
+  left: var(--safe-left);
+  right: var(--safe-right);
+  bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 36px);
   z-index: 90;
   display: flex;
   flex-direction: column;

@@ -188,3 +188,4 @@ select.input { appearance: auto; }
 .photopick__btn img, .photopick li img, .photopick .photo-ph { width: 100%; height: 100%; object-fit: cover; }
 .photopick li { aspect-ratio: 1; border-radius: 14px; overflow: hidden; }
 .photopick__tick { position: absolute; right: 4px; bottom: 4px; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; }
+.scan-result:focus { outline: none; }

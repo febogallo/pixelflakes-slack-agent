@@ -31,7 +31,9 @@ function toolUseIds(content: unknown[] | null | undefined): string[] {
 export function buildMessages(turns: ChatTurn[]): Anthropic.MessageParam[] {
   const out: Anthropic.MessageParam[] = [];
   let pendingToolIds: string[] = [];
-  for (const turn of turns) {
+  // The image is only honoured on the LAST user turn (SPEC 4.10); older ones are dropped here too.
+  const lastUserIdx = turns.map((t) => t.role).lastIndexOf("user");
+  for (const [i, turn] of turns.entries()) {
     if (turn.role === "assistant") {
       const content = (turn.apiContent ?? [{ type: "text", text: turn.text }]) as Anthropic.ContentBlockParam[];
       out.push({ role: "assistant", content });
@@ -46,7 +48,7 @@ export function buildMessages(turns: ChatTurn[]): Anthropic.MessageParam[] {
       content.push({ type: "tool_result", tool_use_id: id, content: TOOL_RESULT_TEXT[given.get(id) ?? "pending"] });
     }
     pendingToolIds = [];
-    if (turn.image) {
+    if (turn.image && i === lastUserIdx) {
       content.push({ type: "image", source: { type: "base64", media_type: turn.image.mediaType, data: turn.image.data } });
     }
     if (turn.text.trim().length > 0 || content.length === 0) {

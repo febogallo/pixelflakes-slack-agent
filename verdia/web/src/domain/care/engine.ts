@@ -184,7 +184,10 @@ export function recompute(task: CareTask, ctx: EngineContext): CareTask {
 
   // explicit forward shift (skip / snooze / water-check) stays until it has passed
   const marker = t.adjustments.find(isShiftMarker);
-  if (marker && compare(t.nextDue, due) > 0) {
+  // SPEC-AMBIGUITY: 7.6 keeps only forward shifts, but 2.3 says a water check "now"/"soon" sets the due date
+  // (possibly earlier than the computed one). A water_check marker therefore pins nextDue in both directions
+  // until the next Done clears it; otherwise the next recompute would silently undo "Update schedule".
+  if (marker && (compare(t.nextDue, due) > 0 || (marker.factor === "water_check" && compare(t.nextDue, due) < 0))) {
     due = t.nextDue;
     adj.push(marker);
   }

@@ -84,6 +84,7 @@ function Flow({ mode }: { mode: ScanMode }) {
   const ctrl = useRef<AbortController | null>(null);
   const urls = useRef<string[]>([]);
   const plants = useLiveQuery(() => listPlants(), []);
+  const resultRef = useRef<HTMLDivElement>(null);
 
   const max = MAX_PHOTOS[mode];
   const feature = featureForMode(mode);
@@ -98,6 +99,13 @@ function Flow({ mode }: { mode: ScanMode }) {
     },
     [],
   );
+  // A new result starts at the top of the page and takes focus, so it is what the user sees (and what
+  // focus returns to) once any milestone celebration that fires alongside it is dismissed.
+  useEffect(() => {
+    if (phase !== "result") return;
+    window.scrollTo(0, 0);
+    resultRef.current?.focus({ preventScroll: true });
+  }, [phase]);
   useEffect(() => {
     if (phase !== "analyzing") return;
     const id = window.setInterval(() => setTip((n) => (n + 1) % TIPS.length), 3500);
@@ -186,7 +194,8 @@ function Flow({ mode }: { mode: ScanMode }) {
       await putScan(rec);
       setScan(rec);
       setPhase("result");
-      void checkMilestones();
+      // Let the result render (and take focus) before a milestone overlay can open on top of it.
+      window.setTimeout(() => void checkMilestones(), 0);
     } catch (e) {
       const f = failureOf(e);
       if (f === "aborted") {
@@ -278,9 +287,9 @@ function Flow({ mode }: { mode: ScanMode }) {
         )}
 
         {phase === "result" && scan && (
-          <>
+          <div ref={resultRef} tabIndex={-1} className="scan-result" data-testid="scan-result">
             <ResultView scan={scan} onAgain={again} />
-          </>
+          </div>
         )}
       </div>
     </>

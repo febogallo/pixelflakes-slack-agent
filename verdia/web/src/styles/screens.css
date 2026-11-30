@@ -205,6 +205,11 @@ button.wchip {
 .task__actions .task__done {
   flex: 1;
 }
+/* Keep "Posponer 1 d" / "Snooze 1 d" on one line at 360-390 px. */
+.task__actions .btn:not(.task__done) {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
 .task__foot {
   display: flex;
   justify-content: space-between;

@@ -4,7 +4,7 @@ import { createGarden } from "../db/repos/gardens";
 import { listTasksByPlant, listLogsByPlant } from "../db/repos/care";
 import { getPlant } from "../db/repos/plants";
 import { createPlant } from "../domain/plantService";
-import { logCare, skipTask, snoozeTask, setUserInterval, pauseTask, resumeTask, applyWaterCheck } from "../domain/care/careService";
+import { logCare, skipTask, snoozeTask, setUserInterval, pauseTask, resumeTask, applyWaterCheck, recomputeAll } from "../domain/care/careService";
 import { startTreatment } from "../domain/treatment";
 import { addDays, today } from "../domain/dates";
 import type { DiagnoseResult, Garden, Plant } from "../domain/types";
@@ -116,6 +116,17 @@ describe("user actions (SPEC 7.7)", () => {
     expect(t!.nextDue).toBe(today());
     const o = await applyWaterCheck(plant.id, "overwatered", null);
     expect(o!.nextDue).toBe(addDays(today(), 5));
+  });
+  it("water-check 'now' survives a recompute on a task that was done before", async () => {
+    await logCare(plant.id, "water"); // anchor -> computed due = today + interval
+    const t = await applyWaterCheck(plant.id, "now", null);
+    expect(t!.nextDue).toBe(today());
+    await recomputeAll();
+    const after = (await listTasksByPlant(plant.id)).find((x) => x.id === t!.id)!;
+    expect(after.nextDue).toBe(today());
+    // the next Done clears the marker and goes back to the normal interval
+    const done = await logCare(plant.id, "water");
+    expect(done.task!.nextDue > today()).toBe(true);
   });
 });
 

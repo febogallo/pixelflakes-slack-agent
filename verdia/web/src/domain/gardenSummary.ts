@@ -10,6 +10,10 @@ import { getSettings, isPremium } from "../state/settingsStore";
 export const MAX_SUMMARY_PLANTS = 60;
 export const MAX_SUMMARY_BYTES = 8 * 1024;
 export const DUE_WINDOW_DAYS = 7;
+/** Server-side limits (server/src/schemas/requests.ts GardenSummary): exceeding them is a 400. */
+export const MAX_SUMMARY_GARDENS = 30;
+const clip = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
+const clipN = (s: string | null, n: number) => (s == null ? null : clip(s, n));
 
 export interface SummaryInput {
   gardens: Garden[];
@@ -63,21 +67,23 @@ export function buildGardenSummary(input: SummaryInput): GardenSummary {
 
   const summary: GardenSummary = {
     userName: null,
-    location: input.locationLabel,
+    location: clipN(input.locationLabel, 120),
     weatherToday: today0
       ? { tMaxC: Math.round(today0.tMaxC), tMinC: Math.round(today0.tMinC), precipMm: Math.round(today0.precipMm * 10) / 10, description: today0.kind }
       : null,
-    gardens: input.gardens.map((g) => ({ id: g.id, name: g.name, type: g.type, plantCount: counts.get(g.id) ?? 0 })),
+    gardens: input.gardens
+      .slice(0, MAX_SUMMARY_GARDENS)
+      .map((g) => ({ id: g.id, name: clip(g.name, 80), type: g.type, plantCount: counts.get(g.id) ?? 0 })),
     plants: sorted.map((p) => ({
       id: p.id,
-      nickname: p.nickname,
-      commonName: p.commonName,
-      scientificName: p.scientificName,
+      nickname: clip(p.nickname, 80),
+      commonName: clip(p.commonName, 160),
+      scientificName: clipN(p.scientificName, 160),
       gardenId: p.gardenId,
       health: p.health,
       lastWatered: lastWatered.get(p.id) ?? null,
       dueTasks: (dueByPlant.get(p.id) ?? []).sort((a, b) => (a.nextDue < b.nextDue ? -1 : 1)).slice(0, 6),
-      activeIssue: issueByPlant.get(p.id) ?? null,
+      activeIssue: clipN(issueByPlant.get(p.id) ?? null, 200),
     })),
     premium: input.premium,
   };

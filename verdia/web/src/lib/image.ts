@@ -10,6 +10,19 @@ export interface ProcessedImage {
 export const MAX_EDGE = 1568;
 export const THUMB_EDGE = 320;
 export const JPEG_QUALITY = 0.85;
+/** Reject absurd inputs before decoding (a huge file can exhaust memory on phones). */
+export const MAX_INPUT_BYTES = 40 * 1024 * 1024;
+/** Decoded pixel cap (~ 100 MP): beyond this, canvas allocation fails or the tab is killed. */
+export const MAX_INPUT_PIXELS = 100_000_000;
+
+export class ImageInputError extends Error {}
+
+/** Cheap checks on the raw file, before any decoding. Throws ImageInputError. */
+export function assertAcceptableImage(file: Blob): void {
+  if (file.type && !file.type.startsWith("image/")) throw new ImageInputError("Not an image");
+  if (file.size === 0) throw new ImageInputError("Empty file");
+  if (file.size > MAX_INPUT_BYTES) throw new ImageInputError("Image file is too large");
+}
 
 export function fitWithin(w: number, h: number, maxEdge: number): { width: number; height: number } {
   const longest = Math.max(w, h);
@@ -73,8 +86,10 @@ async function render(src: CanvasImageSource, w: number, h: number, edge: number
 }
 
 export async function processImage(file: Blob): Promise<ProcessedImage> {
+  assertAcceptableImage(file);
   const d = await decode(file);
   try {
+    if (!d.width || !d.height || d.width * d.height > MAX_INPUT_PIXELS) throw new ImageInputError("Image dimensions not supported");
     const main = await render(d.source, d.width, d.height, MAX_EDGE, JPEG_QUALITY);
     const thumb = await render(d.source, d.width, d.height, THUMB_EDGE, 0.8);
     return { blob: main.blob, thumb: thumb.blob, base64: await blobToBase64(main.blob), width: main.width, height: main.height };

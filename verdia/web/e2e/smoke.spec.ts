@@ -85,7 +85,7 @@ test("smoke: onboarding, identify, care, Moss, toxicity, i18n, quota, demo", asy
 
   });
   await test.step('5'.concat(": ", 'Moss -> "I watered Monty" -> streamed reply -> proposal -> Confirm -> Logged; history shows 2.'), async () => {
-    await page.getByRole("link", { name: "Moss", exact: true }).dispatchEvent("click"); // toasts can cover the tab bar
+    await page.getByRole("link", { name: "Moss", exact: true }).click();
     await expect(page.getByRole("heading", { name: "Moss", level: 1 })).toBeVisible();
     await page.getByLabel("Message to Moss").fill("I watered Monty");
     await page.getByRole("button", { name: "Send" }).click();
@@ -135,6 +135,19 @@ test("smoke: onboarding, identify, care, Moss, toxicity, i18n, quota, demo", asy
     await expect(page.getByTestId("treatment-plan")).toBeVisible();
     expect(diagnoseCalls).toEqual([]);
 
+  });
+  await test.step("10: the first diagnose result is visible once the milestone celebration is dismissed.", async () => {
+    await page.goto("/scan/diagnose");
+    await page.getByTestId("photo-input").setInputFiles(PLANT);
+    await page.getByTestId("analyze").click();
+    // "first_diagnosis" fires here; the locator handler dismisses the overlay before the next action.
+    const result = page.getByTestId("diagnose-result");
+    await expect(result).toBeVisible();
+    await page.getByTestId("treatment-plan").scrollIntoViewIfNeeded();
+    await expect(page.locator(".celebrate")).toHaveCount(0);
+    await expect(result).toBeInViewport();
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await expect(page.getByText(/Needs help|Overall health/).first()).toBeInViewport();
   });
   expect(errors).toEqual([]);
 });

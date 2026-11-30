@@ -86,19 +86,29 @@ export const GardenSummary = z.object({
   weatherToday: z
     .object({ tMaxC: z.number(), tMinC: z.number(), precipMm: z.number(), description: z.string().max(80) })
     .nullable(),
-  gardens: z.array(z.object({ id: z.string(), name: z.string(), type: GardenTypeEnum, plantCount: z.number() })).max(30),
+  // String limits keep the injected system-prompt context small (the client caps it at ~8 KB of JSON).
+  gardens: z
+    .array(
+      z.object({
+        id: z.string().max(64),
+        name: z.string().max(80),
+        type: GardenTypeEnum,
+        plantCount: z.number().int().min(0).max(10_000),
+      }),
+    )
+    .max(30),
   plants: z
     .array(
       z.object({
-        id: z.string(),
-        nickname: z.string(),
-        commonName: z.string(),
-        scientificName: z.string().nullable(),
-        gardenId: z.string(),
+        id: z.string().max(64),
+        nickname: z.string().max(80),
+        commonName: z.string().max(160),
+        scientificName: z.string().max(160).nullable(),
+        gardenId: z.string().max(64),
         health: z.enum(HEALTH_STATUSES),
         lastWatered: LocalDateStr.nullable(),
         dueTasks: z.array(z.object({ type: z.enum(CARE_TYPES), nextDue: LocalDateStr })).max(20),
-        activeIssue: z.string().nullable(),
+        activeIssue: z.string().max(200).nullable(),
       }),
     )
     .max(60),
@@ -112,7 +122,8 @@ const ChatTurn = z.discriminatedUnion("role", [
     text: z.string().max(4000),
     image: ImageInput.nullable().default(null),
     toolResults: z
-      .array(z.object({ toolUseId: z.string(), status: z.enum(["confirmed", "declined", "pending"]) }))
+      .array(z.object({ toolUseId: z.string().max(128), status: z.enum(["confirmed", "declined", "pending"]) }))
+      .max(20)
       .default([]),
   }),
   z.object({

@@ -142,6 +142,25 @@ describe("buildMessages", () => {
   });
 });
 
+describe("buildMessages image + garden summary limits", () => {
+  const parse = (messages: unknown[]) => ChatRequest.parse({ ...base("x"), messages }).messages;
+  it("only the last user turn keeps its image", () => {
+    const turns = parse([
+      { role: "user", text: "old photo", image: tinyImage },
+      { role: "assistant", text: "nice", apiContent: null },
+      { role: "user", text: "new photo", image: tinyImage },
+    ]);
+    const m = buildMessages(turns);
+    expect((m[0]!.content as any[]).map((b) => b.type)).toEqual(["text"]);
+    expect((m[2]!.content as any[]).map((b) => b.type)).toEqual(["image", "text"]);
+  });
+  it("rejects oversized garden summary strings", () => {
+    const body = base("hi");
+    body.gardenSummary.plants[0]!.nickname = "x".repeat(5000);
+    expect(ChatRequest.safeParse(body).success).toBe(false);
+  });
+});
+
 describe("validateProposal", () => {
   const ok = { plantId: "p", careType: "water", date: "2026-11-28", note: null, summary: "x" };
   it("enforces date window and known plant ids", () => {

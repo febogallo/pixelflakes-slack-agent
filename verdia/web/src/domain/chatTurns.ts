@@ -46,5 +46,11 @@ export function trimTurns(turns: ChatTurn[], max = MAX_TURNS): ChatTurn[] {
     return t.role === "user" && (t.toolResults?.length ?? 0) === 0;
   };
   while (start < turns.length && (turns.length - start > max || !ok(start))) start++;
-  return turns.slice(start);
+  const kept = turns.slice(start);
+  if (kept.length > 0 || turns.length === 0) return kept;
+  // Every candidate start carried tool results (e.g. a long run of proposals): never send an empty
+  // request (the server needs >= 1 turn ending with the user). Keep the last user turn on its own; its
+  // tool results would point at a dropped assistant turn, so they go too.
+  const last = turns[turns.length - 1];
+  return last.role === "user" ? [{ ...last, toolResults: [] }] : [];
 }

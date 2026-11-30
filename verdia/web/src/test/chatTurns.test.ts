@@ -46,4 +46,13 @@ describe("trimTurns", () => {
     expect(out[0].role).toBe("user");
     expect((out[0] as { toolResults?: unknown[] }).toolResults).toEqual([]);
   });
+  it("never trims to an empty request: falls back to the last user turn without tool results", () => {
+    const ur = (): ChatTurn => ({ role: "user", text: "u", image: null, toolResults: [{ toolUseId: "t", status: "pending" }] });
+    const turns: ChatTurn[] = [a()];
+    for (let i = 0; i < 25; i++) turns.push(ur(), a());
+    turns.push(ur());
+    const out = trimTurns(turns);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toMatchObject({ role: "user", toolResults: [] });
+  });
 });

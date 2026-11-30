@@ -43,6 +43,16 @@ describe("buildGardenSummary", () => {
     expect(s.plants.length).toBeGreaterThan(0);
   });
 
+  it("respects the server's per-field limits (gardens <= 30, long strings clipped)", () => {
+    const gardens = Array.from({ length: 35 }, (_, i) => ({ ...makeGarden(), id: "g" + i, name: "G".repeat(200) }));
+    const s = buildGardenSummary(base({ gardens, plants: [makePlant({ nickname: "N".repeat(300), commonName: "C".repeat(400) })], locationLabel: "L".repeat(300) }));
+    expect(s.gardens).toHaveLength(30);
+    expect(s.gardens[0]!.name.length).toBeLessThanOrEqual(80);
+    expect(s.plants[0]!.nickname.length).toBeLessThanOrEqual(80);
+    expect(s.plants[0]!.commonName.length).toBeLessThanOrEqual(160);
+    expect(s.location!.length).toBeLessThanOrEqual(120);
+  });
+
   it("contains no coordinates, only the location label", () => {
     const s = buildGardenSummary(base({ locationLabel: "Madrid, Spain" }));
     expect(s.location).toBe("Madrid, Spain");

@@ -61,6 +61,7 @@ export default function MossChat() {
   const [busy, setBusy] = useState(false);
   const [confirming, setConfirming] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
+  const resolving = useRef(new Set<string>());
   const endRef = useRef<HTMLDivElement>(null);
   const chatQuota = useQuota("chat");
   const outOfQuota = chatQuota.remaining === 0;
@@ -226,6 +227,16 @@ export default function MossChat() {
   const stop = () => abortRef.current?.abort();
 
   const resolveProposal = async (messageId: string, toolUseId: string, status: "confirmed" | "declined") => {
+    // A double tap must not log twice: one resolution per proposal at a time.
+    if (resolving.current.has(toolUseId)) return;
+    resolving.current.add(toolUseId);
+    try {
+      await resolveProposalOnce(messageId, toolUseId, status);
+    } finally {
+      resolving.current.delete(toolUseId);
+    }
+  };
+  const resolveProposalOnce = async (messageId: string, toolUseId: string, status: "confirmed" | "declined") => {
     const db = await getDb();
     const cur = await db.get("chatMessages", messageId);
     const idx = cur?.proposals.findIndex((p) => p.toolUseId === toolUseId) ?? -1;
@@ -251,8 +262,11 @@ export default function MossChat() {
       }
       setConfirming(null);
     }
-    const proposals = cur.proposals.map((p, i) => (i === idx ? { ...p, status, careLogId, resolvedAt: nowISO() } : p));
-    await putMessage({ ...cur, proposals });
+    // Re-read: another proposal on the same message may have been resolved while logCare ran;
+    // writing the stale copy would flip it back to "pending" (and allow logging it twice).
+    const fresh = (await db.get("chatMessages", messageId)) ?? cur;
+    const proposals = fresh.proposals.map((p) => (p.toolUseId === toolUseId ? { ...p, status, careLogId, resolvedAt: nowISO() } : p));
+    await putMessage({ ...fresh, proposals });
     if (status === "confirmed") toast(t("moss.proposal.loggedToast"));
   };
 
