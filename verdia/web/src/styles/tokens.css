@@ -1,0 +1,105 @@
+/* Verdia design tokens (SPEC 1.3). Brand: forest, moss, cream, clay, ink, mist. */
+:root {
+  --verdia-forest: #1f4d3a;
+  --verdia-moss: #7fa650;
+  --verdia-cream: #f6f3ea;
+  --verdia-clay: #d9774b;
+  --verdia-ink: #1b1f1d;
+  --verdia-mist: #dde7df;
+
+  /* semantic (light) */
+  --bg: var(--verdia-cream);
+  --bg-tint: #ece8da;
+  --surface: #ffffff;
+  --surface-2: #f0f4ec;
+  --text: var(--verdia-ink);
+  --text-muted: #566259;
+  --primary: var(--verdia-forest);
+  --on-primary: #f6f3ea;
+  --primary-soft: var(--verdia-mist);
+  --accent: var(--verdia-clay);
+  --on-accent: var(--verdia-ink);
+  --accent-text: #9c4a22;
+  --border: rgba(27, 31, 29, 0.12);
+  --border-strong: rgba(27, 31, 29, 0.28);
+  --focus: #2f7d57;
+  --danger: #a73a1c;
+  --danger-soft: #fbe6dc;
+  --ok: #2d6a45;
+  --ok-soft: #dcebd9;
+  --warn-soft: #f8e9c9;
+  --warn-text: #7a5410;
+  --shadow-1: 0 1px 2px rgba(27, 31, 29, 0.06), 0 2px 8px rgba(27, 31, 29, 0.05);
+  --shadow-2: 0 4px 18px rgba(31, 77, 58, 0.14), 0 1px 3px rgba(27, 31, 29, 0.08);
+  --shadow-3: 0 12px 40px rgba(15, 27, 22, 0.28);
+
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 26px;
+  --r-pill: 999px;
+
+  --tabbar-h: 68px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --gutter: 16px;
+  --font: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1b16;
+    --bg-tint: #0b1511;
+    --surface: #172720;
+    --surface-2: #1e3328;
+    --text: #eef2ea;
+    --text-muted: #a9b9ae;
+    --primary: #8fbc5f;
+    --on-primary: #10200f;
+    --primary-soft: #263d30;
+    --accent: #e08a60;
+    --on-accent: #1b1f1d;
+    --accent-text: #f0a47f;
+    --border: rgba(238, 242, 234, 0.14);
+    --border-strong: rgba(238, 242, 234, 0.34);
+    --focus: #a9d67a;
+    --danger: #ff9b7a;
+    --danger-soft: #3a211a;
+    --ok: #9bd08a;
+    --ok-soft: #1f3a27;
+    --warn-soft: #3b3217;
+    --warn-text: #efcf7e;
+    --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-2: 0 4px 18px rgba(0, 0, 0, 0.45);
+    --shadow-3: 0 12px 40px rgba(0, 0, 0, 0.6);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0f1b16;
+  --bg-tint: #0b1511;
+  --surface: #172720;
+  --surface-2: #1e3328;
+  --text: #eef2ea;
+  --text-muted: #a9b9ae;
+  --primary: #8fbc5f;
+  --on-primary: #10200f;
+  --primary-soft: #263d30;
+  --accent: #e08a60;
+  --on-accent: #1b1f1d;
+  --accent-text: #f0a47f;
+  --border: rgba(238, 242, 234, 0.14);
+  --border-strong: rgba(238, 242, 234, 0.34);
+  --focus: #a9d67a;
+  --danger: #ff9b7a;
+  --danger-soft: #3a211a;
+  --ok: #9bd08a;
+  --ok-soft: #1f3a27;
+  --warn-soft: #3b3217;
+  --warn-text: #efcf7e;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-2: 0 4px 18px rgba(0, 0, 0, 0.45);
+  --shadow-3: 0 12px 40px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}

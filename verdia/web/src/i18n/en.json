@@ -1,0 +1,686 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "close": "Close",
+    "loading": "Loading…",
+    "retry": "Try again",
+    "save": "Save",
+    "saved": "Saved",
+    "search": "Search",
+    "skip": "Skip",
+    "next": "Next",
+    "offline": "You're offline. Local features still work.",
+    "needsConnection": "Needs a connection",
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "main": "Main navigation",
+    "today": "Today",
+    "garden": "Garden",
+    "scan": "Scan",
+    "moss": "Moss",
+    "profile": "Profile",
+    "search": "Search"
+  },
+  "errors": {
+    "generic": "Oops, something went sideways",
+    "genericText": "Moss is on it. Give it another go.",
+    "refused": "Moss can't help with this one.",
+    "storage": "Verdia can't open its storage here. Private browsing can block it. Try a normal window."
+  },
+  "placeholder": {
+    "title": "Moss is still building this one",
+    "text": "This part of Verdia is coming very soon.",
+    "home": "Back to Today",
+    "scanIntro": "What would you like to check?"
+  },
+  "scan": {
+    "light": "Light meter",
+    "history": "Recent scans",
+    "demo": "See example",
+    "mode": {
+      "identify": {
+        "title": "Identify",
+        "text": "Name that plant"
+      },
+      "diagnose": {
+        "title": "Diagnose",
+        "text": "What's wrong with it?"
+      },
+      "weed": {
+        "title": "Weed or wildflower",
+        "text": "Keep it or pull it?"
+      },
+      "water": {
+        "title": "Needs water?",
+        "text": "Check the soil"
+      },
+      "toxicity": {
+        "title": "Toxicity",
+        "text": "Safe for pets and kids?"
+      },
+      "light": {
+        "title": "Light meter",
+        "text": "How bright is it here?"
+      }
+    }
+  },
+  "moss": {
+    "history": "Chats"
+  },
+  "profile": {
+    "wishlist": "Wishlist",
+    "memories": "Memories",
+    "freePlan": "Free plan",
+    "premiumPlan": "Premium (demo)",
+    "goPremium": "Go Premium",
+    "stats": "Your stats",
+    "usage": "Usage",
+    "stat": {
+      "plants": "Plants",
+      "gardens": "Gardens",
+      "streak": "Streak",
+      "logs": "Care logs"
+    },
+    "link": {
+      "wishlist": "Wishlist",
+      "memories": "Memories",
+      "scanHistory": "Scan history",
+      "settings": "Settings",
+      "premium": "Premium",
+      "demo": "See example"
+    },
+    "about": "Verdia is made with care. Your data stays on this device."
+  },
+  "onboarding": {
+    "tagline": "Point, learn, grow. Moss remembers your garden.",
+    "mossAlt": "Moss, the Verdia moss ball, waving hello",
+    "getStarted": "Get started",
+    "seeExample": "See an example",
+    "localNote": "Your plants live on this device. No account needed.",
+    "progress": "Step {{step}} of {{total}}",
+    "goalsTitle": "What brings you here?",
+    "goalsHint": "Pick as many as you like.",
+    "goal": {
+      "identify": "Identify plants",
+      "keep_alive": "Keep plants alive",
+      "diagnose": "Diagnose problems",
+      "pet_safety": "Pet safety",
+      "garden_outdoor": "Garden and balcony",
+      "journal": "Photo journal"
+    },
+    "experienceTitle": "Your plant experience",
+    "experience": {
+      "beginner": "Beginner",
+      "some": "Some",
+      "expert": "Expert"
+    },
+    "locationTitle": "Where are your plants?",
+    "locationHint": "I use your location only for weather-aware care: rain, heat and dry air change when plants get thirsty. You can skip this.",
+    "gardenTitle": "Set up your first garden",
+    "defaultGarden": "My home",
+    "remindersTitle": "Gentle reminders",
+    "reminderTime": "Remind me at",
+    "enableNotifications": "Enable notifications",
+    "limitation": "Reminders only appear while Verdia is open in a tab or installed as an app. There is no background push yet. On iPhone, add Verdia to your Home Screen first (iOS 16.4+).",
+    "notifOn": "Notifications are on.",
+    "notifDenied": "Notifications are blocked. You can allow them in your browser settings.",
+    "notifUnsupported": "This browser doesn't support notifications.",
+    "scanFirst": "Scan my first plant",
+    "goToday": "Go to Today"
+  },
+  "location": {
+    "currentLabel": "Current location",
+    "useMine": "Use my location",
+    "locating": "Locating…",
+    "searchLabel": "Or search for a city",
+    "searchPlaceholder": "Madrid, London…",
+    "unsupported": "Your browser can't share a location.",
+    "denied": "Location access was blocked. Search for a city instead.",
+    "failed": "Couldn't get your location. Try searching for a city.",
+    "noResults": "No places found.",
+    "searchFailed": "City search failed. Check your connection."
+  },
+  "today": {
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "setLocation": "Set location",
+    "weatherUnavailable": "Weather unavailable",
+    "openForecast": "Open 7-day forecast",
+    "forecastTitle": "7-day forecast",
+    "todayShort": "Today",
+    "mossNote": "Note from Moss",
+    "streak": "{{count}}-day care streak",
+    "tasksTitle": "Today",
+    "comingUp": "Coming up",
+    "treatments": "Active treatments",
+    "taskCount_one": "{{count}} task",
+    "taskCount_other": "{{count}} tasks",
+    "quick": "Quick actions",
+    "identify": "Identify",
+    "diagnose": "Diagnose",
+    "askMoss": "Ask Moss",
+    "emptyTitle": "Your garden is empty",
+    "emptyText": "Add your first plant and I'll build its care schedule.",
+    "addManually": "Add manually",
+    "seeExample": "See example",
+    "allDone": "All caught up!",
+    "allDoneText": "Nothing needs you right now. Go enjoy your plants.",
+    "allDoneStreak_one": "Care streak: {{count}} day. Keep it going.",
+    "allDoneStreak_other": "Care streak: {{count}} days. Keep it going."
+  },
+  "dailyNote": {
+    "fallback": {
+      "0": "Sunday: a good day to check on the plant that always looks dramatic.",
+      "1": "Monday. Even the sprouts need a slow start.",
+      "2": "Tuesday tip: rotate a pot a quarter turn so everyone gets some sun.",
+      "3": "Midweek check: stick a finger in the soil before you water.",
+      "4": "Thursday. Dusty leaves breathe better when wiped. Tiny spa day!",
+      "5": "Friday! Your plants wish you a calm weekend, too.",
+      "6": "Saturday: a perfect day for a photo of your favourite leaf."
+    }
+  },
+  "care": {
+    "type": {
+      "water": "Water",
+      "fertilize": "Fertilize",
+      "mist": "Mist",
+      "prune": "Prune",
+      "rotate": "Rotate",
+      "repot": "Repot",
+      "treatment": "Treatment"
+    },
+    "done": "Done",
+    "skip": "Skip",
+    "snooze": "Snooze 1 d",
+    "doneFor": "Mark {{task}} done for {{name}}",
+    "skipFor": "Skip {{task}} for {{name}}",
+    "snoozeFor": "Snooze {{task}} for {{name}} by one day",
+    "doneToast": "Nice! {{name}} is looked after.",
+    "skippedToast": "Skipped for {{name}}. I'll ask again soon.",
+    "snoozedToast": "{{name}} can wait until tomorrow.",
+    "treatmentFinished": "Treatment finished – how does it look?",
+    "treatmentTag": "Treatment",
+    "overdueBy_one": "Overdue by {{count}} day",
+    "overdueBy_other": "Overdue by {{count}} days",
+    "dueToday": "Today",
+    "dueTomorrow": "Tomorrow",
+    "dueOn": "{{date}}",
+    "schedule": "Care schedule",
+    "treatments": "Treatments",
+    "history": "Care history",
+    "noTasks": "No scheduled care yet.",
+    "noHistory": "Nothing logged yet. Mark a task done and it shows up here.",
+    "interval": "Every {{interval}} d",
+    "intervalAdjusted": "Every {{interval}} d (adjusted from {{base}})",
+    "oneOff": "One-off",
+    "customized": "your schedule",
+    "editSchedule": "Edit schedule",
+    "recommended": "recommended every {{count}} d",
+    "everyDays": "Repeat every (days)",
+    "overrideHint": "Your interval replaces the recommendation. Season and weather still adjust watering.",
+    "resetInterval": "Back to recommended",
+    "pause": "Pause this task",
+    "resume": "Resume this task",
+    "pausedDormancy": "Resting for the season until {{date}}",
+    "pausedUser": "Paused by you",
+    "action": {
+      "done": "done",
+      "skipped": "skipped",
+      "snoozed": "snoozed"
+    },
+    "profile": "Care profile",
+    "light": "Light",
+    "water": "Water",
+    "humidity": "Humidity",
+    "temp": "Temperature",
+    "soil": "Soil",
+    "difficulty": "Difficulty",
+    "humidityLevel": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "difficultyLevel": {
+      "easy": "Easy",
+      "moderate": "Moderate",
+      "hard": "Demanding"
+    },
+    "reason": {
+      "season_spring": "Spring pace",
+      "season_summer": "Summer – sooner",
+      "season_autumn": "Autumn – slower",
+      "season_winter": "Winter – slower",
+      "pot_terracotta": "Terracotta dries fast – sooner",
+      "pot_fabric": "Fabric pot – sooner",
+      "pot_hanging_basket": "Hanging basket – sooner",
+      "pot_self_watering": "Self-watering pot – later",
+      "pot_in_ground": "In the ground – later",
+      "pot_plastic": "Plastic pot",
+      "pot_ceramic_glazed": "Glazed pot",
+      "potSmall": "Small pot – sooner",
+      "potLarge": "Large pot – later",
+      "noDrainage": "No drainage – later",
+      "lightMore": "Bright spot – sooner",
+      "lightLess": "Dim spot – later",
+      "heat": "Heat – sooner",
+      "dryAir": "Dry air – sooner",
+      "heatingDryAir": "Heating dries the air",
+      "rainForecast": "Rain expected – postponed",
+      "dormancy": "Resting for winter",
+      "userInterval": "Your schedule",
+      "skipped": "Skipped",
+      "snoozed": "Snoozed",
+      "waterCheck": "Updated by water check"
+    }
+  },
+  "garden": {
+    "gardens": "Gardens",
+    "all": "All",
+    "newGarden": "New garden",
+    "addPlant": "Add a plant",
+    "fabIdentify": "Identify with camera",
+    "fabManual": "Add manually",
+    "fabWishlist": "From wishlist",
+    "sort": "Sort plants",
+    "sortNext": "Next task",
+    "sortName": "Name",
+    "sortRecent": "Recently added",
+    "needsAttention": "Needs attention",
+    "nothingHere": "Nothing matches",
+    "emptyGardenTitle": "No plants in this garden",
+    "emptyGardenText": "Add one and I'll plan its care.",
+    "notFound": "That garden is gone",
+    "backToAll": "Back to all gardens",
+    "plantCount_one": "{{count}} plant",
+    "plantCount_other": "{{count}} plants",
+    "coveredShort": "covered",
+    "lightSaved": "Light: {{band}}",
+    "edit": "Edit garden",
+    "nextOverdue": "{{task}} overdue",
+    "nextToday": "{{task}} today",
+    "nextIn_one": "{{task}} in {{count}} d",
+    "nextIn_other": "{{task}} in {{count}} d",
+    "newTitle": "New garden",
+    "editTitle": "Edit garden",
+    "name": "Name",
+    "namePlaceholder": "Living room, Balcony…",
+    "nameError": "Give it a name (1 to 40 characters).",
+    "typeLabel": "Type",
+    "icon": "Icon",
+    "type": {
+      "indoor_room": "Indoor room",
+      "office": "Office",
+      "greenhouse": "Greenhouse",
+      "balcony": "Balcony",
+      "outdoor_garden": "Outdoor garden"
+    },
+    "covered": "Covered (roof, no rain)",
+    "coveredHint": "Rain forecasts won't change watering here.",
+    "created": "{{name}} created",
+    "deleted": "Garden deleted",
+    "delete": "Delete garden",
+    "deleteTitle": "Delete {{name}}?",
+    "deleteEmpty": "This garden is empty.",
+    "deleteWithPlants_one": "It has {{count}} plant. Move it to another garden, or delete it with its care history.",
+    "deleteWithPlants_other": "It has {{count}} plants. Move them to another garden, or delete them with their care history.",
+    "moveTo": "Move plants to",
+    "deletePlantsOption": "Delete the plants too",
+    "moveAndDelete": "Move plants and delete garden",
+    "deleteAll": "Delete garden and plants"
+  },
+  "light": {
+    "low": "Low light",
+    "medium": "Medium light",
+    "bright_indirect": "Bright, indirect",
+    "direct": "Direct sun"
+  },
+  "health": {
+    "thriving": "Thriving",
+    "ok": "Doing OK",
+    "needs_attention": "Needs attention",
+    "sick": "Sick",
+    "recovering": "Recovering",
+    "current": "Current health",
+    "updated": "Health updated",
+    "activeDiagnosis": "Active diagnosis",
+    "active": "Active",
+    "noActive": "No active diagnosis. Your plant looks fine to me!",
+    "diagnoseAgain": "Diagnose again",
+    "stepProgress": "{{done}} of {{total}} done",
+    "stepDone": "Step done",
+    "treatmentProgress": "Treatment: {{done}} of {{total}} done",
+    "past": "Past diagnoses",
+    "healthyResult": "Healthy check",
+    "diagStatus": {
+      "active": "active",
+      "resolved": "resolved",
+      "dismissed": "dismissed"
+    },
+    "markRecovered": "Mark recovered",
+    "recoveredTitle": "Is {{name}} all better?",
+    "recoveredText": "I'll close the treatment and set health to thriving.",
+    "recoveredToast": "{{name}} is thriving again!",
+    "recoveredNote": "Recovered"
+  },
+  "journal": {
+    "add": "Add entry",
+    "emptyTitle": "Take a first growth photo",
+    "emptyText": "A photo now makes a lovely before-and-after later.",
+    "kind": {
+      "note": "Note",
+      "photo": "Photo",
+      "health": "Health",
+      "diagnosis": "Diagnosis",
+      "added": "Joined the garden",
+      "milestone": "Milestone"
+    },
+    "height": "Height: {{cm}} cm",
+    "photoAlt": "Journal photo",
+    "newTitle": "New journal entry",
+    "photos": "Photos",
+    "addPhoto": "Add photo",
+    "photoN": "Photo {{n}}",
+    "removePhoto": "Remove photo {{n}}",
+    "note": "Note",
+    "notePlaceholder": "New leaf unfurling…",
+    "health": "Health",
+    "noChange": "No change",
+    "heightLabel": "Height (cm)",
+    "heightError": "Enter a height between 0 and 1000 cm.",
+    "emptyError": "Add a photo, note, health or height first.",
+    "saved": "Entry saved"
+  },
+  "info": {
+    "toxicity": "Toxicity",
+    "cats": "Cats",
+    "dogs": "Dogs",
+    "children": "Children",
+    "toxDisclaimer": "General information, not veterinary or medical advice. If someone ate it, contact a vet, doctor or poison control now.",
+    "toxUnknown": "No toxicity info saved yet. When in doubt, keep it away from pets and kids.",
+    "light": "Light",
+    "lightNeeded": "Needs: {{band}}",
+    "lightPlaced": "Placed in: {{band}}",
+    "lightNotSet": "Placement not set. Edit the plant to add it.",
+    "lightMatch": "good match",
+    "lightMismatch": "not ideal",
+    "funFact": "Fun fact",
+    "alternatives": "Other possible matches",
+    "family": "Family",
+    "pot": "Pot",
+    "noDrainage": "no drainage",
+    "acquired": "Acquired"
+  },
+  "plant": {
+    "newTitle": "Add a plant",
+    "editTitle": "Edit plant",
+    "notFound": "Can't find that plant",
+    "needGarden": "You need a garden first. It's where your plant will live.",
+    "photoPreview": "Plant photo",
+    "addPhoto": "Add a photo",
+    "takePhoto": "Take photo",
+    "upload": "Upload",
+    "photoError": "That photo couldn't be read.",
+    "species": "Species or common name",
+    "speciesPlaceholder": "Monstera, Pothos, Basil…",
+    "speciesHint": "Type a name, then generate a care plan.",
+    "speciesError": "Tell me what plant it is.",
+    "nickname": "Nickname",
+    "nicknamePlaceholder": "Monty, Fernando…",
+    "garden": "Garden",
+    "gardenError": "Pick a garden.",
+    "carePlan": "Care plan",
+    "generate": "Generate care plan",
+    "generating": "Thinking…",
+    "profileSource": {
+      "identify": "From identification",
+      "care_plan": "AI care plan",
+      "default": "Basic plan",
+      "demo": "Example"
+    },
+    "profileSummary": "Water every {{water}} d · {{light}}",
+    "defaultProfileNote": "I'll use a general plan. Generate one for this species to get tailored care.",
+    "planOk": "Care plan ready.",
+    "planNoMatch": "I don't recognise that as a plant. Check the spelling?",
+    "planError": "Couldn't generate a plan right now. The basic plan still works.",
+    "potSection": "Pot",
+    "potType": "Pot type",
+    "potSize": "Pot diameter (cm)",
+    "drainage": "Has drainage holes",
+    "pot": {
+      "plastic": "Plastic",
+      "terracotta": "Terracotta",
+      "ceramic_glazed": "Glazed ceramic",
+      "self_watering": "Self-watering",
+      "fabric": "Fabric",
+      "hanging_basket": "Hanging basket",
+      "in_ground": "In the ground"
+    },
+    "placementSection": "Placement",
+    "light": "Light where it sits",
+    "lightUnknown": "Not sure",
+    "needsLight": "This species likes: {{band}}.",
+    "measure": "Measure",
+    "nearWindow": "Near a window",
+    "lastWatered": "Last watered",
+    "lastWateredOption": {
+      "today": "Today",
+      "1-3d": "1 to 3 days ago",
+      "4-7d": "4 to 7 days ago",
+      "gt1w": "More than a week ago",
+      "unknown": "I don't remember"
+    },
+    "acquired": "Acquired on",
+    "notes": "Notes",
+    "save": "Add to my garden",
+    "added": "{{name}} joined the garden!",
+    "more": "More options",
+    "openPhoto": "Open photo",
+    "noPhoto": "No photo yet",
+    "askMoss": "Ask Moss about this plant",
+    "sections": "Plant sections",
+    "tab": {
+      "care": "Care",
+      "journal": "Journal",
+      "health": "Health",
+      "info": "Info"
+    },
+    "edit": "Edit plant",
+    "move": "Move to garden",
+    "moved": "Moved to {{garden}}",
+    "archive": "Archive",
+    "archived": "{{name}} archived",
+    "delete": "Delete plant",
+    "deleteTitle": "Delete {{name}}?",
+    "deleteText": "This also deletes its tasks, care history, journal and photos. It can't be undone.",
+    "deleted": "{{name}} deleted"
+  },
+  "tox": {
+    "non_toxic": "Non-toxic",
+    "mild": "Mild",
+    "moderate": "Moderate",
+    "severe": "Severe",
+    "unknown": "Unknown"
+  },
+  "premium": {
+    "title": "Go Premium with Moss",
+    "subtitle": "Unlimited scans and chats, and a little more magic.",
+    "benefit": {
+      "unlimited": "Unlimited identifications and diagnoses",
+      "chat": "Unlimited chat with Moss",
+      "weather": "Advanced weather-aware care",
+      "memories": "Memories export"
+    },
+    "reason": {
+      "identify": "You've used your {{count}} free identifications this week",
+      "diagnose": "You've used your {{count}} free diagnoses this week",
+      "quickScan": "You've used your {{count}} free quick scans this week",
+      "chat": "You've used your {{count}} free messages today"
+    },
+    "plans": "Plans",
+    "weekly": "Weekly",
+    "yearly": "Yearly",
+    "bestValue": "Best value",
+    "perWeek": "{{price}}/week",
+    "perWeekOnly": "per week",
+    "start": "Start free trial",
+    "already": "Premium demo is active",
+    "demoNotice": "Demo mode – no payment is taken",
+    "demoShort": "Demo – no payment is taken",
+    "trialNote": "7-day free trial. This is a demo: nothing is charged and there are no card details.",
+    "restore": "Restore purchases",
+    "later": "Maybe later",
+    "nothingToRestore": "Nothing to restore in demo",
+    "activated": "Premium demo activated – no charge"
+  },
+  "quota": {
+    "feature": {
+      "identify": "Identifications",
+      "diagnose": "Diagnoses",
+      "quickScan": "Quick scans",
+      "chat": "Moss chat today"
+    },
+    "unlimited": "Unlimited",
+    "left": "{{left}} of {{total}} left",
+    "resets": "Resets {{date}}"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "language": "Language",
+    "units": "Units",
+    "unit": {
+      "metric": "Metric",
+      "imperial": "Imperial"
+    },
+    "unitsHint": "Display only. Data is stored in metric.",
+    "theme": "Theme",
+    "themeOption": {
+      "system": "Match device",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "location": "Location",
+    "clearLocation": "Clear location",
+    "hemisphere": "Hemisphere (for seasons)",
+    "hemi": {
+      "auto": "Automatic",
+      "north": "Northern",
+      "south": "Southern"
+    },
+    "reminders": "Reminders",
+    "reminderTime": "Reminder time",
+    "notifications": "Daily notification",
+    "testNotification": "Send a test notification",
+    "testSent": "Test notification sent",
+    "light": "Light meter",
+    "calibration": "Calibration: ×{{value}}",
+    "resetCalibration": "Reset calibration",
+    "data": "Your data",
+    "dataHint": "Everything lives on this device. Export a backup now and then.",
+    "export": "Export data (JSON)",
+    "exported": "Backup downloaded",
+    "import": "Import data",
+    "importTitle": "Replace everything?",
+    "importText": "Importing replaces all plants, photos and history on this device.",
+    "importConfirm": "Replace my data",
+    "importInvalid": "That file isn't a Verdia export.",
+    "imported": "Data imported",
+    "deleteAll": "Delete all data",
+    "deleteTitle": "Delete all data?",
+    "deleteText": "Plants, photos, journal, chats and settings are erased from this device. This can't be undone.",
+    "typeDelete": "Type DELETE to confirm",
+    "deleteConfirm": "Delete everything",
+    "premium": "Premium (demo)",
+    "premiumOn": "Demo subscription active ({{plan}}). No payment is taken.",
+    "premiumOff": "You're on the free plan.",
+    "cancelPremium": "Cancel demo subscription",
+    "premiumCancelled": "Demo subscription cancelled",
+    "server": "Moss' brain",
+    "aiLive": "AI: live",
+    "aiMock": "AI: demo responses",
+    "serverOffline": "Server unreachable. Local features still work."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "Moss looked everywhere. Nothing here.",
+    "home": "Go home"
+  },
+  "notify": {
+    "body_one": "{{count}} plant task is due: {{names}}",
+    "body_other": "{{count}} plant tasks are due: {{names}}",
+    "test": "Test notification: Moss says hi!"
+  },
+  "milestones": {
+    "nice": "Nice!",
+    "share": "Share",
+    "first_plant": {
+      "title": "Your first plant!",
+      "body": "{{name}} just moved in. Your garden has begun."
+    },
+    "plants_5": {
+      "title": "Five plants!",
+      "body": "A proper little jungle is forming."
+    },
+    "plants_10": {
+      "title": "Ten plants!",
+      "body": "Double digits. You're a plant parent for real."
+    },
+    "plants_25": {
+      "title": "Twenty-five plants!",
+      "body": "That's not a collection, that's an ecosystem."
+    },
+    "first_identification": {
+      "title": "First identification",
+      "body": "You named a plant with a single photo. Moss is impressed."
+    },
+    "first_diagnosis": {
+      "title": "First diagnosis",
+      "body": "You looked closely and asked for help. That's what good plant parents do."
+    },
+    "first_garden_extra": {
+      "title": "A second garden",
+      "body": "More room to grow."
+    },
+    "streak_7": {
+      "title": "7-day streak",
+      "body": "A whole week of care. Your plants noticed."
+    },
+    "streak_30": {
+      "title": "30-day streak",
+      "body": "A month of showing up. Legendary."
+    },
+    "care_logs_50": {
+      "title": "50 care logs",
+      "body": "Fifty little acts of kindness."
+    },
+    "care_logs_200": {
+      "title": "200 care logs",
+      "body": "Two hundred! You're a plant whisperer."
+    },
+    "plant_recovered": {
+      "title": "Back from the brink",
+      "body": "{{name}} is thriving again. Great work."
+    },
+    "plant_anniversary_1m": {
+      "title": "One month together",
+      "body": "A month with {{name}}. Time flies when you're photosynthesising."
+    },
+    "plant_anniversary_1y": {
+      "title": "One year together",
+      "body": "A whole year with {{name}}. Happy plantiversary!"
+    },
+    "first_journal_photo": {
+      "title": "First journal photo",
+      "body": "The first page of a growth story."
+    },
+    "first_chat": {
+      "title": "First chat with Moss",
+      "body": "Ask me anything, any time."
+    }
+  }
+}

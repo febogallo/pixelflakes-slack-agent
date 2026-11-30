@@ -1,0 +1,686 @@
+{
+  "common": {
+    "back": "Atrás",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "loading": "Cargando…",
+    "retry": "Reintentar",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "search": "Buscar",
+    "skip": "Omitir",
+    "next": "Siguiente",
+    "offline": "Sin conexión. Lo local sigue funcionando.",
+    "needsConnection": "Necesita conexión",
+    "skipToContent": "Saltar al contenido"
+  },
+  "nav": {
+    "main": "Navegación principal",
+    "today": "Hoy",
+    "garden": "Jardín",
+    "scan": "Escanear",
+    "moss": "Moss",
+    "profile": "Perfil",
+    "search": "Buscar"
+  },
+  "errors": {
+    "generic": "Vaya, algo ha salido torcido",
+    "genericText": "Moss ya está en ello. Inténtalo de nuevo.",
+    "refused": "Moss no puede ayudar con esta.",
+    "storage": "Verdia no puede abrir su almacenamiento aquí. La navegación privada puede bloquearlo. Prueba en una ventana normal."
+  },
+  "placeholder": {
+    "title": "Moss todavía está construyendo esta pantalla",
+    "text": "Esta parte de Verdia llega muy pronto.",
+    "home": "Volver a Hoy",
+    "scanIntro": "¿Qué quieres revisar?"
+  },
+  "scan": {
+    "light": "Medidor de luz",
+    "history": "Escaneos recientes",
+    "demo": "Ver ejemplo",
+    "mode": {
+      "identify": {
+        "title": "Identificar",
+        "text": "Descubre qué planta es"
+      },
+      "diagnose": {
+        "title": "Diagnosticar",
+        "text": "¿Qué le pasa?"
+      },
+      "weed": {
+        "title": "¿Mala hierba?",
+        "text": "¿Se queda o se quita?"
+      },
+      "water": {
+        "title": "¿Necesita agua?",
+        "text": "Revisa la tierra"
+      },
+      "toxicity": {
+        "title": "Toxicidad",
+        "text": "¿Seguro con mascotas y niños?"
+      },
+      "light": {
+        "title": "Medidor de luz",
+        "text": "¿Cuánta luz hay aquí?"
+      }
+    }
+  },
+  "moss": {
+    "history": "Chats"
+  },
+  "profile": {
+    "wishlist": "Lista de deseos",
+    "memories": "Recuerdos",
+    "freePlan": "Plan gratuito",
+    "premiumPlan": "Premium (demo)",
+    "goPremium": "Hazte Premium",
+    "stats": "Tus estadísticas",
+    "usage": "Uso",
+    "stat": {
+      "plants": "Plantas",
+      "gardens": "Jardines",
+      "streak": "Racha",
+      "logs": "Cuidados"
+    },
+    "link": {
+      "wishlist": "Lista de deseos",
+      "memories": "Recuerdos",
+      "scanHistory": "Historial de escaneos",
+      "settings": "Ajustes",
+      "premium": "Premium",
+      "demo": "Ver ejemplo"
+    },
+    "about": "Verdia está hecha con cariño. Tus datos se quedan en este dispositivo."
+  },
+  "onboarding": {
+    "tagline": "Apunta, aprende, crece. Moss recuerda tu jardín.",
+    "mossAlt": "Moss, la bola de musgo de Verdia, saludando",
+    "getStarted": "Empezar",
+    "seeExample": "Ver un ejemplo",
+    "localNote": "Tus plantas viven en este dispositivo. Sin cuenta.",
+    "progress": "Paso {{step}} de {{total}}",
+    "goalsTitle": "¿Qué te trae por aquí?",
+    "goalsHint": "Elige todas las que quieras.",
+    "goal": {
+      "identify": "Identificar plantas",
+      "keep_alive": "Mantenerlas vivas",
+      "diagnose": "Diagnosticar problemas",
+      "pet_safety": "Seguridad para mascotas",
+      "garden_outdoor": "Jardín y balcón",
+      "journal": "Diario de fotos"
+    },
+    "experienceTitle": "Tu experiencia con plantas",
+    "experience": {
+      "beginner": "Principiante",
+      "some": "Algo",
+      "expert": "Experto"
+    },
+    "locationTitle": "¿Dónde están tus plantas?",
+    "locationHint": "Uso tu ubicación solo para adaptar los cuidados al tiempo: la lluvia, el calor y el aire seco cambian cuándo tienen sed. Puedes omitirlo.",
+    "gardenTitle": "Crea tu primer jardín",
+    "defaultGarden": "Mi casa",
+    "remindersTitle": "Recordatorios suaves",
+    "reminderTime": "Recuérdamelo a las",
+    "enableNotifications": "Activar notificaciones",
+    "limitation": "Los recordatorios solo aparecen mientras Verdia está abierta en una pestaña o instalada como app. Aún no hay notificaciones en segundo plano. En iPhone, añade Verdia a la pantalla de inicio primero (iOS 16.4+).",
+    "notifOn": "Notificaciones activadas.",
+    "notifDenied": "Las notificaciones están bloqueadas. Puedes permitirlas en los ajustes del navegador.",
+    "notifUnsupported": "Este navegador no admite notificaciones.",
+    "scanFirst": "Escanear mi primera planta",
+    "goToday": "Ir a Hoy"
+  },
+  "location": {
+    "currentLabel": "Ubicación actual",
+    "useMine": "Usar mi ubicación",
+    "locating": "Localizando…",
+    "searchLabel": "O busca una ciudad",
+    "searchPlaceholder": "Madrid, Londres…",
+    "unsupported": "Tu navegador no puede compartir la ubicación.",
+    "denied": "Se bloqueó el acceso a la ubicación. Busca una ciudad.",
+    "failed": "No pude obtener tu ubicación. Prueba a buscar una ciudad.",
+    "noResults": "No encontré lugares.",
+    "searchFailed": "Falló la búsqueda. Revisa tu conexión."
+  },
+  "today": {
+    "greeting": {
+      "morning": "Buenos días",
+      "afternoon": "Buenas tardes",
+      "evening": "Buenas noches"
+    },
+    "setLocation": "Añadir ubicación",
+    "weatherUnavailable": "Sin datos del tiempo",
+    "openForecast": "Abrir previsión de 7 días",
+    "forecastTitle": "Previsión de 7 días",
+    "todayShort": "Hoy",
+    "mossNote": "Nota de Moss",
+    "streak": "Racha de cuidados: {{count}} días",
+    "tasksTitle": "Hoy",
+    "comingUp": "Próximamente",
+    "treatments": "Tratamientos activos",
+    "taskCount_one": "{{count}} tarea",
+    "taskCount_other": "{{count}} tareas",
+    "quick": "Acciones rápidas",
+    "identify": "Identificar",
+    "diagnose": "Diagnosticar",
+    "askMoss": "Pregunta a Moss",
+    "emptyTitle": "Tu jardín está vacío",
+    "emptyText": "Añade tu primera planta y te preparo su calendario de cuidados.",
+    "addManually": "Añadir a mano",
+    "seeExample": "Ver ejemplo",
+    "allDone": "¡Todo al día!",
+    "allDoneText": "Nada te necesita ahora mismo. Ve a disfrutar de tus plantas.",
+    "allDoneStreak_one": "Racha de cuidados: {{count}} día. ¡Sigue así!",
+    "allDoneStreak_other": "Racha de cuidados: {{count}} días. ¡Sigue así!"
+  },
+  "dailyNote": {
+    "fallback": {
+      "0": "Domingo: buen día para revisar a esa planta que siempre exagera.",
+      "1": "Lunes. Hasta los brotes arrancan despacio.",
+      "2": "Truco del martes: gira una maceta un cuarto de vuelta para que todas reciban sol.",
+      "3": "Revisión de mitad de semana: mete un dedo en la tierra antes de regar.",
+      "4": "Jueves. Las hojas con polvo respiran mejor si las limpias. ¡Mini día de spa!",
+      "5": "¡Viernes! Tus plantas también te desean un fin de semana tranquilo.",
+      "6": "Sábado: día perfecto para una foto de tu hoja favorita."
+    }
+  },
+  "care": {
+    "type": {
+      "water": "Riego",
+      "fertilize": "Abonado",
+      "mist": "Pulverizar",
+      "prune": "Poda",
+      "rotate": "Girar",
+      "repot": "Trasplante",
+      "treatment": "Tratamiento"
+    },
+    "done": "Hecho",
+    "skip": "Omitir",
+    "snooze": "Posponer 1 d",
+    "doneFor": "Marcar {{task}} como hecho para {{name}}",
+    "skipFor": "Omitir {{task}} para {{name}}",
+    "snoozeFor": "Posponer {{task}} de {{name}} un día",
+    "doneToast": "¡Genial! {{name}} está cuidada.",
+    "skippedToast": "Omitido para {{name}}. Te lo recordaré pronto.",
+    "snoozedToast": "{{name}} puede esperar a mañana.",
+    "treatmentFinished": "Tratamiento terminado: ¿cómo se ve?",
+    "treatmentTag": "Tratamiento",
+    "overdueBy_one": "Atrasada {{count}} día",
+    "overdueBy_other": "Atrasada {{count}} días",
+    "dueToday": "Hoy",
+    "dueTomorrow": "Mañana",
+    "dueOn": "{{date}}",
+    "schedule": "Calendario de cuidados",
+    "treatments": "Tratamientos",
+    "history": "Historial de cuidados",
+    "noTasks": "Aún no hay cuidados programados.",
+    "noHistory": "Aún no hay registros. Marca una tarea como hecha y aparecerá aquí.",
+    "interval": "Cada {{interval}} d",
+    "intervalAdjusted": "Cada {{interval}} d (ajustado desde {{base}})",
+    "oneOff": "Una sola vez",
+    "customized": "tu calendario",
+    "editSchedule": "Editar calendario",
+    "recommended": "recomendado cada {{count}} d",
+    "everyDays": "Repetir cada (días)",
+    "overrideHint": "Tu intervalo sustituye a la recomendación. La estación y el tiempo siguen ajustando el riego.",
+    "resetInterval": "Volver a lo recomendado",
+    "pause": "Pausar esta tarea",
+    "resume": "Reanudar esta tarea",
+    "pausedDormancy": "Descansando esta estación hasta el {{date}}",
+    "pausedUser": "Pausada por ti",
+    "action": {
+      "done": "hecho",
+      "skipped": "omitido",
+      "snoozed": "pospuesto"
+    },
+    "profile": "Perfil de cuidados",
+    "light": "Luz",
+    "water": "Riego",
+    "humidity": "Humedad",
+    "temp": "Temperatura",
+    "soil": "Sustrato",
+    "difficulty": "Dificultad",
+    "humidityLevel": {
+      "low": "Baja",
+      "medium": "Media",
+      "high": "Alta"
+    },
+    "difficultyLevel": {
+      "easy": "Fácil",
+      "moderate": "Media",
+      "hard": "Exigente"
+    },
+    "reason": {
+      "season_spring": "Ritmo de primavera",
+      "season_summer": "Verano: antes",
+      "season_autumn": "Otoño: más espaciado",
+      "season_winter": "Invierno: más espaciado",
+      "pot_terracotta": "La terracota se seca rápido: antes",
+      "pot_fabric": "Maceta de tela: antes",
+      "pot_hanging_basket": "Cesta colgante: antes",
+      "pot_self_watering": "Autorriego: más espaciado",
+      "pot_in_ground": "En tierra: más espaciado",
+      "pot_plastic": "Maceta de plástico",
+      "pot_ceramic_glazed": "Maceta esmaltada",
+      "potSmall": "Maceta pequeña: antes",
+      "potLarge": "Maceta grande: más espaciado",
+      "noDrainage": "Sin drenaje: más espaciado",
+      "lightMore": "Sitio luminoso: antes",
+      "lightLess": "Sitio con poca luz: más espaciado",
+      "heat": "Calor: antes",
+      "dryAir": "Aire seco: antes",
+      "heatingDryAir": "La calefacción reseca el aire",
+      "rainForecast": "Lluvia prevista: pospuesto",
+      "dormancy": "Descansando en invierno",
+      "userInterval": "Tu calendario",
+      "skipped": "Omitido",
+      "snoozed": "Pospuesto",
+      "waterCheck": "Actualizado por revisión de riego"
+    }
+  },
+  "garden": {
+    "gardens": "Jardines",
+    "all": "Todas",
+    "newGarden": "Nuevo jardín",
+    "addPlant": "Añadir una planta",
+    "fabIdentify": "Identificar con la cámara",
+    "fabManual": "Añadir a mano",
+    "fabWishlist": "Desde la lista de deseos",
+    "sort": "Ordenar plantas",
+    "sortNext": "Próxima tarea",
+    "sortName": "Nombre",
+    "sortRecent": "Añadidas recientemente",
+    "needsAttention": "Necesita atención",
+    "nothingHere": "Nada coincide",
+    "emptyGardenTitle": "Este jardín no tiene plantas",
+    "emptyGardenText": "Añade una y te planifico sus cuidados.",
+    "notFound": "Ese jardín ya no existe",
+    "backToAll": "Volver a todos los jardines",
+    "plantCount_one": "{{count}} planta",
+    "plantCount_other": "{{count}} plantas",
+    "coveredShort": "cubierto",
+    "lightSaved": "Luz: {{band}}",
+    "edit": "Editar jardín",
+    "nextOverdue": "{{task}} atrasado",
+    "nextToday": "{{task}} hoy",
+    "nextIn_one": "{{task}} en {{count}} d",
+    "nextIn_other": "{{task}} en {{count}} d",
+    "newTitle": "Nuevo jardín",
+    "editTitle": "Editar jardín",
+    "name": "Nombre",
+    "namePlaceholder": "Salón, Balcón…",
+    "nameError": "Ponle un nombre (de 1 a 40 caracteres).",
+    "typeLabel": "Tipo",
+    "icon": "Icono",
+    "type": {
+      "indoor_room": "Habitación",
+      "office": "Oficina",
+      "greenhouse": "Invernadero",
+      "balcony": "Balcón",
+      "outdoor_garden": "Jardín exterior"
+    },
+    "covered": "Cubierto (con techo, sin lluvia)",
+    "coveredHint": "La previsión de lluvia no cambiará el riego aquí.",
+    "created": "{{name}} creado",
+    "deleted": "Jardín eliminado",
+    "delete": "Eliminar jardín",
+    "deleteTitle": "¿Eliminar {{name}}?",
+    "deleteEmpty": "Este jardín está vacío.",
+    "deleteWithPlants_one": "Tiene {{count}} planta. Muévela a otro jardín o elimínala con su historial.",
+    "deleteWithPlants_other": "Tiene {{count}} plantas. Muévelas a otro jardín o elimínalas con su historial.",
+    "moveTo": "Mover las plantas a",
+    "deletePlantsOption": "Eliminar también las plantas",
+    "moveAndDelete": "Mover plantas y eliminar jardín",
+    "deleteAll": "Eliminar jardín y plantas"
+  },
+  "light": {
+    "low": "Poca luz",
+    "medium": "Luz media",
+    "bright_indirect": "Luminoso, indirecto",
+    "direct": "Sol directo"
+  },
+  "health": {
+    "thriving": "Espléndida",
+    "ok": "Bien",
+    "needs_attention": "Necesita atención",
+    "sick": "Enferma",
+    "recovering": "Recuperándose",
+    "current": "Salud actual",
+    "updated": "Salud actualizada",
+    "activeDiagnosis": "Diagnóstico activo",
+    "active": "Activo",
+    "noActive": "Sin diagnóstico activo. ¡Tu planta me parece bien!",
+    "diagnoseAgain": "Diagnosticar de nuevo",
+    "stepProgress": "{{done}} de {{total}} hechos",
+    "stepDone": "Paso completado",
+    "treatmentProgress": "Tratamiento: {{done}} de {{total}} hechos",
+    "past": "Diagnósticos anteriores",
+    "healthyResult": "Revisión sana",
+    "diagStatus": {
+      "active": "activo",
+      "resolved": "resuelto",
+      "dismissed": "descartado"
+    },
+    "markRecovered": "Marcar como recuperada",
+    "recoveredTitle": "¿{{name}} ya está bien?",
+    "recoveredText": "Cerraré el tratamiento y pondré la salud en espléndida.",
+    "recoveredToast": "¡{{name}} vuelve a estar espléndida!",
+    "recoveredNote": "Recuperada"
+  },
+  "journal": {
+    "add": "Añadir entrada",
+    "emptyTitle": "Haz una primera foto de crecimiento",
+    "emptyText": "Una foto ahora hará un bonito antes y después más adelante.",
+    "kind": {
+      "note": "Nota",
+      "photo": "Foto",
+      "health": "Salud",
+      "diagnosis": "Diagnóstico",
+      "added": "Llegó al jardín",
+      "milestone": "Hito"
+    },
+    "height": "Altura: {{cm}} cm",
+    "photoAlt": "Foto del diario",
+    "newTitle": "Nueva entrada del diario",
+    "photos": "Fotos",
+    "addPhoto": "Añadir foto",
+    "photoN": "Foto {{n}}",
+    "removePhoto": "Quitar foto {{n}}",
+    "note": "Nota",
+    "notePlaceholder": "Una hoja nueva se está abriendo…",
+    "health": "Salud",
+    "noChange": "Sin cambios",
+    "heightLabel": "Altura (cm)",
+    "heightError": "Introduce una altura entre 0 y 1000 cm.",
+    "emptyError": "Añade primero una foto, nota, salud o altura.",
+    "saved": "Entrada guardada"
+  },
+  "info": {
+    "toxicity": "Toxicidad",
+    "cats": "Gatos",
+    "dogs": "Perros",
+    "children": "Niños",
+    "toxDisclaimer": "Información general, no consejo veterinario ni médico. Si alguien la ha comido, contacta ya con un veterinario, médico o toxicología.",
+    "toxUnknown": "Aún no hay datos de toxicidad. Ante la duda, aléjala de mascotas y niños.",
+    "light": "Luz",
+    "lightNeeded": "Necesita: {{band}}",
+    "lightPlaced": "Ubicada en: {{band}}",
+    "lightNotSet": "Ubicación sin indicar. Edita la planta para añadirla.",
+    "lightMatch": "buena combinación",
+    "lightMismatch": "no es lo ideal",
+    "funFact": "Dato curioso",
+    "alternatives": "Otras posibles coincidencias",
+    "family": "Familia",
+    "pot": "Maceta",
+    "noDrainage": "sin drenaje",
+    "acquired": "Adquirida"
+  },
+  "plant": {
+    "newTitle": "Añadir una planta",
+    "editTitle": "Editar planta",
+    "notFound": "No encuentro esa planta",
+    "needGarden": "Primero necesitas un jardín: ahí vivirá tu planta.",
+    "photoPreview": "Foto de la planta",
+    "addPhoto": "Añadir una foto",
+    "takePhoto": "Hacer foto",
+    "upload": "Subir",
+    "photoError": "No se pudo leer esa foto.",
+    "species": "Especie o nombre común",
+    "speciesPlaceholder": "Monstera, Potos, Albahaca…",
+    "speciesHint": "Escribe un nombre y genera un plan de cuidados.",
+    "speciesError": "Dime qué planta es.",
+    "nickname": "Apodo",
+    "nicknamePlaceholder": "Montse, Fernando…",
+    "garden": "Jardín",
+    "gardenError": "Elige un jardín.",
+    "carePlan": "Plan de cuidados",
+    "generate": "Generar plan de cuidados",
+    "generating": "Pensando…",
+    "profileSource": {
+      "identify": "De la identificación",
+      "care_plan": "Plan de cuidados con IA",
+      "default": "Plan básico",
+      "demo": "Ejemplo"
+    },
+    "profileSummary": "Riego cada {{water}} d · {{light}}",
+    "defaultProfileNote": "Usaré un plan general. Genera uno para esta especie para obtener cuidados a medida.",
+    "planOk": "Plan de cuidados listo.",
+    "planNoMatch": "No lo reconozco como planta. ¿Revisas la ortografía?",
+    "planError": "No pude generar el plan ahora. El plan básico sigue funcionando.",
+    "potSection": "Maceta",
+    "potType": "Tipo de maceta",
+    "potSize": "Diámetro de la maceta (cm)",
+    "drainage": "Tiene agujeros de drenaje",
+    "pot": {
+      "plastic": "Plástico",
+      "terracotta": "Terracota",
+      "ceramic_glazed": "Cerámica esmaltada",
+      "self_watering": "Autorriego",
+      "fabric": "Tela",
+      "hanging_basket": "Cesta colgante",
+      "in_ground": "En tierra"
+    },
+    "placementSection": "Ubicación",
+    "light": "Luz donde está",
+    "lightUnknown": "No lo sé",
+    "needsLight": "A esta especie le gusta: {{band}}.",
+    "measure": "Medir",
+    "nearWindow": "Cerca de una ventana",
+    "lastWatered": "Último riego",
+    "lastWateredOption": {
+      "today": "Hoy",
+      "1-3d": "Hace 1 a 3 días",
+      "4-7d": "Hace 4 a 7 días",
+      "gt1w": "Hace más de una semana",
+      "unknown": "No me acuerdo"
+    },
+    "acquired": "Fecha de adquisición",
+    "notes": "Notas",
+    "save": "Añadir a mi jardín",
+    "added": "¡{{name}} se ha unido al jardín!",
+    "more": "Más opciones",
+    "openPhoto": "Abrir foto",
+    "noPhoto": "Aún sin foto",
+    "askMoss": "Pregunta a Moss sobre esta planta",
+    "sections": "Secciones de la planta",
+    "tab": {
+      "care": "Cuidados",
+      "journal": "Diario",
+      "health": "Salud",
+      "info": "Info"
+    },
+    "edit": "Editar planta",
+    "move": "Mover a otro jardín",
+    "moved": "Movida a {{garden}}",
+    "archive": "Archivar",
+    "archived": "{{name}} archivada",
+    "delete": "Eliminar planta",
+    "deleteTitle": "¿Eliminar {{name}}?",
+    "deleteText": "También se eliminan sus tareas, historial de cuidados, diario y fotos. No se puede deshacer.",
+    "deleted": "{{name}} eliminada"
+  },
+  "tox": {
+    "non_toxic": "No tóxica",
+    "mild": "Leve",
+    "moderate": "Moderada",
+    "severe": "Grave",
+    "unknown": "Desconocida"
+  },
+  "premium": {
+    "title": "Hazte Premium con Moss",
+    "subtitle": "Escaneos y chats ilimitados, y un poco más de magia.",
+    "benefit": {
+      "unlimited": "Identificaciones y diagnósticos ilimitados",
+      "chat": "Chat ilimitado con Moss",
+      "weather": "Cuidados avanzados según el tiempo",
+      "memories": "Exportar recuerdos"
+    },
+    "reason": {
+      "identify": "Has usado tus {{count}} identificaciones gratis de esta semana",
+      "diagnose": "Has usado tus {{count}} diagnósticos gratis de esta semana",
+      "quickScan": "Has usado tus {{count}} escaneos rápidos gratis de esta semana",
+      "chat": "Has usado tus {{count}} mensajes gratis de hoy"
+    },
+    "plans": "Planes",
+    "weekly": "Semanal",
+    "yearly": "Anual",
+    "bestValue": "Mejor precio",
+    "perWeek": "{{price}}/semana",
+    "perWeekOnly": "por semana",
+    "start": "Empezar prueba gratis",
+    "already": "La demo Premium está activa",
+    "demoNotice": "Modo demo: no se cobra nada",
+    "demoShort": "Demo: no se cobra nada",
+    "trialNote": "Prueba gratis de 7 días. Esto es una demo: no se cobra nada y no hay datos de tarjeta.",
+    "restore": "Restaurar compras",
+    "later": "Quizá luego",
+    "nothingToRestore": "Nada que restaurar en la demo",
+    "activated": "Demo Premium activada: sin cargo"
+  },
+  "quota": {
+    "feature": {
+      "identify": "Identificaciones",
+      "diagnose": "Diagnósticos",
+      "quickScan": "Escaneos rápidos",
+      "chat": "Chat con Moss hoy"
+    },
+    "unlimited": "Ilimitado",
+    "left": "Quedan {{left}} de {{total}}",
+    "resets": "Se reinicia el {{date}}"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "general": "General",
+    "language": "Idioma",
+    "units": "Unidades",
+    "unit": {
+      "metric": "Métricas",
+      "imperial": "Imperiales"
+    },
+    "unitsHint": "Solo de visualización. Los datos se guardan en métrico.",
+    "theme": "Tema",
+    "themeOption": {
+      "system": "Según el dispositivo",
+      "light": "Claro",
+      "dark": "Oscuro"
+    },
+    "location": "Ubicación",
+    "clearLocation": "Borrar ubicación",
+    "hemisphere": "Hemisferio (para las estaciones)",
+    "hemi": {
+      "auto": "Automático",
+      "north": "Norte",
+      "south": "Sur"
+    },
+    "reminders": "Recordatorios",
+    "reminderTime": "Hora del recordatorio",
+    "notifications": "Notificación diaria",
+    "testNotification": "Enviar notificación de prueba",
+    "testSent": "Notificación de prueba enviada",
+    "light": "Medidor de luz",
+    "calibration": "Calibración: ×{{value}}",
+    "resetCalibration": "Restablecer calibración",
+    "data": "Tus datos",
+    "dataHint": "Todo vive en este dispositivo. Exporta una copia de vez en cuando.",
+    "export": "Exportar datos (JSON)",
+    "exported": "Copia descargada",
+    "import": "Importar datos",
+    "importTitle": "¿Reemplazar todo?",
+    "importText": "Importar reemplaza todas las plantas, fotos e historial de este dispositivo.",
+    "importConfirm": "Reemplazar mis datos",
+    "importInvalid": "Ese archivo no es una exportación de Verdia.",
+    "imported": "Datos importados",
+    "deleteAll": "Eliminar todos los datos",
+    "deleteTitle": "¿Eliminar todos los datos?",
+    "deleteText": "Se borran plantas, fotos, diario, chats y ajustes de este dispositivo. No se puede deshacer.",
+    "typeDelete": "Escribe DELETE para confirmar",
+    "deleteConfirm": "Eliminar todo",
+    "premium": "Premium (demo)",
+    "premiumOn": "Suscripción demo activa ({{plan}}). No se cobra nada.",
+    "premiumOff": "Estás en el plan gratuito.",
+    "cancelPremium": "Cancelar suscripción demo",
+    "premiumCancelled": "Suscripción demo cancelada",
+    "server": "El cerebro de Moss",
+    "aiLive": "IA: en vivo",
+    "aiMock": "IA: respuestas de demostración",
+    "serverOffline": "Servidor inaccesible. Lo local sigue funcionando."
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "Moss ha buscado por todas partes. Aquí no hay nada.",
+    "home": "Ir al inicio"
+  },
+  "notify": {
+    "body_one": "{{count}} tarea de plantas pendiente: {{names}}",
+    "body_other": "{{count}} tareas de plantas pendientes: {{names}}",
+    "test": "Notificación de prueba: ¡Moss te saluda!"
+  },
+  "milestones": {
+    "nice": "¡Genial!",
+    "share": "Compartir",
+    "first_plant": {
+      "title": "¡Tu primera planta!",
+      "body": "{{name}} acaba de mudarse. Tu jardín ha empezado."
+    },
+    "plants_5": {
+      "title": "¡Cinco plantas!",
+      "body": "Se está formando una selvita."
+    },
+    "plants_10": {
+      "title": "¡Diez plantas!",
+      "body": "Dos cifras. Ya eres padre o madre de plantas de verdad."
+    },
+    "plants_25": {
+      "title": "¡Veinticinco plantas!",
+      "body": "Eso no es una colección, es un ecosistema."
+    },
+    "first_identification": {
+      "title": "Primera identificación",
+      "body": "Has puesto nombre a una planta con una sola foto. Moss está impresionado."
+    },
+    "first_diagnosis": {
+      "title": "Primer diagnóstico",
+      "body": "Miraste de cerca y pediste ayuda. Eso hacen los buenos cuidadores."
+    },
+    "first_garden_extra": {
+      "title": "Un segundo jardín",
+      "body": "Más espacio para crecer."
+    },
+    "streak_7": {
+      "title": "Racha de 7 días",
+      "body": "Una semana entera de cuidados. Tus plantas lo han notado."
+    },
+    "streak_30": {
+      "title": "Racha de 30 días",
+      "body": "Un mes presentándote. Legendario."
+    },
+    "care_logs_50": {
+      "title": "50 cuidados",
+      "body": "Cincuenta pequeños gestos de cariño."
+    },
+    "care_logs_200": {
+      "title": "200 cuidados",
+      "body": "¡Doscientos! Eres un susurrador de plantas."
+    },
+    "plant_recovered": {
+      "title": "Salvada por los pelos",
+      "body": "{{name}} vuelve a estar espléndida. Buen trabajo."
+    },
+    "plant_anniversary_1m": {
+      "title": "Un mes juntos",
+      "body": "Un mes con {{name}}. El tiempo vuela cuando haces la fotosíntesis."
+    },
+    "plant_anniversary_1y": {
+      "title": "Un año juntos",
+      "body": "¡Un año entero con {{name}}! ¡Feliz plantaversario!"
+    },
+    "first_journal_photo": {
+      "title": "Primera foto del diario",
+      "body": "La primera página de una historia de crecimiento."
+    },
+    "first_chat": {
+      "title": "Primera charla con Moss",
+      "body": "Pregúntame lo que quieras, cuando quieras."
+    }
+  }
+}
