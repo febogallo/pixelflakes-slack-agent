@@ -25,7 +25,7 @@ button { font: inherit; color: inherit; }
 /* Tipos */
 .titular {
   font-family: var(--f-titular); font-weight: 700; text-transform: uppercase;
-  line-height: .9; letter-spacing: -0.02em; margin: 0;
+  line-height: 1.04; letter-spacing: -0.02em; margin: 0;
 }
 .antetitulo {
   font-family: var(--f-cifra); font-weight: 400; letter-spacing: .12em; text-transform: uppercase; line-height: 1;

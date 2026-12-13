@@ -1,0 +1,310 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "El siete de junio de dos mil diecisiete, un banco español de los grandes se vendió por un euro.",
+  "oido": "El 7 de junio de 2017, un banco español de los grandes se vendió por un euro."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Quien tenía sus ahorros en acciones de ese banco perdió toda la inversión.",
+  "oido": "Quien tenía sus ahorros en acciones de ese banco perdió toda la inversión."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Hoy hablamos de riesgo: qué es, cuánto puedes aguantar y cuál es el que no tiene excusa.",
+  "oido": "Hoy hablamos de riesgo, que es cuanto puedes aguantar y cuál es el que no tiene excusa."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Era el Banco Popular. El Banco Central Europeo declaró que no podía seguir funcionando por sí solo.",
+  "oido": "Era el Banco Popular. El Banco Central Europeo declaró que no podía seguir funcionando por sí solo."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Al día siguiente, la Junta Única de Resolución, el organismo europeo que gestiona las quiebras de bancos, transfirió todas sus acciones al Banco Santander por un euro.",
+  "oido": "Al día siguiente, la junta única de resolución, el organismo europeo que gestiona las quiebras de bancos, transfirió todas sus acciones al Banco Santander por un euro."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Los accionistas perdieron lo invertido. Es el ejemplo español más claro de lo que cuesta meter todo en una sola empresa.",
+  "oido": "Los accionistas perdieron lo invertido. Es el ejemplo español más claro de lo que cuesta meter todo en una sola empresa."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Primero, qué es el riesgo. La gente mezcla dos cosas muy distintas.",
+  "oido": "Primero que es el riesgo, la gente mezcla dos cosas muy distintas."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 0.962,
+  "texto": "Volatilidad es cuánto sube y baja el precio por el camino. Incomoda, pero si el negocio sigue vivo y tú no vendes, el precio puede recuperarse.",
+  "oido": "Volatilidad es cuando sube y baja el precio por el camino. Incomoda, pero si el negocio sigue vivo y tú no vendes, el precio puede recuperarse."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Pérdida permanente es cuando el dinero no vuelve: la empresa quiebra, o tú vendes en el suelo, o pagaste un precio disparatado.",
+  "oido": "Pérdida permanente es cuando el dinero no vuelve. La empresa quiebra o tú vendes en el suelo o pagaste un precio disparatado."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "La primera se aguanta. La segunda se evita.",
+  "oido": "La primera se aguanta, la segunda se evita."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Ahora, tres palancas que siempre van juntas: rentabilidad, riesgo y liquidez.",
+  "oido": "Ahora tres palancas que siempre van juntas, rentabilidad, riesgo y liquidez."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Si alguien te ofrece más rentabilidad esperada, te está pidiendo más riesgo, más tiempo bloqueado, o las dos cosas. Si te promete mucha y sin riesgo, desconfía.",
+  "oido": "Si alguien te ofrece más rentabilidad esperada, te está pidiendo más riesgo, más tiempo bloqueado o las dos cosas. Si te promete mucha y sin riesgo desconfía."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Liquidez es lo rápido que puedes convertir algo en dinero sin perder valor. Una cuenta tiene mucha; un piso, poca.",
+  "oido": "Liquidez es lo rápido que puedes convertir algo en dinero sin perder valor. Una cuenta tiene mucha, un piso poca."
+ },
+ {
+  "e": 3,
+  "i": 3,
+  "parecido": 0.969,
+  "texto": "Y el horizonte decide cuánto riesgo puedes permitirte: el dinero que necesitas dentro de uno o dos años no debería estar en bolsa; el de dentro de veinte puede aguantar sus vaivenes.",
+  "oido": "Y el horizonte decide cuánto riesgo puedes permitirte. El dinero que necesitas dentro de uno o dos años no debería estar en bolsa. El de dentro de veinte puede aguantar sus baivenes."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Este mapa es orientativo: ordena los activos por riesgo y rentabilidad esperada, no por lo que va a pasar.",
+  "oido": "Este mapa es orientativo, ordena los activos por riesgo y rentabilidad esperada, no por lo que va a pasar."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "En la esquina tranquila, cuentas y depósitos, con poca rentabilidad. Más arriba, Letras del Tesoro, bonos y fondos mixtos.",
+  "oido": "En la esquina tranquila cuentas y depósitos con poca rentabilidad, más arriba letras del tesoro, bonos y fondos mixtos."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "La bolsa mundial diversificada ofrece más rentabilidad esperada, con caídas fuertes por el camino. Una acción suelta tiene más riesgo para una rentabilidad esperada parecida.",
+  "oido": "La Bolsa Mundial Diversificada ofrece más rentabilidad esperada, con caídas fuertes por el camino. Una acción suelta tiene más riesgo para una rentabilidad esperada parecida."
+ },
+ {
+  "e": 4,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y en la punta están las criptomonedas, donde nadie sabe bien qué rentabilidad esperar.",
+  "oido": "Y en la punta están las criptomonedas, donde nadie sabe bien qué rentabilidad esperar."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 0.98,
+  "texto": "Diversificar es no poner todos los huevos en la misma cesta. Suena a refrán, pero es de las pocas ventajas casi gratis que ofrece la inversión.",
+  "oido": "Diversificar es no poner todos los huevos en la misma cesta. Suena refrán, pero es de las pocas ventajas casi gratis que ofrece la inversión."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 0.947,
+  "texto": "Una sola empresa puede quebrar, como Popular. Miles de empresas de decenas de países no quiebran a la vez.",
+  "oido": "Una sola empresa puede quebrar como popular. Miles de empresas de decenas de países no quebran a la vez."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Cuidado con la tuya: si trabajas en una empresa, tu sueldo ya depende de ella. Si además tu ahorro está en sus acciones, una mala racha te quita las dos cosas a la vez.",
+  "oido": "Cuidado con la tuya, si trabajas en una empresa, tu sueldo ya depende de ella. Si además tu ahorro está en sus acciones, una mala racha te quita las dos cosas a la vez."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Un fondo indexado global reparte tu dinero entre miles de empresas. Lo vemos en la lección de fondos indexados.",
+  "oido": "Un fondo indexado global reparte tu dinero entre miles de empresas, lo vemos en la lección de fondos indexados."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "¿Cuánto pueden caer las bolsas? Mucho más de lo que imaginas cuando todo va bien.",
+  "oido": "Cuanto pueden caer las bolsas, mucho más de lo que imaginas cuando todo va bien."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 0.914,
+  "texto": "El índice estadounidense Standard and Poor's quinientos cayó casi un cincuenta por ciento entre dos mil y dos mil dos, y cerca del cincuenta y siete entre dos mil siete y dos mil nueve.",
+  "oido": "El índice estadounidense Standard Ampoors 500 cayó casi un 50% entre 2000 y 2002 y cerca del 57% entre 2007 y 2009."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En dos mil veinte perdió treinta y cuatro por ciento en poco más de un mes.",
+  "oido": "En 2020, perdió 34% en poco más de un mes."
+ },
+ {
+  "e": 6,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "El Ibex treinta y cinco español, entre dos mil siete y julio de dos mil doce, perdió más del sesenta por ciento.",
+  "oido": "El Ibex 35 español, entre 2007 y julio de 2012, perdió más del 60%."
+ },
+ {
+  "e": 6,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Son caídas de máximo a mínimo, y no avisan.",
+  "oido": "Son caídas de máximo a mínimo y no avisan."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "¿Y cuánto se tardó en recuperar? Medido desde el máximo anterior hasta volver a él.",
+  "oido": "Y cuánto se tardó en recuperar, medido desde el máximo anterior hasta volver a él."
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 0.941,
+  "texto": "Tras el máximo del año dos mil, el Standard and Poor's quinientos tardó más de siete años. Tras el de dos mil siete, unos cinco años y medio. Tras la pandemia, unos seis meses.",
+  "oido": "Tras el máximo del año 2000, el Standard Unports 500 tardó más de siete años. Tras el de 2007, unos cinco años y medio tras la pandemia, unos seis meses."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 0.96,
+  "texto": "El Ibex treinta y cinco tardó casi dieciocho años, hasta octubre de dos mil veinticinco, sin contar dividendos. Con ellos reinvertidos, algo menos de diez.",
+  "oido": "El Ibex 35 tardó casi 18 años, hasta octubre de 2025, sin contar dividendos, con ellos reenvertidos algo menos de 10."
+ },
+ {
+  "e": 7,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Esta es la factura del riesgo: aguantar la espera.",
+  "oido": "Esta es la factura del riesgo aguantar la espera."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Hay una trampa matemática. Si pierdes el cincuenta por ciento, no necesitas ganar cincuenta para volver: necesitas ganar cien.",
+  "oido": "Hay una trampa matemática, si pierdes el 50% no necesitas ganar 50 para volver, necesitas ganar 100."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Veinte mil euros que caen a diez mil tienen que duplicarse. Si la caída es de treinta y cuatro, como en dos mil veinte, hace falta ganar algo más del cincuenta y uno.",
+  "oido": "20.000 euros que caen a 10.000 tienen que duplicarse. Si la caída es de 34 como en 2020 hace falta ganar algo más del 51."
+ },
+ {
+  "e": 8,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Por eso proteger lo que no puedes perder importa tanto como ganar.",
+  "oido": "Por eso proteger lo que no puedes perder importa tanto como ganar."
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 0.927,
+  "texto": "Tu tolerancia real al riesgo no es la que dices en calma, sino la que tienes con el saldo en rojo.",
+  "oido": "Tu tolerancia real al riesgo no es la que dices en calma, sino la que tienes con el saldo enrojo."
+ },
+ {
+  "e": 9,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Imagina veinte mil euros invertidos que, en tres meses, valen trece mil doscientos.",
+  "oido": "Imagina 20.000 euros invertidos que en tres meses valen 13.200."
+ },
+ {
+  "e": 9,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Pregúntate qué harías: ¿dormirías?, ¿venderías?, ¿comprarías más? Quien vende en pánico convierte la volatilidad en pérdida permanente.",
+  "oido": "Pregúntate qué harías, dormirías, venderías, comprarías más. Quien vende en pánico convierte la volatilidad en pérdida permanente."
+ },
+ {
+  "e": 9,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Si la respuesta te incomoda, la solución no es adivinar el mercado, sino reducir la parte en bolsa hasta una cifra con la que sí aguantes.",
+  "oido": "Si la respuesta te incomoda, la solución no es adivinar el mercado, sino reducir la parte en bolsa hasta una cifra con la que sí aguantes."
+ },
+ {
+  "e": 10,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Si te quedas con una sola idea: sin riesgo no hay rentabilidad, pero el riesgo concentrado en una sola cesta no te lo pagan.",
+  "oido": "Si te quedas con una sola idea, sin riesgo no hay rentabilidad, pero el riesgo concentrado en una sola cesta no te lo pagan."
+ },
+ {
+  "e": 11,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Tres principios para llevarte.",
+  "oido": "tres principios para llevarte."
+ },
+ {
+  "e": 11,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Uno: la volatilidad se aguanta, la pérdida permanente se evita.",
+  "oido": "Uno, la volatilidad se aguanta, la pérdida permanente se evita."
+ },
+ {
+  "e": 11,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Dos: el dinero que necesitas pronto no va a la bolsa.",
+  "oido": "Dos, el dinero que necesitas pronto no va a la bolsa."
+ },
+ {
+  "e": 11,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Tres: no pongas todos los huevos en la misma cesta, ni en la empresa donde trabajas.",
+  "oido": "Tres, no pongas todos los huevos en la misma cesta ni en la empresa donde trabajas."
+ },
+ {
+  "e": 11,
+  "i": 4,
+  "parecido": 0.962,
+  "texto": "Tu tarea: calcula qué porcentaje de tu patrimonio está en un solo sitio y qué harías si esa parte cayera un treinta y cuatro por ciento.",
+  "oido": "Tu tarea calcula que porcentaje de tu patrimonio está en un solo sitio y que haría si esa parte cayera un 34%."
+ }
+]

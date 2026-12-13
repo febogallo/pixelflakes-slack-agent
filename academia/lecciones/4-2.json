@@ -262,13 +262,7 @@
           },
           {
             "fecha": "2006",
-            "texto": "Más de 350.000 ahorradores",
-            "tono": "duele",
-            "en": 1
-          },
-          {
-            "fecha": "Fiscalía",
-            "texto": "Desfase ≈ 3.500 M€",
+            "texto": "350.000 ahorradores, ≈ 3.500 M€",
             "tono": "duele",
             "en": 1
           },
@@ -276,7 +270,7 @@
             "fecha": "2014",
             "texto": "Fórum: segundo pago, del 10,5 %",
             "tono": "neutro",
-            "en": 1
+            "en": 2
           },
           {
             "fecha": "Hoy",

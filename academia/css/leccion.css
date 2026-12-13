@@ -126,7 +126,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 
 /* lista */
 .ls-items { position: absolute; left: var(--pad); top: 22%; width: 57%; list-style: none; margin: 0; padding: 0; }
-.ls-items li { display: grid; grid-template-columns: auto 1fr; gap: .8em; align-items: start; padding: .55em 0; border-top: 1px solid var(--rule); font-size: var(--fs-cuerpo); line-height: 1.22; }
+.ls-items li { display: grid; grid-template-columns: auto 1fr; gap: .8em; align-items: start; padding: .55em 0; border-top: 1px solid var(--rule); font-size: calc(var(--fs-cuerpo) * 1.22); line-height: 1.22; }
 .ls-items.n5 li, .ls-items.n4 li { padding: .4em 0; }
 .ls-texto { font-weight: 600; }
 .ls-detalle { font-size: var(--fs-peq); color: var(--ink-2); margin-top: .15em; font-weight: 400; }
@@ -154,7 +154,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 
 /* píldora */
 .pl-caja { position: absolute; left: 14%; right: 14%; top: 50%; transform: translateY(-50%); text-align: center; }
-.pl-texto { font-size: clamp(19px, 4.5cqw, 62px); line-height: .98; }
+.pl-texto { font-size: clamp(19px, 4.5cqw, 62px); line-height: 1.1; }
 .pl-firma { margin-top: 1.1em; font-size: var(--fs-lab); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
 
 /* cierre */
@@ -166,7 +166,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .ci-hueco { width: max(12px, 2.3cqw); height: max(12px, 2.3cqw); margin-top: .05em; margin-right: .35em; }
 .ci-num { font-family: var(--f-cuerpo); font-size: var(--fs-lab); font-weight: 600; color: var(--grey); padding-top: .25em; }
 .ci-tarea { position: absolute; right: var(--pad); top: 50%; transform: translateY(-50%); width: 39%; background: var(--paper-2); border: 1px solid var(--ink); padding: 2.4cqw; }
-.ci-tarea-tit { font-size: clamp(15px, 3.1cqw, 42px); line-height: .95; margin-bottom: .45em; }
+.ci-tarea-tit { font-size: clamp(15px, 3.1cqw, 42px); line-height: 1.08; margin-bottom: .45em; }
 .ci-pasos { margin: 0 0 .6em; padding-left: 1.3em; font-size: var(--fs-peq); line-height: 1.3; }
 .ci-pasos li { margin: .2em 0; }
 .ci-hecho { font-size: var(--fs-peq); line-height: 1.3; border-top: 1px solid var(--ink); padding-top: .5em; }
