@@ -1,0 +1,856 @@
+{
+  "id": "4-2",
+  "modulo": 4,
+  "orden": 2,
+  "titulo": "Alternativos: coleccionables, oro, cripto y crowdfunding",
+  "idea": "Los alternativos pueden ser una pasión, pero no dan renta y cuestan mucho entrar y salir: trátalos como un satélite pequeño de dinero que puedas perder y pásalos por cinco preguntas antes de comprar.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "En noviembre de dos mil veinticinco, un retrato de Klimt se vendió por doscientos treinta y seis millones de dólares, y más de treinta y uno de esos millones fueron la comisión de la casa de subastas.",
+        "Detrás de cada historia de revalorización hay costes que no salen en el titular.",
+        "Hoy vas a ver qué hay de verdad en el arte, los coches, los relojes, el oro, las criptomonedas y el crowdfunding."
+      ],
+      "visual": {
+        "antetitulo": "Módulo 4 · Lección 2",
+        "titular": "Alternativos: pasión y letra pequeña",
+        "sub": "Arte, coches, relojes, oro, cripto, crowdfunding"
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "La idea",
+      "narracion": [
+        "La idea: un alternativo puede ser una gran pasión, pero rara vez es una buena base para tu patrimonio.",
+        "Atraen por las historias: en dos mil veintidós, un Mercedes de mil novecientos cincuenta y cinco se vendió por ciento treinta y cinco millones de euros, el coche más caro jamás subastado.",
+        "Lo que no sale en la foto: un cuadro o un reloj no pagan dividendos ni alquiler.",
+        "Solo ganas si alguien paga más que tú, después de comisiones, seguro, custodia y dudas sobre su autenticidad."
+      ],
+      "visual": {
+        "titulo": "El brillo y la factura",
+        "a": {
+          "rotulo": "Lo que atrae",
+          "tono": "neutro",
+          "puntos": [
+            {
+              "texto": "Mercedes 300 SLR: 135 M€ (2022)",
+              "en": 1
+            },
+            {
+              "texto": "Klimt: 236,4 M$ (2025)",
+              "en": 1
+            },
+            {
+              "texto": "Algo que tocas y disfrutas",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "Lo que no se cuenta",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Sin dividendos ni rentas",
+              "en": 2
+            },
+            {
+              "texto": "Comisiones al comprar y al vender",
+              "en": 3
+            },
+            {
+              "texto": "Seguro, custodia, mantenimiento",
+              "en": 3
+            },
+            {
+              "texto": "Autenticidad y venta lenta",
+              "en": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "El peaje",
+      "narracion": [
+        "Veamos el peaje de una subasta.",
+        "En las grandes casas internacionales, el comprador paga encima del precio de martillo una prima del veintisiete o el veintiocho por ciento en los tramos más bajos, más impuestos.",
+        "Si pujas diez mil euros, pagas doce mil setecientos; al revender, el vendedor suele dejar en torno a un diez por ciento.",
+        "Necesitas un martillo de unos catorce mil cien euros solo para quedarte igual: un cuarenta y uno por ciento de subida, sin contar seguro ni custodia."
+      ],
+      "visual": {
+        "titulo": "Ida y vuelta en subasta",
+        "unidad": "€",
+        "barras": [
+          {
+            "etiqueta": "Martillo al comprar",
+            "valor": 10000,
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "etiqueta": "Pagas con prima 27 %",
+            "valor": 12700,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Martillo para no perder",
+            "valor": 14111,
+            "tono": "duele",
+            "en": 3
+          }
+        ],
+        "nota": "Prima 27 % y comisión de venta 10 %, sin IVA ni seguro"
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Los índices",
+      "narracion": [
+        "Los índices de coleccionables existen, pero miden sobre todo lo que se vende bien; lo que nadie quiere ni llega a subasta: es el sesgo de supervivencia.",
+        "Aun así, el índice de inversiones de lujo de Knight Frank cerró dos mil veinticinco con un cero coma cuatro por ciento negativo, tras dos años de pérdidas.",
+        "Los relojes de segunda mano, según Morgan Stanley y WatchCharts, siguen cerca de un treinta por ciento por debajo de su pico de dos mil veintidós.",
+        "Y el mercado mundial del arte subió un cuatro por ciento en dos mil veinticinco tras dos años de caídas, sin recuperar aún el nivel de dos mil veintidós."
+      ],
+      "visual": {
+        "titulo": "Lo que dicen los índices",
+        "items": [
+          {
+            "texto": "Sesgo de supervivencia",
+            "detalle": "Lo invendible no entra en la media",
+            "tono": "duele",
+            "en": 0
+          },
+          {
+            "texto": "Knight Frank 2025: −0,4 %",
+            "detalle": "Tras dos años de caídas",
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "texto": "Relojes: ≈ −29 % desde 2022",
+            "detalle": "Morgan Stanley y WatchCharts, 2026",
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "texto": "Arte: 59.600 M$ en 2025, +4 %",
+            "detalle": "Aún por debajo de 2022",
+            "tono": "neutro",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "curvas",
+      "chip": "El oro",
+      "narracion": [
+        "El oro tampoco da renta, pero cumple otro papel: un seguro frente a crisis y frente a la pérdida de valor del dinero.",
+        "No es estable: tras el máximo de mil novecientos ochenta pasó casi veinte años cayendo, y entre dos mil once y dos mil quince perdió casi la mitad.",
+        "En enero de dos mil veintiséis superó los cinco mil quinientos dólares la onza, y a mediados de diciembre ronda los tres mil setecientos: cerca de un tercio menos.",
+        "Físico, el oro de inversión no paga impuesto sobre el valor añadido, pero pagas una prima de entre el dos y el ocho por ciento según la pieza; un e te ce de oro físico cobra en torno al cero coma doce por ciento al año."
+      ],
+      "visual": {
+        "titulo": "Oro: dólares por onza (hitos)",
+        "ejeX": "años",
+        "unidad": "$",
+        "series": [
+          {
+            "nombre": "Oro",
+            "tono": "neutro",
+            "en": 1,
+            "puntos": [
+              [
+                1980,
+                850
+              ],
+              [
+                1999,
+                255
+              ],
+              [
+                2011.7,
+                1920
+              ],
+              [
+                2015.9,
+                1050
+              ],
+              [
+                2025.98,
+                4550
+              ],
+              [
+                2026.08,
+                5500
+              ],
+              [
+                2026.95,
+                3730
+              ]
+            ]
+          }
+        ],
+        "marcas": [
+          {
+            "x": 1999,
+            "y": 255,
+            "texto": "≈ 250 $ en 1999",
+            "en": 1
+          },
+          {
+            "x": 2015.9,
+            "y": 1050,
+            "texto": "−45 % desde 2011",
+            "en": 1
+          },
+          {
+            "x": 2026.08,
+            "y": 5500,
+            "texto": "> 5.500 $ ene. 2026",
+            "en": 2
+          },
+          {
+            "x": 2026.95,
+            "y": 3730,
+            "texto": "≈ 3.730 $ dic. 2026",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "Cripto",
+      "narracion": [
+        "Las criptomonedas son el extremo de la volatilidad.",
+        "Bitcoin tocó unos ciento veintiséis mil dólares en octubre de dos mil veinticinco y a primeros de diciembre de dos mil veintiséis bajó de cuarenta y dos mil: dos tercios menos.",
+        "No es nuevo: cayó un ochenta y cuatro por ciento en dos mil dieciocho y un setenta y siete en dos mil veintidós.",
+        "Desde julio de dos mil veintiséis, el reglamento europeo MiCA exige en España plataformas autorizadas, lo que protege tu custodia pero no el precio.",
+        "Y Hacienda grava las ganancias entre el diecinueve y el treinta por ciento, también cuando cambias una cripto por otra."
+      ],
+      "visual": {
+        "valor": "−67 %",
+        "etiqueta": "Bitcoin: de 126.000 $ (oct. 2025) a 41.000 $",
+        "nota": "Caídas previas: −84 % (2018) y −77 % (2022)",
+        "tono": "duele",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "linea_tiempo",
+      "chip": "Señales de estafa",
+      "narracion": [
+        "En mayo de dos mil seis, la Audiencia Nacional intervino Fórum Filatélico y Afinsa, que vendían sellos como inversión con una revalorización pactada.",
+        "Afectó a unos trescientos cincuenta mil ahorradores, con un agujero de unos tres mil quinientos millones de euros según la Fiscalía.",
+        "La lección vale para cualquier bien tangible, cripto o plataforma: una rentabilidad alta y segura es la primera señal de alarma.",
+        "Antes de poner un euro, busca la entidad en la lista de advertencias de la comisión nacional del mercado de valores, la de los chiringuitos financieros."
+      ],
+      "visual": {
+        "titulo": "Fórum y Afinsa: el aviso",
+        "hitos": [
+          {
+            "fecha": "Mayo 2006",
+            "texto": "Intervención judicial de ambas",
+            "tono": "duele",
+            "en": 0
+          },
+          {
+            "fecha": "2006",
+            "texto": "≈ 350.000 ahorradores afectados",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "fecha": "Fiscalía",
+            "texto": "Desfase ≈ 3.500 M€",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "fecha": "2014",
+            "texto": "Fórum: pago del 10,5 % de créditos",
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "fecha": "Hoy",
+            "texto": "Consulta las advertencias de la CNMV",
+            "tono": "resuelto",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "mapa_riesgo",
+      "chip": "Inversión privada",
+      "narracion": [
+        "Además de objetos, hay alternativos financieros.",
+        "En el crowdlending prestas a empresas o promotores a cambio de un interés; el riesgo es el impago, y si pones más de mil euros o del cinco por ciento de tu patrimonio en un proyecto, la plataforma debe advertirte.",
+        "Desde la ley Crea y Crece puedes entrar en capital riesgo con diez mil euros si te asesoran, sin pasar del diez por ciento de tu patrimonio financiero cuando este no llega a quinientos mil.",
+        "Los fondos europeos de inversión a largo plazo ya no exigen mínimo, y el arte fraccionado te vende un trocito de un cuadro; en ambos, tu dinero puede quedar atado años."
+      ],
+      "visual": {
+        "titulo": "Alternativos: riesgo y liquidez",
+        "ejeX": "Riesgo",
+        "ejeY": "Liquidez",
+        "puntos": [
+          {
+            "etiqueta": "ETC de oro",
+            "x": 5,
+            "y": 9,
+            "tono": "neutro",
+            "en": 0
+          },
+          {
+            "etiqueta": "Cripto",
+            "x": 10,
+            "y": 8,
+            "tono": "duele",
+            "en": 0
+          },
+          {
+            "etiqueta": "Crowdlending",
+            "x": 7,
+            "y": 3,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "Capital riesgo / ELTIF",
+            "x": 8,
+            "y": 1,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Arte fraccionado",
+            "x": 8,
+            "y": 2,
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "etiqueta": "Arte, relojes, coches",
+            "x": 7,
+            "y": 2,
+            "tono": "duele",
+            "en": 0
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "reparto",
+      "chip": "Regla práctica",
+      "narracion": [
+        "La regla práctica: pasión primero.",
+        "Si te encantan los relojes o el arte, cómpralos para disfrutarlos, y si además suben, mejor.",
+        "Como inversión, los alternativos son un satélite pequeño, orientativamente entre el cinco y el diez por ciento como mucho, y solo con dinero que puedas perder.",
+        "Con veinte mil euros invertidos, eso son entre mil y dos mil euros; el núcleo sigue siendo lo que viste en la lección de fondos indexados."
+      ],
+      "visual": {
+        "titulo": "Cartera orientativa",
+        "partes": [
+          {
+            "etiqueta": "Núcleo: fondos indexados y liquidez",
+            "valor": 90,
+            "tono": "resuelto",
+            "en": 3
+          },
+          {
+            "etiqueta": "Satélite alternativo",
+            "valor": 10,
+            "tono": "duele",
+            "en": 2
+          }
+        ],
+        "centro": "≤ 10 %"
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Cinco preguntas",
+      "narracion": [
+        "Antes de cualquier alternativo, cinco preguntas.",
+        "Quién me lo vende y si está registrado; y de dónde sale exactamente la ganancia.",
+        "Cuánto cuesta entrar, mantener y salir, todo sumado; y en cuánto tiempo podría venderlo, y a quién.",
+        "Y qué pasa con mi dinero si el intermediario quiebra: si alguna respuesta es vaga, la respuesta es no."
+      ],
+      "visual": {
+        "titulo": "Diligencia debida",
+        "items": [
+          {
+            "texto": "¿Quién lo vende? ¿Está registrado?",
+            "en": 1
+          },
+          {
+            "texto": "¿De dónde sale la ganancia?",
+            "en": 1
+          },
+          {
+            "texto": "¿Cuánto cuesta entrar, tener y salir?",
+            "en": 2
+          },
+          {
+            "texto": "¿Cuándo y a quién puedo vender?",
+            "en": 2
+          },
+          {
+            "texto": "¿Qué pasa si quiebra el intermediario?",
+            "tono": "duele",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Qué vale la pena",
+      "narracion": [
+        "Vale la pena coleccionar lo que entiendes y disfrutas, y aprender mirando antes de comprar: en Madrid tienes ARCOmadrid cada mes de marzo, la próxima del tres al siete de marzo de dos mil veintisiete.",
+        "Vale la pena, si quieres oro, una porción pequeña y barata de mantener.",
+        "No vale la pena comprar por la historia de revalorización, fiarte de una rentabilidad prometida ni meter en cripto dinero que vas a necesitar."
+      ],
+      "visual": {
+        "titulo": "Alternativos: sí y no",
+        "a": {
+          "rotulo": "Vale la pena",
+          "tono": "resuelto",
+          "puntos": [
+            {
+              "texto": "Coleccionar lo que entiendes",
+              "en": 0
+            },
+            {
+              "texto": "Ferias y subastas para aprender",
+              "en": 0
+            },
+            {
+              "texto": "Oro: poco y con coste bajo",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "No vale la pena",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Comprar por la historia de éxito",
+              "en": 2
+            },
+            {
+              "texto": "Rentabilidad fija en bienes tangibles",
+              "en": 2
+            },
+            {
+              "texto": "Cripto con dinero que necesitas",
+              "en": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Quédate con esta frase.",
+        "Lo que no da renta solo te hace ganar si otro paga más que tú, y entre medias pagas tú todos los peajes."
+      ],
+      "visual": {
+        "texto": "Si no da renta, solo ganas si otro paga más que tú.",
+        "firma": "Módulo 4 · Alternativos"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Cierre",
+      "narracion": [
+        "Tres principios.",
+        "Uno: pasión primero; como inversión, un satélite de como mucho el diez por ciento y de dinero que puedas perder.",
+        "Dos: suma los costes de ida y vuelta antes de soñar con la revalorización.",
+        "Tres: ninguna inversión sin pasar las cinco preguntas ni sin mirar la lista de advertencias.",
+        "Tu tarea: elige el alternativo que más te tiente y pásalo por las cinco preguntas, en media hora."
+      ],
+      "visual": {
+        "principios": [
+          {
+            "texto": "Pasión primero; satélite ≤ 10 %",
+            "en": 1
+          },
+          {
+            "texto": "Suma costes de ida y vuelta",
+            "en": 2
+          },
+          {
+            "texto": "Cinco preguntas y lista de la CNMV",
+            "en": 3
+          }
+        ],
+        "tarea": "Pasa tu alternativo favorito por las cinco preguntas"
+      }
+    }
+  ],
+  "principios": [
+    "Pasión primero: como inversión, los alternativos son un satélite de como mucho el 5-10 % y de dinero que puedas perder.",
+    "Suma los costes de ida y vuelta (comisiones, primas, seguro, custodia, impuestos) antes de pensar en la revalorización.",
+    "Nada sin pasar las cinco preguntas de diligencia debida y sin consultar las advertencias de la CNMV."
+  ],
+  "tarea": {
+    "titulo": "Diligencia debida de tu alternativo favorito",
+    "pasos": [
+      "Elige un alternativo concreto que te tiente (un reloj, una moneda de oro, una plataforma de crowdlending, una cripto) y el importe que pondrías.",
+      "Busca a quien lo vende en el buscador de entidades registradas y en la lista de advertencias de la CNMV (cnmv.es).",
+      "Anota todos los costes: prima o comisión al comprar, custodia o seguro anual, y comisión o diferencial al vender; calcula cuánto debería subir para no perder.",
+      "Responde por escrito las cinco preguntas y comprueba que el importe no supera el 10 % de lo que tienes invertido."
+    ],
+    "hecho_cuando": "Tienes una hoja con las cinco respuestas, el coste total de ida y vuelta en % y la decisión (sí, no o cuánto) justificada."
+  },
+  "caso_madrid": {
+    "titulo": "Javier, Chamberí: reloj, oro y bitcoin",
+    "texto": "Javier (41) tiene 80.000 € en fondos indexados y quiere 'diversificar' con un reloj de 12.000 €, 5.000 € en bitcoin y 3.000 € en monedas de oro: 20.000 €, un 25 % de lo invertido. Repasa los números. Si el reloj sale a subasta por 10.000 € de martillo, con prima del 27 % paga 12.700 €; para recuperarlos vendiendo con un 10 % de comisión necesita un martillo de 14.111 €, un 41 % más. Con bitcoin, una caída como la de 2026 (−67 %) dejaría sus 5.000 € en unos 1.650 €. Las monedas de 1/10 oz que mira llevan hasta un 8 % de prima; para lo mismo, un ETC de oro físico cobra un 0,12 % al año. Decide aplicar el satélite del 10 %: 8.000 € en total. Se compra un reloj de 5.000 € que llevará a diario, sabiendo que es consumo; pone 2.000 € en un ETC de oro y 1.000 € en bitcoin en una plataforma autorizada bajo MiCA, asumiendo que puede perderlos. El resto sigue en su cartera indexada.",
+    "numeros": [
+      {
+        "etiqueta": "Plan inicial",
+        "valor": "20.000 € (25 %)"
+      },
+      {
+        "etiqueta": "Satélite final",
+        "valor": "8.000 € (10 %)"
+      },
+      {
+        "etiqueta": "Subida para no perder en subasta",
+        "valor": "41 %"
+      },
+      {
+        "etiqueta": "5.000 € en bitcoin con −67 %",
+        "valor": "≈ 1.650 €"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Compras un cuadro en subasta por 20.000 € de martillo con una prima del comprador del 27 %. Años después lo vendes y la casa te cobra un 10 % de comisión. Sin contar impuestos ni seguro, ¿qué martillo necesitas para no perder?",
+      "opciones": [
+        "22.000 €",
+        "25.400 €",
+        "Unos 28.200 €",
+        "27.000 €"
+      ],
+      "correcta": 2,
+      "explicacion": "Pagaste 20.000 × 1,27 = 25.400 €. Para recibir 25.400 € tras un 10 % de comisión, el martillo debe ser 25.400 / 0,9 ≈ 28.222 €. 25.400 € olvida la comisión de venta; 22.000 € y 27.000 € suman porcentajes mal."
+    },
+    {
+      "pregunta": "Tienes 40.000 € invertidos y te atraen los alternativos. Según la regla práctica de la lección, ¿cuánto destinarías como máximo orientativo?",
+      "opciones": [
+        "Unos 4.000 €",
+        "Unos 10.000 €",
+        "Unos 20.000 €",
+        "Nada nunca, están prohibidos para minoristas"
+      ],
+      "correcta": 0,
+      "explicacion": "El satélite orientativo es del 5-10 %: entre 2.000 y 4.000 €. 10.000 € (25 %) y 20.000 € (50 %) concentran demasiado; no están prohibidos, pero exigen prudencia."
+    },
+    {
+      "pregunta": "Metes 5.000 € en una criptomoneda y cae un 77 %, como bitcoin en 2022. ¿Cuánto tiene que subir desde ahí para volver a tus 5.000 €?",
+      "opciones": [
+        "Un 77 %",
+        "Unos 335 %",
+        "Un 154 %",
+        "Un 100 %"
+      ],
+      "correcta": 1,
+      "explicacion": "Te quedan 1.150 €; para volver a 5.000 € necesitas multiplicar por 4,35, es decir, subir un 335 %. Recuperar un 77 % no basta porque se aplica sobre una base mucho menor; 154 % y 100 % tampoco llegan."
+    },
+    {
+      "pregunta": "Quieres tener algo de oro como seguro, con poco coste. ¿Qué afirmación es correcta?",
+      "opciones": [
+        "El oro físico de inversión paga un 21 % de IVA",
+        "El oro reparte un dividendo anual pequeño pero estable",
+        "Las monedas pequeñas no tienen sobreprecio",
+        "Un ETC de oro físico cobra en torno al 0,12 % anual y evita primas y custodia"
+      ],
+      "correcta": 3,
+      "explicacion": "El oro de inversión está exento de IVA, no da renta alguna y las piezas pequeñas llevan las primas más altas (hasta un 8 % o más). Un ETC de oro físico tiene un coste recurrente bajo, aunque tiene diferencial de compraventa y tributa al vender."
+    },
+    {
+      "pregunta": "Una empresa te ofrece comprar lotes de sellos (o vino, o relojes) con recompra garantizada y una revalorización pactada del 8 % anual. ¿Qué haces primero?",
+      "opciones": [
+        "Consultar si está registrada y si figura en la lista de advertencias de la CNMV",
+        "Firmar: si es un bien tangible no puedes perder",
+        "Pedir que te suban al 10 %",
+        "Comprar poco para probar, que con poco no hay riesgo"
+      ],
+      "correcta": 0,
+      "explicacion": "Rentabilidad alta y 'segura' sobre bienes tangibles es el patrón de Fórum Filatélico y Afinsa (2006). Lo tangible no garantiza nada si el valor está inflado; probar con poco sigue siendo entregar dinero a quien puede no devolverlo."
+    },
+    {
+      "pregunta": "Repartes 1.000 € en diez préstamos de crowdlending de 100 € al 9 % anual. Nueve pagan y uno impaga del todo. Al cabo de un año, ¿cuál es tu resultado?",
+      "opciones": [
+        "+90 €",
+        "+81 €",
+        "−19 €",
+        "−100 €"
+      ],
+      "correcta": 2,
+      "explicacion": "Los nueve buenos devuelven 9 × 109 = 981 €; frente a los 1.000 € invertidos, pierdes 19 €. +90 € ignora el impago; +81 € olvida el capital perdido; −100 € ignora los intereses cobrados."
+    }
+  ],
+  "ficha": {
+    "titular": "Alternativos: disfrutar sí, apostar el patrimonio no",
+    "dato_gigante": {
+      "valor": "+41 %",
+      "etiqueta": "Lo que debe subir una pieza solo para cubrir prima del 27 % y comisión del 10 %"
+    },
+    "bloques": [
+      {
+        "titulo": "Coleccionables",
+        "puntos": [
+          "Prima del comprador en Christie's y Sotheby's: 27-28 % en tramos bajos, más impuestos",
+          "Comisión de venta: negociable, a menudo en torno al 10 %",
+          "Knight Frank Luxury Investment Index 2025: −0,4 % (+38,6 % en 10 años)",
+          "Relojes de segunda mano: ≈ 29 % bajo el pico de 2022",
+          "Arte mundial 2025: 59.600 M$, +4 %, aún por debajo de 2022"
+        ]
+      },
+      {
+        "titulo": "Oro",
+        "puntos": [
+          "No da renta; papel de seguro y diversificador",
+          "Récord > 5.500 $/oz en enero de 2026; ≈ 3.730 $ a mediados de diciembre",
+          "Oro de inversión exento de IVA; primas del 2-8 % en piezas pequeñas",
+          "ETC de oro físico: ≈ 0,12 % anual"
+        ]
+      },
+      {
+        "titulo": "Cripto",
+        "puntos": [
+          "Bitcoin: máximo ≈ 126.000 $ (oct. 2025), mínimo ≈ 41.000 $ (dic. 2026)",
+          "Caídas históricas: −84 % (2018), −77 % (2022)",
+          "MiCA: desde el 1-7-2026 solo plataformas autorizadas en España",
+          "IRPF: base del ahorro 19-30 %; las permutas entre criptos tributan; modelo 721 si > 50.000 € en el extranjero"
+        ]
+      },
+      {
+        "titulo": "Inversión privada",
+        "puntos": [
+          "Crowdfunding y crowdlending: plataformas autorizadas por la CNMV; advertencia si inviertes > 1.000 € o > 5 % del patrimonio",
+          "Capital riesgo (ley Crea y Crece): 10.000 € con asesoramiento y ≤ 10 % si el patrimonio financiero ≤ 500.000 €",
+          "FILPE/ELTIF: sin mínimo desde 2024, pero dinero bloqueado años",
+          "Arte fraccionado: entrada barata, salida incierta"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Coleccionar por gusto lo que conoces y disfrutas",
+      "Un poco de oro mediante ETC de bajo coste, si quieres ese seguro",
+      "Importes pequeños en plataformas autorizadas, sabiendo que puedes perderlos"
+    ],
+    "no_vale_la_pena": [
+      "Comprar un objeto solo por una historia de revalorización",
+      "Productos con rentabilidad fija o recompra garantizada sobre bienes tangibles",
+      "Cripto o crowdlending con el fondo de emergencia"
+    ],
+    "ojo": [
+      "Sesgo de supervivencia: los índices solo recogen lo que se vende",
+      "Autenticidad, procedencia y estado: pide certificados y peritajes",
+      "La tributación de ganancias y pérdidas se ve en la lección 3-3"
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Precio de martillo",
+      "definicion": "Puja ganadora en una subasta, antes de sumar la prima del comprador y los impuestos."
+    },
+    {
+      "termino": "Prima del comprador",
+      "definicion": "Porcentaje que la casa de subastas cobra al comprador sobre el precio de martillo."
+    },
+    {
+      "termino": "Sesgo de supervivencia",
+      "definicion": "Error de mirar solo lo que ha sobrevivido o se ha vendido bien, ignorando lo que fracasó o no encontró comprador."
+    },
+    {
+      "termino": "ETC de oro",
+      "definicion": "Valor cotizado respaldado por oro físico custodiado; replica su precio sin que tengas que guardarlo tú."
+    },
+    {
+      "termino": "MiCA",
+      "definicion": "Reglamento europeo de mercados de criptoactivos: exige autorización y normas de custodia a las plataformas que operan en la UE."
+    },
+    {
+      "termino": "Chiringuito financiero",
+      "definicion": "Entidad que ofrece inversiones sin estar autorizada; la CNMV publica advertencias sobre ellas."
+    },
+    {
+      "termino": "Crowdlending",
+      "definicion": "Préstamos de muchos particulares a empresas o promotores a través de una plataforma, a cambio de un interés."
+    },
+    {
+      "termino": "Capital riesgo",
+      "definicion": "Inversión en empresas no cotizadas durante años, con alto riesgo y sin posibilidad de vender cuando quieras."
+    },
+    {
+      "termino": "FILPE / ELTIF",
+      "definicion": "Fondo europeo de inversión a largo plazo en activos no cotizados, abierto a minoristas con poca o ninguna liquidez."
+    },
+    {
+      "termino": "Satélite",
+      "definicion": "Parte pequeña de la cartera destinada a apuestas concretas, alrededor de un núcleo diversificado y barato."
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Klimt, Retrato de Elisabeth Lederer: 236,4 M$ con comisiones (205 M$ de martillo), Sotheby's Nueva York, noviembre de 2025",
+      "fuente": "Sotheby's / PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/arts/gustav-klimt-portrait-that-spared-its-subject-from-nazis-breaks-modern-art-record-with-236m-sale",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Mercedes-Benz 300 SLR Uhlenhaut Coupé (1955) vendido por 135 M€ en mayo de 2022, coche más caro subastado",
+      "fuente": "RM Sotheby's",
+      "url": "https://rmsothebys.com/auctions/uc22/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Prima del comprador de Christie's: 27 % hasta 1 M£ (1,5 M$), 22 % y 15 % en tramos superiores, vigente desde el 1-9-2025",
+      "fuente": "Christie's, información financiera",
+      "url": "https://www.christies.com.cn/buying-services/buying-guide/financial-information",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Sotheby's: prima del 28 % hasta 2 M$ desde el 13-2-2026",
+      "fuente": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/02/17/sothebys-adjusts-buyers-premiums-fee-structures-securitisation",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Comisión del vendedor en Sotheby's: 10 % sobre los primeros 500.000 $ (estructura de 2024; negociable)",
+      "fuente": "Sotheby's, estructura de comisiones",
+      "url": "https://www.sothebys.com/en/articles/sothebys-fee-structure",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Knight Frank Luxury Investment Index: −0,4 % en 2025 y +38,6 % en diez años; WatchCharts +5,1 % en 2025; Liv-ex 100 −2,5 %",
+      "fuente": "Knight Frank, The Wealth Report 2026",
+      "url": "https://www.knightfrank.com/research/article/2026/4/knight-frank-luxury-investment-index-luxury-holds-steady",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Relojes de segunda mano ≈ 29 % por debajo del pico de abril de 2022 (datos de Morgan Stanley y WatchCharts, tercer trimestre de 2026)",
+      "fuente": "Time and Tide / resumen de WatchCharts (fuente secundaria)",
+      "url": "https://timeandtidewatches.com/morgan-stanleys-latest-data-suggests-a-more-stable-secondary-market-how-is-that-beneficial-to-the-watch-community/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Ventas mundiales de arte 2025: 59.600 M$, +4 %, por debajo del pico de 2022",
+      "fuente": "Art Basel y UBS, Art Market Report 2026",
+      "url": "https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Oro: ≈ 3.730 $/oz el 12-13 de diciembre de 2026; −14,6 % en el año",
+      "fuente": "Kitco / GoldPrice.com",
+      "url": "https://www.kitco.com/charts/gold",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Récord del oro por encima de 5.500 $/oz en enero de 2026; caída posterior",
+      "fuente": "iProUP (11-12-2026) y Bloomberg Línea",
+      "url": "https://www.iproup.com/finanzas/73897-por-que-cae-el-precio-del-oro-4-factores-detras-de-su-peor-ano-desde-2013.amp",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Oro: 850 $ en enero de 1980, ≈ 250 $ en 1999; ≈ 1.920 $ en 2011 y ≈ 1.050 $ a finales de 2015 (−45 %)",
+      "fuente": "World Gold Council / mining.com",
+      "url": "https://www.mining.com/web/three-times-the-price-of-gold-collapsed-and-lessons-for-today/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Oro de inversión exento de IVA (Ley 37/1992, art. 140 y 140 bis)",
+      "fuente": "Agencia Tributaria, régimen especial del oro de inversión",
+      "url": "https://www3.agenciatributaria.gob.es/static_files/Sede/Tema/IVA/Reg_tributacion/Oro/RE_oro_inversion/anexo_noveno.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Primas del oro físico: ≈ 1,7-2,8 % en lingotes pequeños y ≈ 8 % en monedas de 1/10 oz",
+      "fuente": "StoneX Bullion, listados de precios",
+      "url": "https://stonexbullion.com/es/lingotes-de-oro/1-2oz/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "ETC de oro físico de Invesco e iShares: comisión anual del 0,12 %",
+      "fuente": "Invesco España",
+      "url": "https://www.invesco.com/es/es/productos-de-inversion/etfs/why-invest-in-gold.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Bitcoin: máximo ≈ 126.000 $ el 6-10-2025; por debajo de 42.000 $ el 4-12-2026; ≈ 46.700 $ el 11-12-2026",
+      "fuente": "Fortune, precio de bitcoin; Yahoo Finance",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Caídas históricas de bitcoin: −84 % (2017-2018) y −77 % (2021-2022)",
+      "fuente": "Bankrate",
+      "url": "https://bankrate.com/investing/biggest-bitcoin-crashes-in-history",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Fin del periodo transitorio de MiCA en España el 1-7-2026",
+      "fuente": "Cuatrecasas, con aclaraciones de la CNMV",
+      "url": "https://www.cuatrecasas.com/es/spain/financiero/art/mica-regimen-transitorio-novedades",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Tributación de criptomonedas: base del ahorro 19-30 %; permutas tributan; modelo 721 > 50.000 €",
+      "fuente": "Guía Fiscal",
+      "url": "https://guiafiscal.es/irpf/criptomonedas-irpf-2026-guia/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Fórum Filatélico y Afinsa: intervención del 9-5-2006, ≈ 350.000 afectados, desfase ≈ 3.500 M€ según la Fiscalía, pago del 10,5 % en 2014 (Fórum)",
+      "fuente": "Consumer (Fundación Eroski)",
+      "url": "https://www.consumer.es/economia-domestica/forum-filatelico-y-afinsa-multiplicaron-hasta-diez-veces-el-valor-de-los-sellos-mediante-operaciones-internacionales.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Lista de advertencias de la CNMV sobre entidades no autorizadas (chiringuitos financieros)",
+      "fuente": "CNMV",
+      "url": "https://www.cnmv.es/portal/Advertencias",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Ley Crea y Crece: capital riesgo para minoristas desde 10.000 € con asesoramiento y ≤ 10 % si el patrimonio financiero ≤ 500.000 €",
+      "fuente": "Cuatrecasas",
+      "url": "https://www.cuatrecasas.com/es/spain/articulo/espana-cuestiones-clave-de-la-ley-crea-y-crece-en-inversion-colectiva-y-capital-riesgo",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "ELTIF 2.0 (Reglamento UE 2023/606) elimina el mínimo de 10.000 € para minoristas desde el 10-1-2024",
+      "fuente": "Schroders",
+      "url": "https://www.schroders.com/es-es/es/inversores-profesionales/visi%C3%B3n-de-mercado/eltif-2-0-que-implica-para-los-inversores-/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Crowdfunding: advertencia y consentimiento expreso para no experimentados por encima del mayor de 1.000 € o el 5 % del patrimonio (art. 21)",
+      "fuente": "Reglamento (UE) 2020/1503, EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2020/1503/oj/eng",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "ARCOmadrid 2027: del 3 al 7 de marzo en IFEMA; funcionamiento de las subastas de arte en España",
+      "fuente": "IFEMA Madrid",
+      "url": "https://www.ifema.es/noticias/arte/subastas-arte-como-funcionan",
+      "consultado": "2026-12"
+    }
+  ]
+}
