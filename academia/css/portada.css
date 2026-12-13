@@ -35,7 +35,7 @@ a.lc-enlace:hover { background: var(--paper-2); }
 a.lc-enlace:hover .lc-tit { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .lc-cab { display: flex; justify-content: space-between; align-items: center; }
 .lc-id { font-size: 13px; color: var(--grey); }
-.lc-tit { font-size: 26px; }
+.lc-tit { font-size: 26px; line-height: 1.08; }
 .lc-idea { margin: 0; font-size: 14px; line-height: 1.45; color: var(--ink-2); flex: 1; }
 .en-produccion .lc-idea { color: var(--grey); }
 .lc-pie { display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid var(--rule); padding-top: 8px; }

@@ -341,3 +341,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .fu-ref { font-size: 13px; color: var(--grey); margin-top: 2px; }
 
 .pie-sitio { width: min(100% - 24px, 980px); margin: 24px auto 40px; }
+
+/* revisión: en móvil el rótulo central del anillo no cabe en el hueco */
+.compacto .rp-centro { display: none; }
+.compacto .cv-eje { display: none; }

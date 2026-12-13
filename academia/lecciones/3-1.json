@@ -14,7 +14,7 @@
         "En esta lección aprendes a comprar el mercado entero, barato, y a hacerlo bien desde España."
       ],
       "visual": {
-        "antetitulo": "Módulo 3 · Lección 1",
+        "antetitulo": "Módulo 3 · Invertir de verdad",
         "titular": "Fondos indexados y ETF",
         "sub": "Comprar el mercado entero, y barato"
       }
@@ -32,9 +32,22 @@
       "visual": {
         "titulo": "Tres índices famosos",
         "items": [
-          { "texto": "IBEX 35", "detalle": "35 empresas de la bolsa española", "en": 1 },
-          { "texto": "S&P 500", "detalle": "500 grandes empresas de EE. UU.", "en": 2 },
-          { "texto": "MSCI World", "detalle": "≈1.250 empresas de 23 países desarrollados", "tono": "resuelto", "en": 3 }
+          {
+            "texto": "IBEX 35",
+            "detalle": "35 empresas de la bolsa española",
+            "en": 1
+          },
+          {
+            "texto": "S&P 500",
+            "detalle": "500 grandes empresas de EE. UU.",
+            "en": 2
+          },
+          {
+            "texto": "MSCI World",
+            "detalle": "≈1.250 empresas de 23 países desarrollados",
+            "tono": "resuelto",
+            "en": 3
+          }
         ]
       }
     },
@@ -51,10 +64,30 @@
         "titulo": "Activos que pierden contra el índice",
         "unidad": "%",
         "barras": [
-          { "etiqueta": "Bolsa europea · 10 años", "valor": 97, "tono": "duele", "en": 1 },
-          { "etiqueta": "Bolsa global en € · 10 años", "valor": 98, "tono": "duele", "en": 2 },
-          { "etiqueta": "Bolsa EE. UU. en € · 10 años", "valor": 98, "tono": "duele", "en": 2 },
-          { "etiqueta": "Bolsa España · solo 2025", "valor": 96, "tono": "duele", "en": 3 }
+          {
+            "etiqueta": "Bolsa europea · 10 años",
+            "valor": 97,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "Bolsa global en € · 10 años",
+            "valor": 98,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Bolsa EE. UU. en € · 10 años",
+            "valor": 98,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Bolsa España · solo 2025",
+            "valor": 96,
+            "tono": "duele",
+            "en": 3
+          }
         ],
         "nota": "SPIVA Europa, cierre de 2025 (S&P Dow Jones Indices). Cifras redondeadas"
       }
@@ -74,12 +107,90 @@
         "ejeX": "años",
         "unidad": "€",
         "series": [
-          { "nombre": "Indexado 0,2 %", "tono": "resuelto", "en": 2, "puntos": [[0, 10000], [5, 13256], [10, 17573], [15, 23296], [20, 30883], [25, 40939], [30, 54271]] },
-          { "nombre": "Activo 1,5 %", "tono": "duele", "en": 2, "puntos": [[0, 10000], [5, 12462], [10, 15530], [15, 19353], [20, 24117], [25, 30054], [30, 37453]] }
+          {
+            "nombre": "Indexado 0,2 %",
+            "tono": "resuelto",
+            "en": 2,
+            "puntos": [
+              [
+                0,
+                10000
+              ],
+              [
+                5,
+                13256
+              ],
+              [
+                10,
+                17573
+              ],
+              [
+                15,
+                23296
+              ],
+              [
+                20,
+                30883
+              ],
+              [
+                25,
+                40939
+              ],
+              [
+                30,
+                54271
+              ]
+            ]
+          },
+          {
+            "nombre": "Activo 1,5 %",
+            "tono": "duele",
+            "en": 2,
+            "puntos": [
+              [
+                0,
+                10000
+              ],
+              [
+                5,
+                12462
+              ],
+              [
+                10,
+                15530
+              ],
+              [
+                15,
+                19353
+              ],
+              [
+                20,
+                24117
+              ],
+              [
+                25,
+                30054
+              ],
+              [
+                30,
+                37453
+              ]
+            ]
+          }
         ],
         "marcas": [
-          { "x": 30, "y": 54271, "texto": "54.271 €", "en": 3 },
-          { "x": 30, "y": 37453, "texto": "37.453 € · −16.818 €", "en": 4 }
+          {
+            "x": 30,
+            "y": 54271,
+            "texto": "54.271 €",
+            "en": 3
+          },
+          {
+            "x": 30,
+            "y": 37453,
+            "texto": "37.453 € · −16.818 €",
+            "en": 4
+          }
         ]
       }
     },
@@ -98,19 +209,40 @@
           "rotulo": "Fondo indexado",
           "tono": "resuelto",
           "puntos": [
-            { "texto": "Traspaso sin tributar", "en": 2 },
-            { "texto": "Un precio al día (valor liquidativo)", "en": 1 },
-            { "texto": "Sin comisión de compra en muchas plataformas", "en": 1 }
+            {
+              "texto": "Traspaso sin tributar",
+              "en": 2
+            },
+            {
+              "texto": "Un precio al día (valor liquidativo)",
+              "en": 1
+            },
+            {
+              "texto": "Sin comisión de compra en muchas plataformas",
+              "en": 1
+            }
           ]
         },
         "b": {
           "rotulo": "ETF",
           "tono": "duele",
           "puntos": [
-            { "texto": "Cotiza en tiempo real", "en": 1 },
-            { "texto": "Gastos a veces más bajos", "en": 1 },
-            { "texto": "Cambiar de ETF = vender y tributar", "en": 3 },
-            { "texto": "Comisión del bróker en cada compra", "en": 3 }
+            {
+              "texto": "Cotiza en tiempo real",
+              "en": 1
+            },
+            {
+              "texto": "Gastos a veces más bajos",
+              "en": 1
+            },
+            {
+              "texto": "Cambiar de ETF = vender y tributar",
+              "en": 3
+            },
+            {
+              "texto": "Comisión del bróker en cada compra",
+              "en": 3
+            }
           ]
         }
       }
@@ -127,8 +259,18 @@
       "visual": {
         "titulo": "Dos clases del mismo fondo",
         "items": [
-          { "texto": "Acumulación (Acc)", "detalle": "Reinvierte; tributas solo al vender", "tono": "resuelto", "en": 1 },
-          { "texto": "Distribución (Dist)", "detalle": "Te paga dividendos; retención 19 %", "tono": "duele", "en": 2 }
+          {
+            "texto": "Acumulación (Acc)",
+            "detalle": "Reinvierte; tributas solo al vender",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "Distribución (Dist)",
+            "detalle": "Te paga dividendos; retención 19 %",
+            "tono": "duele",
+            "en": 2
+          }
         ]
       }
     },
@@ -144,10 +286,28 @@
       "visual": {
         "titulo": "De cero a invertir cada mes",
         "pasos": [
-          { "texto": "Elige plataforma", "detalle": "Custodia: de 0 % a unas décimas al año", "en": 0 },
-          { "texto": "O un roboadvisor", "detalle": "Cartera hecha; comisión extra", "en": 1 },
-          { "texto": "Compara costes totales", "detalle": "Gastos corrientes + custodia", "tono": "duele", "en": 2 },
-          { "texto": "Aportación automática", "detalle": "Ej.: 100 €/mes tras cobrar", "tono": "resuelto", "en": 3 }
+          {
+            "texto": "Elige plataforma",
+            "detalle": "Custodia: de 0 % a unas décimas al año",
+            "en": 0
+          },
+          {
+            "texto": "O un roboadvisor",
+            "detalle": "Cartera hecha; comisión extra",
+            "en": 1
+          },
+          {
+            "texto": "Compara costes totales",
+            "detalle": "Gastos corrientes + custodia",
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "texto": "Aportación automática",
+            "detalle": "Ej.: 100 €/mes tras cobrar",
+            "tono": "resuelto",
+            "en": 3
+          }
         ]
       }
     },
@@ -164,10 +324,26 @@
       "visual": {
         "titulo": "Qué mirar en la ficha",
         "items": [
-          { "texto": "ISIN", "detalle": "12 caracteres: fondo y clase exactos", "en": 1 },
-          { "texto": "DFI (KID)", "detalle": "Riesgo de 1 a 7 y gastos corrientes", "en": 2 },
-          { "texto": "Divisa", "detalle": "EUR, USD… ¿cubierta o no?", "en": 3 },
-          { "texto": "Réplica", "detalle": "Física o sintética", "en": 4 }
+          {
+            "texto": "ISIN",
+            "detalle": "12 caracteres: fondo y clase exactos",
+            "en": 1
+          },
+          {
+            "texto": "DFI (KID)",
+            "detalle": "Riesgo de 1 a 7 y gastos corrientes",
+            "en": 2
+          },
+          {
+            "texto": "Divisa",
+            "detalle": "EUR, USD… ¿cubierta o no?",
+            "en": 3
+          },
+          {
+            "texto": "Réplica",
+            "detalle": "Física o sintética",
+            "en": 4
+          }
         ]
       }
     },
@@ -201,18 +377,36 @@
           "rotulo": "Sí",
           "tono": "resuelto",
           "puntos": [
-            { "texto": "Indexado global de bajo coste", "en": 1 },
-            { "texto": "Aportación automática mensual", "en": 1 },
-            { "texto": "Traspasar en vez de vender", "en": 1 }
+            {
+              "texto": "Indexado global de bajo coste",
+              "en": 1
+            },
+            {
+              "texto": "Aportación automática mensual",
+              "en": 1
+            },
+            {
+              "texto": "Traspasar en vez de vender",
+              "en": 1
+            }
           ]
         },
         "b": {
           "rotulo": "No",
           "tono": "duele",
           "puntos": [
-            { "texto": "Comisiones del 1,5 % sin motivo", "en": 2 },
-            { "texto": "Comprar y vender por noticias", "en": 2 },
-            { "texto": "ETF si vas a cambiar a menudo", "en": 2 }
+            {
+              "texto": "Comisiones del 1,5 % sin motivo",
+              "en": 2
+            },
+            {
+              "texto": "Comprar y vender por noticias",
+              "en": 2
+            },
+            {
+              "texto": "ETF si vas a cambiar a menudo",
+              "en": 2
+            }
           ]
         }
       }
@@ -238,9 +432,18 @@
       ],
       "visual": {
         "principios": [
-          { "texto": "El coste es lo único que controlas seguro", "en": 0 },
-          { "texto": "Fondo indexado: traspaso sin tributar", "en": 0 },
-          { "texto": "La bolsa puede caer a la mitad", "en": 0 }
+          {
+            "texto": "El coste es lo único que controlas seguro",
+            "en": 0
+          },
+          {
+            "texto": "Fondo indexado: traspaso sin tributar",
+            "en": 0
+          },
+          {
+            "texto": "La bolsa puede caer a la mitad",
+            "en": 0
+          }
         ],
         "tarea": "Compara un indexado con el fondo de tu banco"
       }
@@ -265,53 +468,98 @@
     "titulo": "Laura, Carabanchel: 200 € al mes durante 25 años",
     "texto": "Laura tiene 34 años, es enfermera y vive de alquiler en Carabanchel. Ya tiene su fondo de emergencia y puede invertir 200 € al mes. En su sucursal le ofrecen un fondo de bolsa global de gestión activa con unos gastos del 1,6 % anual. En una plataforma online encuentra un fondo indexado al MSCI World con un 0,18 % de gastos corrientes y sin custodia. Para comparar, supone una rentabilidad bruta hipotética del 6 % anual, que no está garantizada, durante 25 años. Habrá aportado 60.000 €. Con un coste del 0,2 %, el resultado sería de unos 131.400 €; con un 1,6 %, unos 107.600 €. La diferencia, unos 23.800 €, se debe solo a los costes. Laura elige la versión de acumulación, programa la aportación el día 2 de cada mes y sabe que en un mal año su cartera puede caer un 40 % o más.",
     "numeros": [
-      { "etiqueta": "Aportado en 25 años", "valor": "60.000 €" },
-      { "etiqueta": "Final con coste 0,2 %", "valor": "≈131.400 €" },
-      { "etiqueta": "Final con coste 1,6 %", "valor": "≈107.600 €" },
-      { "etiqueta": "Diferencia por costes", "valor": "≈23.800 €" }
+      {
+        "etiqueta": "Aportado en 25 años",
+        "valor": "60.000 €"
+      },
+      {
+        "etiqueta": "Final con coste 0,2 %",
+        "valor": "≈131.400 €"
+      },
+      {
+        "etiqueta": "Final con coste 1,6 %",
+        "valor": "≈107.600 €"
+      },
+      {
+        "etiqueta": "Diferencia por costes",
+        "valor": "≈23.800 €"
+      }
     ]
   },
   "quiz": [
     {
       "pregunta": "Tienes 20.000 € en un fondo indexado español o registrado en la CNMV, con 5.000 € de ganancia, y quieres pasarte a otro fondo indexado. Si haces un traspaso, ¿cuánto pagas hoy a Hacienda?",
-      "opciones": ["950 € (19 % de 5.000 €)", "3.800 € (19 % de 20.000 €)", "0 €: el traspaso difiere la tributación hasta que vendas", "1.050 € (21 % de 5.000 €)"],
+      "opciones": [
+        "950 € (19 % de 5.000 €)",
+        "3.800 € (19 % de 20.000 €)",
+        "0 €: el traspaso difiere la tributación hasta que vendas",
+        "1.050 € (21 % de 5.000 €)"
+      ],
       "correcta": 2,
       "explicacion": "Entre fondos (no cotizados) el traspaso no tributa ni lleva retención: el nuevo fondo hereda el valor y la fecha de compra del antiguo. Pagarás cuando reembolses de verdad. Los 950 € serían el impuesto de una venta; aplicar el 19 % a los 20.000 € es un error porque solo se tributa por la ganancia."
     },
     {
       "pregunta": "Tienes 30.000 € invertidos. El fondo A cobra 0,2 % anual y el fondo B, 1,5 %. ¿Cuánto pagas de más al año con B, aproximadamente?",
-      "opciones": ["390 €", "450 €", "60 €", "1.300 €"],
+      "opciones": [
+        "390 €",
+        "450 €",
+        "60 €",
+        "1.300 €"
+      ],
       "correcta": 0,
       "explicacion": "La diferencia es 1,3 puntos: 1,3 % de 30.000 € = 390 € al año, y además ese dinero deja de crecer. 450 € es solo el coste de B; 60 € es solo el de A; 1.300 € confunde puntos con euros."
     },
     {
       "pregunta": "Vendes un ETF con 3.000 € de ganancia para comprar otro ETF distinto. ¿Qué impuesto aproximado pagarás por esa ganancia, si no tienes otras rentas del ahorro?",
-      "opciones": ["0 €, porque reinviertes todo", "300 €", "630 € (21 %)", "570 € (19 % de 3.000 €)"],
+      "opciones": [
+        "0 €, porque reinviertes todo",
+        "300 €",
+        "630 € (21 %)",
+        "570 € (19 % de 3.000 €)"
+      ],
       "correcta": 3,
       "explicacion": "Los ETF, en general, no pueden acogerse al régimen de traspasos: cambiar de uno a otro es una venta y la ganancia tributa en la base del ahorro. Los primeros 6.000 € tributan al 19 %: 3.000 × 0,19 = 570 €, que normalmente pagas en la declaración, porque en la venta de ETF no suele haber retención. Reinvertir no evita el impuesto; el 21 % solo se aplica por encima de 6.000 €."
     },
     {
       "pregunta": "Según el informe SPIVA Europa de cierre de 2025, de cada 100 fondos activos de bolsa europea, ¿cuántos batieron a su índice a 10 años, aproximadamente?",
-      "opciones": ["Unos 50", "Unos 3", "Unos 30", "Unos 15"],
+      "opciones": [
+        "Unos 50",
+        "Unos 3",
+        "Unos 30",
+        "Unos 15"
+      ],
       "correcta": 1,
       "explicacion": "El 97 % quedó por detrás de su índice, así que solo unos 3 de cada 100 lo batieron. Que haya alguno no ayuda: es muy difícil saber de antemano cuál será."
     },
     {
       "pregunta": "En la web de un banco ves dos fondos con el mismo nombre comercial. ¿Qué dato te asegura cuál es la clase exacta que vas a comprar?",
-      "opciones": ["El nombre de la gestora", "La rentabilidad del último año", "El código ISIN", "La divisa"],
+      "opciones": [
+        "El nombre de la gestora",
+        "La rentabilidad del último año",
+        "El código ISIN",
+        "La divisa"
+      ],
       "correcta": 2,
       "explicacion": "El ISIN identifica el fondo y la clase concreta (acumulación o distribución, divisa, comisiones). El nombre o la gestora se repiten entre clases, y la rentabilidad pasada no identifica nada."
     },
     {
       "pregunta": "Tu fondo de distribución te paga 400 € de dividendos este año. ¿Cuánto te retienen en el momento del cobro?",
-      "opciones": ["0 €", "76 €", "84 €", "120 €"],
+      "opciones": [
+        "0 €",
+        "76 €",
+        "84 €",
+        "120 €"
+      ],
       "correcta": 1,
       "explicacion": "Los dividendos de un fondo de reparto son rendimientos del capital mobiliario con retención del 19 %: 400 × 0,19 = 76 €. En un fondo de acumulación no habría pagado nada hasta vender. 84 € aplicaría un 21 % que no es la retención."
     }
   ],
   "ficha": {
     "titular": "Compra el mercado entero, y barato",
-    "dato_gigante": { "valor": "≈97 %", "etiqueta": "fondos activos de bolsa europea que pierden contra su índice a 10 años (SPIVA, cierre 2025)" },
+    "dato_gigante": {
+      "valor": "≈97 %",
+      "etiqueta": "fondos activos de bolsa europea que pierden contra su índice a 10 años (SPIVA, cierre 2025)"
+    },
     "bloques": [
       {
         "titulo": "Qué es",
@@ -331,7 +579,13 @@
       },
       {
         "titulo": "En la ficha",
-        "puntos": ["ISIN", "DFI: riesgo y gastos", "Divisa y cobertura", "Réplica física o sintética", "Acumulación o distribución"]
+        "puntos": [
+          "ISIN",
+          "DFI: riesgo y gastos",
+          "Divisa y cobertura",
+          "Réplica física o sintética",
+          "Acumulación o distribución"
+        ]
       }
     ],
     "vale_la_pena": [
@@ -351,25 +605,99 @@
     ]
   },
   "glosario": [
-    { "termino": "Índice bursátil", "definicion": "Lista de empresas elegidas con una regla fija que mide cómo evoluciona un mercado; por ejemplo, el IBEX 35 o el MSCI World." },
-    { "termino": "Fondo indexado", "definicion": "Fondo de gestión pasiva que compra los mismos valores que un índice y en la misma proporción, con costes bajos." },
-    { "termino": "ETF", "definicion": "Fondo cotizado: replica un índice y se compra y vende en bolsa como una acción, a través de un bróker." },
-    { "termino": "Gastos corrientes", "definicion": "Porcentaje anual que el fondo descuenta de su valor por gestión, depósito y otros costes. También llamado TER." },
-    { "termino": "Traspaso", "definicion": "Mover el dinero de un fondo a otro sin que pase por tu cuenta; en España no tributa hasta la venta final." },
-    { "termino": "ISIN", "definicion": "Código de 12 caracteres que identifica un valor o una clase concreta de un fondo." },
-    { "termino": "DFI", "definicion": "Documento de datos fundamentales: resumen obligatorio de unas tres páginas con riesgo, costes y escenarios del producto." },
-    { "termino": "Réplica sintética", "definicion": "Forma de seguir un índice mediante derivados en lugar de comprar directamente sus acciones." }
+    {
+      "termino": "Índice bursátil",
+      "definicion": "Lista de empresas elegidas con una regla fija que mide cómo evoluciona un mercado; por ejemplo, el IBEX 35 o el MSCI World."
+    },
+    {
+      "termino": "Fondo indexado",
+      "definicion": "Fondo de gestión pasiva que compra los mismos valores que un índice y en la misma proporción, con costes bajos."
+    },
+    {
+      "termino": "ETF",
+      "definicion": "Fondo cotizado: replica un índice y se compra y vende en bolsa como una acción, a través de un bróker."
+    },
+    {
+      "termino": "Gastos corrientes",
+      "definicion": "Porcentaje anual que el fondo descuenta de su valor por gestión, depósito y otros costes. También llamado TER."
+    },
+    {
+      "termino": "Traspaso",
+      "definicion": "Mover el dinero de un fondo a otro sin que pase por tu cuenta; en España no tributa hasta la venta final."
+    },
+    {
+      "termino": "ISIN",
+      "definicion": "Código de 12 caracteres que identifica un valor o una clase concreta de un fondo."
+    },
+    {
+      "termino": "DFI",
+      "definicion": "Documento de datos fundamentales: resumen obligatorio de unas tres páginas con riesgo, costes y escenarios del producto."
+    },
+    {
+      "termino": "Réplica sintética",
+      "definicion": "Forma de seguir un índice mediante derivados en lugar de comprar directamente sus acciones."
+    }
   ],
   "fuentes": [
-    { "dato": "97 % de fondos activos de bolsa europea, 98 % de bolsa global y 98 % de bolsa EE. UU. (en euros) por detrás de su índice a 10 años", "fuente": "S&P Dow Jones Indices, SPIVA Europe Year-End 2025 (el original no se pudo abrir al verificar; cifras a 10 años vía resumen de Rika Tillsammans, coherentes con OCU a 1 año)", "url": "https://www.spglobal.com/spdji/en/spiva/article/spiva-europe-year-end-2025/", "consultado": "2026-12" },
-    { "dato": "Desglose por categoría del SPIVA Europa cierre 2025 (1, 3, 5 y 10 años)", "fuente": "Rika Tillsammans, resumen de SPIVA Europe 2025", "url": "https://rikatillsammans.se/studier/spiva-europe-2025/", "consultado": "2026-12" },
-    { "dato": "96 % de los fondos activos de bolsa española por debajo del S&P Spain BMI en 2025", "fuente": "OCU, ¿Gestión pasiva o activa? (mayo 2026)", "url": "https://www.ocu.org/inversiones/invertir/fondos/articulos/2026/05/gestion-activa-vs-pasiva-fondos", "consultado": "2026-12" },
-    { "dato": "MSCI World: 1.249 componentes de 23 países desarrollados (30-11-2026); caída máxima del 57,46 % en dólares entre el 31-10-2007 y el 9-3-2009", "fuente": "MSCI, ficha del índice MSCI World (USD), noviembre de 2026", "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb", "consultado": "2026-12" },
-    { "dato": "Traspasos entre fondos sin tributar ni retención; no aplica a fondos cotizados (ETF); retención del 19 % en dividendos de fondos de reparto", "fuente": "CNMV, Guía Fiscalidad de los fondos de inversión en el IRPF (enero 2026)", "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadFondosInversion2026.pdf", "consultado": "2026-12" },
-    { "dato": "MyInvestor comercializa fondos indexados de Vanguard, iShares, Amundi y otras gestoras sin comisiones de la plataforma y sin mínimo o desde importes muy bajos", "fuente": "MyInvestor, página de fondos indexados", "url": "https://myinvestor.es/inversion/fondos-inversion/fondos-indexados/", "consultado": "2026-12" },
-    { "dato": "MyInvestor: sin comisiones de custodia, compraventa ni traspaso en fondos indexados", "fuente": "MyInvestor, preguntas frecuentes de inversión", "url": "https://myinvestor.es/ayuda/preguntas-frecuentes/inversion/", "consultado": "2026-12" },
-    { "dato": "Indexa Capital: inversión mínima inicial de 1.000 € en carteras de fondos indexados", "fuente": "Indexa Capital, web oficial", "url": "https://indexacapital.com/es/", "consultado": "2026-12" },
-    { "dato": "Ejemplo de gastos corrientes de un indexado global: Vanguard Global Stock Index EUR Acc, 0,18 %", "fuente": "Finect, ficha IE00B03HD191", "url": "https://www.finect.com/fondos-inversion/IE00B03HD191-Vanguard_global_stock_index_fund", "consultado": "2026-12" },
-    { "dato": "Caída máxima del MSCI World del 57,46 % en dólares, del 31-10-2007 al 9-3-2009", "fuente": "MSCI, ficha del índice MSCI World (USD), noviembre de 2026", "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb", "consultado": "2026-12" }
+    {
+      "dato": "97 % de fondos activos de bolsa europea, 98 % de bolsa global y 98 % de bolsa EE. UU. (en euros) por detrás de su índice a 10 años",
+      "fuente": "S&P Dow Jones Indices, SPIVA Europe Year-End 2025 (el original no se pudo abrir al verificar; cifras a 10 años vía resumen de Rika Tillsammans, coherentes con OCU a 1 año)",
+      "url": "https://www.spglobal.com/spdji/en/spiva/article/spiva-europe-year-end-2025/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Desglose por categoría del SPIVA Europa cierre 2025 (1, 3, 5 y 10 años)",
+      "fuente": "Rika Tillsammans, resumen de SPIVA Europe 2025",
+      "url": "https://rikatillsammans.se/studier/spiva-europe-2025/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "96 % de los fondos activos de bolsa española por debajo del S&P Spain BMI en 2025",
+      "fuente": "OCU, ¿Gestión pasiva o activa? (mayo 2026)",
+      "url": "https://www.ocu.org/inversiones/invertir/fondos/articulos/2026/05/gestion-activa-vs-pasiva-fondos",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "MSCI World: 1.249 componentes de 23 países desarrollados (30-11-2026); caída máxima del 57,46 % en dólares entre el 31-10-2007 y el 9-3-2009",
+      "fuente": "MSCI, ficha del índice MSCI World (USD), noviembre de 2026",
+      "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Traspasos entre fondos sin tributar ni retención; no aplica a fondos cotizados (ETF); retención del 19 % en dividendos de fondos de reparto",
+      "fuente": "CNMV, Guía Fiscalidad de los fondos de inversión en el IRPF (enero 2026)",
+      "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadFondosInversion2026.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "MyInvestor comercializa fondos indexados de Vanguard, iShares, Amundi y otras gestoras sin comisiones de la plataforma y sin mínimo o desde importes muy bajos",
+      "fuente": "MyInvestor, página de fondos indexados",
+      "url": "https://myinvestor.es/inversion/fondos-inversion/fondos-indexados/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "MyInvestor: sin comisiones de custodia, compraventa ni traspaso en fondos indexados",
+      "fuente": "MyInvestor, preguntas frecuentes de inversión",
+      "url": "https://myinvestor.es/ayuda/preguntas-frecuentes/inversion/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Indexa Capital: inversión mínima inicial de 1.000 € en carteras de fondos indexados",
+      "fuente": "Indexa Capital, web oficial",
+      "url": "https://indexacapital.com/es/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Ejemplo de gastos corrientes de un indexado global: Vanguard Global Stock Index EUR Acc, 0,18 %",
+      "fuente": "Finect, ficha IE00B03HD191",
+      "url": "https://www.finect.com/fondos-inversion/IE00B03HD191-Vanguard_global_stock_index_fund",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Caída máxima del MSCI World del 57,46 % en dólares, del 31-10-2007 al 9-3-2009",
+      "fuente": "MSCI, ficha del índice MSCI World (USD), noviembre de 2026",
+      "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb",
+      "consultado": "2026-12"
+    }
   ]
 }

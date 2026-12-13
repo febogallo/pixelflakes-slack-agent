@@ -14,7 +14,7 @@
         "Esta lección es el manual de instrucciones fiscal de todo lo que has aprendido en el módulo."
       ],
       "visual": {
-        "antetitulo": "Módulo 3 · Lección 3",
+        "antetitulo": "Módulo 3 · Invertir de verdad",
         "titular": "Fiscalidad del inversor",
         "sub": "España y Madrid, reglas de 2026"
       }
@@ -32,11 +32,32 @@
         "titulo": "Base del ahorro 2026: tipo por tramo",
         "unidad": "%",
         "barras": [
-          { "etiqueta": "Hasta 6.000 €", "valor": 19, "en": 1 },
-          { "etiqueta": "6.000-50.000 €", "valor": 21, "en": 1 },
-          { "etiqueta": "50.000-200.000 €", "valor": 23, "en": 1 },
-          { "etiqueta": "200.000-300.000 €", "valor": 27, "en": 1 },
-          { "etiqueta": "Más de 300.000 €", "valor": 30, "tono": "duele", "en": 1 }
+          {
+            "etiqueta": "Hasta 6.000 €",
+            "valor": 19,
+            "en": 1
+          },
+          {
+            "etiqueta": "6.000-50.000 €",
+            "valor": 21,
+            "en": 1
+          },
+          {
+            "etiqueta": "50.000-200.000 €",
+            "valor": 23,
+            "en": 1
+          },
+          {
+            "etiqueta": "200.000-300.000 €",
+            "valor": 27,
+            "en": 1
+          },
+          {
+            "etiqueta": "Más de 300.000 €",
+            "valor": 30,
+            "tono": "duele",
+            "en": 1
+          }
         ],
         "nota": "Estatal + autonómica. Régimen común, Madrid incluida"
       }
@@ -53,10 +74,27 @@
       "visual": {
         "titulo": "Plusvalía de 10.000 €",
         "pasos": [
-          { "texto": "Venta − compra", "detalle": "30.000 − 20.000 = 10.000 €", "en": 0 },
-          { "texto": "Retención al vender", "detalle": "19 % = 1.900 €", "en": 1 },
-          { "texto": "Cuota en la renta", "detalle": "1.140 € + 840 € = 1.980 €", "tono": "duele", "en": 2 },
-          { "texto": "A pagar en la declaración", "detalle": "1.980 − 1.900 = 80 € · tipo medio 19,8 %", "en": 3 }
+          {
+            "texto": "Venta − compra",
+            "detalle": "30.000 − 20.000 = 10.000 €",
+            "en": 0
+          },
+          {
+            "texto": "Retención al vender",
+            "detalle": "19 % = 1.900 €",
+            "en": 1
+          },
+          {
+            "texto": "Cuota en la renta",
+            "detalle": "1.140 € + 840 € = 1.980 €",
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "texto": "A pagar en la declaración",
+            "detalle": "1.980 − 1.900 = 80 € · tipo medio 19,8 %",
+            "en": 3
+          }
         ]
       }
     },
@@ -73,12 +111,82 @@
         "ejeX": "años",
         "unidad": "€",
         "series": [
-          { "nombre": "Tributa solo al final", "tono": "resuelto", "en": 1, "puntos": [[0, 10000], [5, 12740], [10, 16368], [15, 21153], [20, 27556], [25, 36126]] },
-          { "nombre": "Tributa cada año", "tono": "duele", "en": 2, "puntos": [[0, 10000], [5, 12678], [10, 16073], [15, 20377], [20, 25834], [25, 32753]] }
+          {
+            "nombre": "Tributa solo al final",
+            "tono": "resuelto",
+            "en": 1,
+            "puntos": [
+              [
+                0,
+                10000
+              ],
+              [
+                5,
+                12740
+              ],
+              [
+                10,
+                16368
+              ],
+              [
+                15,
+                21153
+              ],
+              [
+                20,
+                27556
+              ],
+              [
+                25,
+                36126
+              ]
+            ]
+          },
+          {
+            "nombre": "Tributa cada año",
+            "tono": "duele",
+            "en": 2,
+            "puntos": [
+              [
+                0,
+                10000
+              ],
+              [
+                5,
+                12678
+              ],
+              [
+                10,
+                16073
+              ],
+              [
+                15,
+                20377
+              ],
+              [
+                20,
+                25834
+              ],
+              [
+                25,
+                32753
+              ]
+            ]
+          }
         ],
         "marcas": [
-          { "x": 25, "y": 36126, "texto": "36.126 €", "en": 1 },
-          { "x": 25, "y": 32753, "texto": "32.753 € · −3.373 €", "en": 2 }
+          {
+            "x": 25,
+            "y": 36126,
+            "texto": "36.126 €",
+            "en": 1
+          },
+          {
+            "x": 25,
+            "y": 32753,
+            "texto": "32.753 € · −3.373 €",
+            "en": 2
+          }
         ]
       }
     },
@@ -96,18 +204,36 @@
           "rotulo": "Traspaso",
           "tono": "resuelto",
           "puntos": [
-            { "texto": "Hoy pagas 0 €", "en": 0 },
-            { "texto": "Conserva fecha y coste", "en": 0 },
-            { "texto": "Solo fondos, no ETF", "en": 1 }
+            {
+              "texto": "Hoy pagas 0 €",
+              "en": 0
+            },
+            {
+              "texto": "Conserva fecha y coste",
+              "en": 0
+            },
+            {
+              "texto": "Solo fondos, no ETF",
+              "en": 1
+            }
           ]
         },
         "b": {
           "rotulo": "Vender y recomprar",
           "tono": "duele",
           "puntos": [
-            { "texto": "Hoy pagas 1.560 €", "en": 0 },
-            { "texto": "Menos dinero invirtiendo", "en": 0 },
-            { "texto": "FIFO: salen primero las más antiguas", "en": 2 }
+            {
+              "texto": "Hoy pagas 1.560 €",
+              "en": 0
+            },
+            {
+              "texto": "Menos dinero invirtiendo",
+              "en": 0
+            },
+            {
+              "texto": "FIFO: salen primero las más antiguas",
+              "en": 2
+            }
           ]
         }
       }
@@ -124,10 +250,28 @@
       "visual": {
         "titulo": "Reglas de las pérdidas",
         "items": [
-          { "texto": "Pérdidas con ganancias", "detalle": "Sin límite, el mismo año", "tono": "resuelto", "en": 0 },
-          { "texto": "Con dividendos e intereses", "detalle": "Hasta el 25 % de su saldo", "en": 1 },
-          { "texto": "Sobrante", "detalle": "4 años siguientes", "en": 2 },
-          { "texto": "Recompra en ±2 meses", "detalle": "Pérdida aplazada (1 año si no cotiza)", "tono": "duele", "en": 3 }
+          {
+            "texto": "Pérdidas con ganancias",
+            "detalle": "Sin límite, el mismo año",
+            "tono": "resuelto",
+            "en": 0
+          },
+          {
+            "texto": "Con dividendos e intereses",
+            "detalle": "Hasta el 25 % de su saldo",
+            "en": 1
+          },
+          {
+            "texto": "Sobrante",
+            "detalle": "4 años siguientes",
+            "en": 2
+          },
+          {
+            "texto": "Recompra en ±2 meses",
+            "detalle": "Pérdida aplazada (1 año si no cotiza)",
+            "tono": "duele",
+            "en": 3
+          }
         ]
       }
     },
@@ -158,9 +302,22 @@
       "visual": {
         "titulo": "Cada producto, su regla",
         "items": [
-          { "texto": "Depósitos y Letras", "detalle": "Base del ahorro; Letras sin retención", "en": 0 },
-          { "texto": "Planes de pensiones", "detalle": "Aporta hasta 1.500 €; rescate como trabajo", "en": 1 },
-          { "texto": "Criptomonedas", "detalle": "Ganancia al vender o permutar", "tono": "duele", "en": 2 }
+          {
+            "texto": "Depósitos y Letras",
+            "detalle": "Base del ahorro; Letras sin retención",
+            "en": 0
+          },
+          {
+            "texto": "Planes de pensiones",
+            "detalle": "Aporta hasta 1.500 €; rescate como trabajo",
+            "en": 1
+          },
+          {
+            "texto": "Criptomonedas",
+            "detalle": "Ganancia al vender o permutar",
+            "tono": "duele",
+            "en": 2
+          }
         ]
       }
     },
@@ -175,9 +332,22 @@
       "visual": {
         "titulo": "Tu año fiscal de inversor",
         "hitos": [
-          { "fecha": "31 dic", "texto": "Foto de saldos en el extranjero", "en": 0 },
-          { "fecha": "Hasta 31 mar", "texto": "Modelos 720 y 721 si > 50.000 €", "tono": "duele", "en": 1 },
-          { "fecha": "Abr-jun", "texto": "Renta (y Patrimonio si toca)", "en": 2 }
+          {
+            "fecha": "31 dic",
+            "texto": "Foto de saldos en el extranjero",
+            "en": 0
+          },
+          {
+            "fecha": "Hasta 31 mar",
+            "texto": "Modelos 720 y 721 si > 50.000 €",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "fecha": "Abr-jun",
+            "texto": "Renta (y Patrimonio si toca)",
+            "en": 2
+          }
         ]
       }
     },
@@ -193,9 +363,24 @@
         "titulo": "Bonificaciones en Madrid, 2026",
         "unidad": "%",
         "barras": [
-          { "etiqueta": "Patrimonio", "valor": 100, "tono": "resuelto", "en": 0 },
-          { "etiqueta": "Herencias familia directa", "valor": 99, "tono": "resuelto", "en": 2 },
-          { "etiqueta": "Donaciones familia directa", "valor": 99, "tono": "resuelto", "en": 2 }
+          {
+            "etiqueta": "Patrimonio",
+            "valor": 100,
+            "tono": "resuelto",
+            "en": 0
+          },
+          {
+            "etiqueta": "Herencias familia directa",
+            "valor": 99,
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "etiqueta": "Donaciones familia directa",
+            "valor": 99,
+            "tono": "resuelto",
+            "en": 2
+          }
         ],
         "nota": "Grandes fortunas: base > 3 M€ (≈3,7 M€ netos)"
       }
@@ -213,18 +398,36 @@
           "rotulo": "Sí",
           "tono": "resuelto",
           "puntos": [
-            { "texto": "Fondos traspasables", "en": 0 },
-            { "texto": "Compensar pérdidas el mismo año", "en": 0 },
-            { "texto": "Guardar justificantes", "en": 0 }
+            {
+              "texto": "Fondos traspasables",
+              "en": 0
+            },
+            {
+              "texto": "Compensar pérdidas el mismo año",
+              "en": 0
+            },
+            {
+              "texto": "Guardar justificantes",
+              "en": 0
+            }
           ]
         },
         "b": {
           "rotulo": "No",
           "tono": "duele",
           "puntos": [
-            { "texto": "Vender solo por el impuesto", "en": 1 },
-            { "texto": "Recomprar en 2 meses", "en": 1 },
-            { "texto": "Olvidar el 720 o el 721", "en": 1 }
+            {
+              "texto": "Vender solo por el impuesto",
+              "en": 1
+            },
+            {
+              "texto": "Recomprar en 2 meses",
+              "en": 1
+            },
+            {
+              "texto": "Olvidar el 720 o el 721",
+              "en": 1
+            }
           ]
         }
       }
@@ -249,9 +452,18 @@
       ],
       "visual": {
         "principios": [
-          { "texto": "Del 19 % al 30 %, y solo al vender", "en": 0 },
-          { "texto": "Traspasar aplaza el impuesto", "en": 0 },
-          { "texto": "Pérdidas: 25 % y 4 años", "en": 0 }
+          {
+            "texto": "Del 19 % al 30 %, y solo al vender",
+            "en": 0
+          },
+          {
+            "texto": "Traspasar aplaza el impuesto",
+            "en": 0
+          },
+          {
+            "texto": "Pérdidas: 25 % y 4 años",
+            "en": 0
+          }
         ],
         "tarea": "Localiza tus rentas del ahorro del último año"
       }
@@ -276,57 +488,108 @@
     "titulo": "Sergio, Moratalaz: compensar antes de fin de año",
     "texto": "Sergio, 45 años, vive en Moratalaz. En noviembre necesita 25.000 € para la entrada de un piso y decide reembolsar un fondo indexado con una ganancia de 10.000 €. Por separado, en su cuenta de valores tiene unas acciones sueltas que compró por impulso y que acumulan una pérdida de 3.000 €; ya no cree en ellas. Además cobró 800 € de dividendos (le retuvieron 152 €, el 19 %), que van a la misma base del ahorro. Si solo vende el fondo, su base será de 10.800 €: 6.000 × 19 % + 4.800 × 21 % = 2.148 €. Si además vende las acciones ese mismo año, la pérdida se resta de la ganancia: base de 7.800 € e impuesto de 6.000 × 19 % + 1.800 × 21 % = 1.518 €. Se ahorra 630 € y no recompra esas acciones en dos meses. Lo retenido (1.900 € del fondo y 152 € de dividendos) se descuenta en la renta. Como reside en Madrid, si algún día sus padres le donan dinero, sabe que debe hacerse en escritura pública y justificando el origen para aplicar la bonificación del 99 %.",
     "numeros": [
-      { "etiqueta": "Ganancia del fondo", "valor": "10.000 €" },
-      { "etiqueta": "Pérdida compensada", "valor": "−3.000 €" },
-      { "etiqueta": "Impuesto final (con 800 € de dividendos)", "valor": "1.518 € (en vez de 2.148 €)" },
-      { "etiqueta": "Ahorro", "valor": "630 €" }
+      {
+        "etiqueta": "Ganancia del fondo",
+        "valor": "10.000 €"
+      },
+      {
+        "etiqueta": "Pérdida compensada",
+        "valor": "−3.000 €"
+      },
+      {
+        "etiqueta": "Impuesto final (con 800 € de dividendos)",
+        "valor": "1.518 € (en vez de 2.148 €)"
+      },
+      {
+        "etiqueta": "Ahorro",
+        "valor": "630 €"
+      }
     ]
   },
   "quiz": [
     {
       "pregunta": "En 2026 vendes un fondo con 10.000 € de ganancia y no tienes otras rentas del ahorro. ¿Cuánto es tu impuesto total?",
-      "opciones": ["1.900 €", "1.980 €", "2.100 €", "2.300 €"],
+      "opciones": [
+        "1.900 €",
+        "1.980 €",
+        "2.100 €",
+        "2.300 €"
+      ],
       "correcta": 1,
       "explicacion": "Por tramos: 6.000 × 19 % = 1.140 € y 4.000 × 21 % = 840 €; total 1.980 €. 1.900 € es solo la retención; 2.100 € aplicaría el 21 % a todo; 2.300 € usaría el 23 %, que empieza en 50.000 €."
     },
     {
       "pregunta": "En esa misma venta te retuvieron 1.900 €. ¿Qué ocurre en tu declaración de la renta?",
-      "opciones": ["Hacienda te devuelve 80 €", "No pasa nada: la retención es el impuesto definitivo", "Pagas otros 1.980 €", "Pagas 80 € más"],
+      "opciones": [
+        "Hacienda te devuelve 80 €",
+        "No pasa nada: la retención es el impuesto definitivo",
+        "Pagas otros 1.980 €",
+        "Pagas 80 € más"
+      ],
       "correcta": 3,
       "explicacion": "La retención es un pago a cuenta. La cuota real son 1.980 €; restando los 1.900 € ya retenidos, quedan 80 € por pagar. No es definitiva ni se paga dos veces."
     },
     {
       "pregunta": "Quieres cambiar de un fondo indexado (con 8.000 € de ganancia) a otro fondo indexado. ¿Cuánto te ahorras hoy en impuestos haciendo un traspaso en lugar de vender y recomprar, sin otras rentas del ahorro?",
-      "opciones": ["1.560 €", "1.520 €", "0 €: tributa igual", "1.680 €"],
+      "opciones": [
+        "1.560 €",
+        "1.520 €",
+        "0 €: tributa igual",
+        "1.680 €"
+      ],
       "correcta": 0,
       "explicacion": "Vendiendo pagarías 6.000 × 19 % + 2.000 × 21 % = 1.560 €. Con el traspaso pagas 0 € hoy y aplazas el impuesto hasta el reembolso final. 1.520 € aplica el 19 % a todo; 1.680 € el 21 % a todo."
     },
     {
       "pregunta": "Este año cobras 2.000 € de dividendos, no tienes ganancias y vendes acciones con 1.000 € de pérdida. ¿Cuánta pérdida puedes compensar este año?",
-      "opciones": ["1.000 €, toda", "Nada", "500 €, y el resto en los 4 años siguientes", "250 €"],
+      "opciones": [
+        "1.000 €, toda",
+        "Nada",
+        "500 €, y el resto en los 4 años siguientes",
+        "250 €"
+      ],
       "correcta": 2,
       "explicacion": "Entre bloques distintos (pérdidas patrimoniales contra rendimientos del capital) el límite es el 25 % del saldo positivo: 25 % de 2.000 € = 500 €. Los otros 500 € se arrastran 4 años. 250 € sería el 25 % de la pérdida, no de los dividendos."
     },
     {
       "pregunta": "Vendes con pérdidas acciones de una empresa cotizada el 15 de marzo y vuelves a comprar acciones de la misma empresa el 1 de abril. ¿Qué pasa con la pérdida?",
-      "opciones": ["Se compensa normalmente este año", "No puedes aplicarla hasta que vendas las acciones recompradas", "Se pierde para siempre", "Solo puedes aplicarla al 50 %"],
+      "opciones": [
+        "Se compensa normalmente este año",
+        "No puedes aplicarla hasta que vendas las acciones recompradas",
+        "Se pierde para siempre",
+        "Solo puedes aplicarla al 50 %"
+      ],
       "correcta": 1,
       "explicacion": "Es la regla de los dos meses para valores cotizados: la pérdida no se computa ahora, sino cuando transmitas los valores recomprados. No desaparece ni se reduce a la mitad; se aplaza."
     },
     {
       "pregunta": "Tus padres, residentes en Madrid como tú, te donan dinero y la cuota del impuesto antes de bonificaciones sale de 6.000 €. Con escritura pública y origen justificado, ¿cuánto pagas aproximadamente?",
-      "opciones": ["60 €", "0 €", "600 €", "6.000 €"],
+      "opciones": [
+        "60 €",
+        "0 €",
+        "600 €",
+        "6.000 €"
+      ],
       "correcta": 0,
       "explicacion": "Madrid bonifica el 99 % de la cuota a los grupos I y II (hijos, padres, cónyuge…): 1 % de 6.000 € = 60 €. No es exactamente cero, y si no se cumplen los requisitos formales podrías perder la bonificación y pagar mucho más."
     }
   ],
   "ficha": {
     "titular": "Paga lo justo, y cuando te convenga",
-    "dato_gigante": { "valor": "19-30 %", "etiqueta": "tipos de la base del ahorro en 2026" },
+    "dato_gigante": {
+      "valor": "19-30 %",
+      "etiqueta": "tipos de la base del ahorro en 2026"
+    },
     "bloques": [
       {
         "titulo": "Escala del ahorro 2026",
-        "puntos": ["Hasta 6.000 €: 19 %", "6.000-50.000 €: 21 %", "50.000-200.000 €: 23 %", "200.000-300.000 €: 27 %", "Más de 300.000 €: 30 %"]
+        "puntos": [
+          "Hasta 6.000 €: 19 %",
+          "6.000-50.000 €: 21 %",
+          "50.000-200.000 €: 23 %",
+          "200.000-300.000 €: 27 %",
+          "Más de 300.000 €: 30 %"
+        ]
       },
       {
         "titulo": "Reglas clave",
@@ -364,32 +627,141 @@
     ]
   },
   "glosario": [
-    { "termino": "Base del ahorro", "definicion": "Parte del IRPF donde tributan intereses, dividendos y ganancias por venta de inversiones, con tipos del 19 % al 30 %." },
-    { "termino": "Ganancia patrimonial", "definicion": "Diferencia positiva entre el precio de venta y el de compra (con gastos) de una inversión." },
-    { "termino": "Rendimiento del capital mobiliario", "definicion": "Intereses, dividendos y cupones que generan tus inversiones mientras las mantienes." },
-    { "termino": "Retención", "definicion": "Pago a cuenta que la entidad descuenta y entrega a Hacienda; en la renta se ajusta al impuesto real." },
-    { "termino": "Diferimiento fiscal", "definicion": "Aplazar el pago del impuesto hasta la venta final, de modo que ese dinero siga invertido." },
-    { "termino": "FIFO", "definicion": "Regla por la que se consideran vendidos primero los valores o participaciones comprados antes." },
-    { "termino": "Regla de los dos meses", "definicion": "Si recompras valores homogéneos cotizados dos meses antes o después de vender con pérdidas, la pérdida se aplaza." },
-    { "termino": "Modelo 720", "definicion": "Declaración informativa de cuentas, valores e inmuebles en el extranjero cuando algún bloque supera 50.000 €." }
+    {
+      "termino": "Base del ahorro",
+      "definicion": "Parte del IRPF donde tributan intereses, dividendos y ganancias por venta de inversiones, con tipos del 19 % al 30 %."
+    },
+    {
+      "termino": "Ganancia patrimonial",
+      "definicion": "Diferencia positiva entre el precio de venta y el de compra (con gastos) de una inversión."
+    },
+    {
+      "termino": "Rendimiento del capital mobiliario",
+      "definicion": "Intereses, dividendos y cupones que generan tus inversiones mientras las mantienes."
+    },
+    {
+      "termino": "Retención",
+      "definicion": "Pago a cuenta que la entidad descuenta y entrega a Hacienda; en la renta se ajusta al impuesto real."
+    },
+    {
+      "termino": "Diferimiento fiscal",
+      "definicion": "Aplazar el pago del impuesto hasta la venta final, de modo que ese dinero siga invertido."
+    },
+    {
+      "termino": "FIFO",
+      "definicion": "Regla por la que se consideran vendidos primero los valores o participaciones comprados antes."
+    },
+    {
+      "termino": "Regla de los dos meses",
+      "definicion": "Si recompras valores homogéneos cotizados dos meses antes o después de vender con pérdidas, la pérdida se aplaza."
+    },
+    {
+      "termino": "Modelo 720",
+      "definicion": "Declaración informativa de cuentas, valores e inmuebles en el extranjero cuando algún bloque supera 50.000 €."
+    }
   ],
   "fuentes": [
-    { "dato": "Escala estatal y autonómica del ahorro: 19 % hasta 6.000 €, 21 % hasta 50.000 €, 23 % hasta 200.000 €, 27 % hasta 300.000 € y 30 % desde 300.000 €, con efectos desde el 1-1-2025", "fuente": "Agencia Tributaria, novedades de la Ley 7/2024", "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2024/principales-novedades-ley-7-2024-diciembre.html", "consultado": "2026-12" },
-    { "dato": "Tributación solo al reembolso, retención del 19 %, traspasos sin tributar (no ETF), FIFO, regla anti-aplicación de dos meses, compensación 25 % y 4 años, ejemplo de 10.000 € a 19 % y 21 %", "fuente": "CNMV, Guía Fiscalidad de los fondos de inversión en el IRPF (enero 2026)", "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadFondosInversion2026.pdf", "consultado": "2026-12" },
-    { "dato": "Pérdidas no computables por recompra: dos meses en valores cotizados, un año en no cotizados; se integran al transmitir los recomprados", "fuente": "Agencia Tributaria, Manual práctico IRPF 2025", "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/ganancias-perdidas-patrimoniales-que-no-bi/perdidas-patrimoniales-que-no-se-tales.html", "consultado": "2026-12" },
-    { "dato": "Compensación de partidas negativas de la base del ahorro: 25 % y cuatro años", "fuente": "Agencia Tributaria, Manual Renta 2025", "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/8-cumplimentacion-irpf/8_1-base-imponible-general-base-ahorro/8_1_4-compensaciones-partidas-negativas-base-ahorro.html", "consultado": "2026-12" },
-    { "dato": "Planes de pensiones: reducción de 1.500 € ampliable en 8.500 € por contribuciones empresariales", "fuente": "Agencia Tributaria, Manual práctico IRPF 2025, cuadro de reducciones", "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c13-determinacion-renta-contribuyente-sujeta-gravamen/reducciones-base-imponible-general/cuadro-resumen-reducciones-base-imponible-general.html", "consultado": "2026-12" },
-    { "dato": "Letras del Tesoro sin retención; retención del 19 % en intereses y dividendos", "fuente": "OCU, Cómo tributan los distintos productos de inversión y ahorro (febrero 2026)", "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/articulos/2026/02/peaje-fiscal-de-sus-inversiones-y-ahorros", "consultado": "2026-12" },
-    { "dato": "Criptomonedas: ganancia o pérdida patrimonial, también en permutas entre monedas virtuales; FIFO", "fuente": "Agencia Tributaria, Manual práctico IRPF 2025, monedas virtuales", "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/monedas-virtuales/compra-venta-monedas-virtuales-tributacion-inversor.html", "consultado": "2026-12" },
-    { "dato": "Doble imposición de dividendos extranjeros: retención en origen habitual del 15 % por convenio y deducción limitada", "fuente": "OCU, Dividendos extranjeros en la Renta 2025 (mayo 2026)", "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/articulos/2026/05/dividendos-extranjeros-renta-2025-evite-pagar-dos-veces", "consultado": "2026-12" },
-    { "dato": "Modelo 720: umbral de 50.000 € por bloque y plazo hasta el 31 de marzo", "fuente": "OCU, Modelo 720 (febrero 2026)", "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/articulos/2026/02/modelo-720tiene-hasta-el-31-de-marzopara-declarar-sus-bienes-en-el-extranjero", "consultado": "2026-12" },
-    { "dato": "Modelo 721: monedas virtuales en el extranjero por más de 50.000 € a 31 de diciembre", "fuente": "OCU, Modelo 721 para criptomonedas (febrero 2026)", "url": "https://www.ocu.org/inversiones/invertir/criptomonedas/articulos/2026/02/modelo-721-paradeclarar-las-criptomonedas-en-el-extranjero", "consultado": "2026-12" },
-    { "dato": "Madrid: Patrimonio con bonificación del 100 %, variable mientras exista el ITSGF; mínimo exento 700.000 € y vivienda habitual hasta 300.000 €", "fuente": "Guía Fiscal, Patrimonio en la Comunidad de Madrid, datos 2026 (act. 1-11-2026)", "url": "https://guiafiscal.es/patrimonio/ip/madrid/", "consultado": "2026-12" },
-    { "dato": "Madrid: bonificación general del 100 % en Patrimonio; mientras esté vigente el ITSGF, bonificación variable (Ley 12/2023) para que lo que se pagaría al Estado se pague a la Comunidad; mínimo exento 700.000 €", "fuente": "Comunidad de Madrid, Atención al contribuyente: Patrimonio", "url": "https://www.comunidad.madrid/atencion-contribuyente/patrimonio", "consultado": "2026-12" },
-    { "dato": "Impuesto de Solidaridad de las Grandes Fortunas vigente; grava patrimonios netos de más de 3.000.000 € (tras mínimo exento de 700.000 €)", "fuente": "OCU, Impuesto a las grandes fortunas (abril 2026)", "url": "https://www.ocu.org/dinero/renta-impuestos/informe/impuesto-grandes-fortunas", "consultado": "2026-12" },
-    { "dato": "ITSGF: modelo 718 del ejercicio 2025 presentado en julio de 2026 (Orden HAC/652/2026)", "fuente": "Agencia Tributaria, noticia 29-6-2026", "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/todas-noticias/2026/junio/29/modificacion-impuesto-temporal-solidaridad-grandes-fortunas.html", "consultado": "2026-12" },
-    { "dato": "Madrid: bonificación del 99 % en donaciones a los grupos I y II, con documento público y origen de fondos justificado", "fuente": "Comunidad de Madrid, Atención al contribuyente: Donaciones", "url": "https://www.comunidad.madrid/atencion-contribuyente/donaciones", "consultado": "2026-12" },
-    { "dato": "Madrid: 99 % grupos I y II en sucesiones y donaciones (art. 25 D. Leg. 1/2010); 50 % grupo III en donaciones desde 1-7-2025", "fuente": "TaxDown, Impuesto de donaciones en Madrid (act. 2-10-2026)", "url": "https://taxdown.es/informacion-impuestos/impuesto-donaciones-madrid", "consultado": "2026-12" },
-    { "dato": "Presupuestos prorrogados; sin cambios anunciados en la escala estatal del IRPF para 2027 tras las elecciones del 29-11-2026", "fuente": "Guía Fiscal, Elecciones del 29 de noviembre: impuestos en 2027", "url": "https://guiafiscal.es/actualidad/elecciones-29-noviembre-impuestos-2027/", "consultado": "2026-12" }
+    {
+      "dato": "Escala estatal y autonómica del ahorro: 19 % hasta 6.000 €, 21 % hasta 50.000 €, 23 % hasta 200.000 €, 27 % hasta 300.000 € y 30 % desde 300.000 €, con efectos desde el 1-1-2025",
+      "fuente": "Agencia Tributaria, novedades de la Ley 7/2024",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2024/principales-novedades-ley-7-2024-diciembre.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Tributación solo al reembolso, retención del 19 %, traspasos sin tributar (no ETF), FIFO, regla anti-aplicación de dos meses, compensación 25 % y 4 años, ejemplo de 10.000 € a 19 % y 21 %",
+      "fuente": "CNMV, Guía Fiscalidad de los fondos de inversión en el IRPF (enero 2026)",
+      "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadFondosInversion2026.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Pérdidas no computables por recompra: dos meses en valores cotizados, un año en no cotizados; se integran al transmitir los recomprados",
+      "fuente": "Agencia Tributaria, Manual práctico IRPF 2025",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/ganancias-perdidas-patrimoniales-que-no-bi/perdidas-patrimoniales-que-no-se-tales.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Compensación de partidas negativas de la base del ahorro: 25 % y cuatro años",
+      "fuente": "Agencia Tributaria, Manual Renta 2025",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/8-cumplimentacion-irpf/8_1-base-imponible-general-base-ahorro/8_1_4-compensaciones-partidas-negativas-base-ahorro.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Planes de pensiones: reducción de 1.500 € ampliable en 8.500 € por contribuciones empresariales",
+      "fuente": "Agencia Tributaria, Manual práctico IRPF 2025, cuadro de reducciones",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c13-determinacion-renta-contribuyente-sujeta-gravamen/reducciones-base-imponible-general/cuadro-resumen-reducciones-base-imponible-general.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Letras del Tesoro sin retención; retención del 19 % en intereses y dividendos",
+      "fuente": "OCU, Cómo tributan los distintos productos de inversión y ahorro (febrero 2026)",
+      "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/articulos/2026/02/peaje-fiscal-de-sus-inversiones-y-ahorros",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Criptomonedas: ganancia o pérdida patrimonial, también en permutas entre monedas virtuales; FIFO",
+      "fuente": "Agencia Tributaria, Manual práctico IRPF 2025, monedas virtuales",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/monedas-virtuales/compra-venta-monedas-virtuales-tributacion-inversor.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Doble imposición de dividendos extranjeros: retención en origen habitual del 15 % por convenio y deducción limitada",
+      "fuente": "OCU, Dividendos extranjeros en la Renta 2025 (mayo 2026)",
+      "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/articulos/2026/05/dividendos-extranjeros-renta-2025-evite-pagar-dos-veces",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Modelo 720: umbral de 50.000 € por bloque y plazo hasta el 31 de marzo",
+      "fuente": "OCU, Modelo 720 (febrero 2026)",
+      "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/articulos/2026/02/modelo-720tiene-hasta-el-31-de-marzopara-declarar-sus-bienes-en-el-extranjero",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Modelo 721: monedas virtuales en el extranjero por más de 50.000 € a 31 de diciembre",
+      "fuente": "OCU, Modelo 721 para criptomonedas (febrero 2026)",
+      "url": "https://www.ocu.org/inversiones/invertir/criptomonedas/articulos/2026/02/modelo-721-paradeclarar-las-criptomonedas-en-el-extranjero",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Madrid: Patrimonio con bonificación del 100 %, variable mientras exista el ITSGF; mínimo exento 700.000 € y vivienda habitual hasta 300.000 €",
+      "fuente": "Guía Fiscal, Patrimonio en la Comunidad de Madrid, datos 2026 (act. 1-11-2026)",
+      "url": "https://guiafiscal.es/patrimonio/ip/madrid/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Madrid: bonificación general del 100 % en Patrimonio; mientras esté vigente el ITSGF, bonificación variable (Ley 12/2023) para que lo que se pagaría al Estado se pague a la Comunidad; mínimo exento 700.000 €",
+      "fuente": "Comunidad de Madrid, Atención al contribuyente: Patrimonio",
+      "url": "https://www.comunidad.madrid/atencion-contribuyente/patrimonio",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Impuesto de Solidaridad de las Grandes Fortunas vigente; grava patrimonios netos de más de 3.000.000 € (tras mínimo exento de 700.000 €)",
+      "fuente": "OCU, Impuesto a las grandes fortunas (abril 2026)",
+      "url": "https://www.ocu.org/dinero/renta-impuestos/informe/impuesto-grandes-fortunas",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "ITSGF: modelo 718 del ejercicio 2025 presentado en julio de 2026 (Orden HAC/652/2026)",
+      "fuente": "Agencia Tributaria, noticia 29-6-2026",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/todas-noticias/2026/junio/29/modificacion-impuesto-temporal-solidaridad-grandes-fortunas.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Madrid: bonificación del 99 % en donaciones a los grupos I y II, con documento público y origen de fondos justificado",
+      "fuente": "Comunidad de Madrid, Atención al contribuyente: Donaciones",
+      "url": "https://www.comunidad.madrid/atencion-contribuyente/donaciones",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Madrid: 99 % grupos I y II en sucesiones y donaciones (art. 25 D. Leg. 1/2010); 50 % grupo III en donaciones desde 1-7-2025",
+      "fuente": "TaxDown, Impuesto de donaciones en Madrid (act. 2-10-2026)",
+      "url": "https://taxdown.es/informacion-impuestos/impuesto-donaciones-madrid",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Presupuestos prorrogados; sin cambios anunciados en la escala estatal del IRPF para 2027 tras las elecciones del 29-11-2026",
+      "fuente": "Guía Fiscal, Elecciones del 29 de noviembre: impuestos en 2027",
+      "url": "https://guiafiscal.es/actualidad/elecciones-29-noviembre-impuestos-2027/",
+      "consultado": "2026-12"
+    }
   ]
 }

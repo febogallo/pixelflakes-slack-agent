@@ -23,8 +23,9 @@ function encajar(nodo, ancho, alto) {
   let fs = parseFloat(getComputedStyle(nodo).fontSize), i = 0;
   const pasa = () => nodo.scrollWidth > (ancho ?? nodo.clientWidth) + 1 || (alto && nodo.offsetHeight > alto);
   while (pasa() && fs > 9 && i++ < 40) { fs *= 0.93; nodo.style.fontSize = fs + 'px'; }
+  if (pasa() && !alto) { nodo.style.overflowWrap = 'anywhere'; nodo.style.hyphens = 'auto'; }
 }
-function ancla(el_, pos, al = 'cb', ox = 0, oy = 0, grupo) { return { el: el_, pos, al, ox, oy, grupo }; }
+function ancla(el_, pos, al = 'cb', ox = 0, oy = 0, grupo) { el_.classList.add('ancla'); return { el: el_, pos, al, ox, oy, grupo }; }
 
 /* ───────────── portada ───────────── */
 function portada(v, ctx) {
@@ -67,7 +68,8 @@ function cifra(v, ctx) {
   capa.append(caja_);
   encajar(caja_.firstChild, caja_.clientWidth);
   const e0 = en(v);
-  [...caja_.children].forEach((n, k) => apar.push({ en: e0, el: n, modo: k ? 'wipe' : 'golpe', retardo: k * 0.25 }));
+  // la etiqueta entra desde la primera frase: la escena nunca queda vacía antes de la cifra
+  [...caja_.children].forEach((n, k) => apar.push({ en: k === 1 ? 0 : e0, el: n, modo: k ? 'wipe' : 'golpe', retardo: k === 1 ? 0.1 : k * 0.25 }));
 
   e3d.fijarBase([0, 5, 21], [0, 0, 0]);
   const g = new THREE.Group();
@@ -120,9 +122,9 @@ function barras(v, ctx) {
     const lab = el('div', { class: 'br-etiqueta', style: { width: `${du * 100 * 0.94}%` } }, b.etiqueta || '');
     const val_ = el('div', { class: `br-valor tono-${tono(b.tono)}` }, conUnidad(val, v.unidad));
     capa.append(lab, val_);
-    encajar(lab);
     const yLab = val < 0 ? yCero : yCero;
     anclas.push(ancla(lab, new THREE.Vector3(xs[i], lo < 0 ? e3d.enPlano(0.5, vBot, z0).y : yLab, 0), 'ct', 0, 10));
+    encajar(lab);
     const yTop = val >= 0 ? yCero + h : yCero;
     anclas.push(ancla(val_, new THREE.Vector3(xs[i], yTop, -d), 'cb', 0, -10));
     apar.push({ en: ei, el: lab, modo: 'golpe' }, { en: ei, el: val_, modo: 'golpe', retardo: 0.6 });
@@ -199,6 +201,8 @@ function curvas(v, ctx) {
     apar.push({ en: ei, obj: punto, modo: 'golpe', retardo: D });
   });
   (v.marcas || []).forEach((m) => {
+    // en móvil una marca en el borde derecho se corta y repite el rótulo de la serie
+    if (compacto && +m.x >= xmax - 1e-9) return;
     const p = P(+m.x, +m.y, 0.05);
     const pin = linea([p.clone(), p.clone().add(new THREE.Vector3(0, 0.9, 0))], COLOR.ink);
     const cub = caja(0.26, 0.26, 0.26, 'tinta'); cub.position.copy(p).add(new THREE.Vector3(0, -0.13, 0));

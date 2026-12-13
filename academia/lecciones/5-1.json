@@ -34,11 +34,36 @@
       "visual": {
         "titulo": "El mismo ahorro, otro precio",
         "hitos": [
-          { "fecha": "2012", "texto": "Depósitos en torno al 4 %", "tono": "neutro", "en": 1 },
-          { "fecha": "2016-2022", "texto": "Tipo del BCE al 0 %", "tono": "duele", "en": 2 },
-          { "fecha": "2016", "texto": "Letras con rentabilidad negativa", "tono": "duele", "en": 3 },
-          { "fecha": "2023", "texto": "Letras rozan el 4 %", "tono": "neutro", "en": 4 },
-          { "fecha": "Dic. 2026", "texto": "Letra a 12 meses: ≈ 3,1 %", "tono": "resuelto", "en": 4 }
+          {
+            "fecha": "2012",
+            "texto": "Depósitos en torno al 4 %",
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "fecha": "2016-2022",
+            "texto": "Tipo del BCE al 0 %",
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "fecha": "2016",
+            "texto": "Letras con rentabilidad negativa",
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "fecha": "2023",
+            "texto": "Letras rozan el 4 %",
+            "tono": "neutro",
+            "en": 4
+          },
+          {
+            "fecha": "Dic. 2026",
+            "texto": "Letra a 12 meses: ≈ 3,1 %",
+            "tono": "resuelto",
+            "en": 4
+          }
         ]
       }
     },
@@ -57,9 +82,24 @@
         "titulo": "Aportación máxima individual al año",
         "unidad": "€",
         "barras": [
-          { "etiqueta": "Hasta 2020", "valor": 8000, "tono": "neutro", "en": 1 },
-          { "etiqueta": "2021", "valor": 2000, "tono": "neutro", "en": 2 },
-          { "etiqueta": "Desde 2022", "valor": 1500, "tono": "duele", "en": 2 }
+          {
+            "etiqueta": "Hasta 2020",
+            "valor": 8000,
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "etiqueta": "2021",
+            "valor": 2000,
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "etiqueta": "Desde 2022",
+            "valor": 1500,
+            "tono": "duele",
+            "en": 2
+          }
         ],
         "nota": "Tope de reducción en la renta, plan individual"
       }
@@ -94,9 +134,24 @@
       "visual": {
         "titulo": "Cuando «seguro» no lo era",
         "items": [
-          { "texto": "Sellos: Fórum y Afinsa", "detalle": "Intervenidos en mayo de 2006", "tono": "duele", "en": 1 },
-          { "texto": "Preferentes", "detalle": "Deuda perpetua, sin fondo de garantía", "tono": "duele", "en": 3 },
-          { "texto": "Lo común", "detalle": "Rentabilidad sin explicación", "tono": "neutro", "en": 4 }
+          {
+            "texto": "Sellos: Fórum y Afinsa",
+            "detalle": "Intervenidos en mayo de 2006",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "texto": "Preferentes",
+            "detalle": "Deuda perpetua, sin fondo de garantía",
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "texto": "Lo común",
+            "detalle": "Rentabilidad sin explicación",
+            "tono": "neutro",
+            "en": 4
+          }
         ]
       }
     },
@@ -116,19 +171,40 @@
           "rotulo": "Antes",
           "tono": "duele",
           "puntos": [
-            { "texto": "Fondos activos de sucursal", "en": 1 },
-            { "texto": "Bolsa con comisiones mínimas altas", "en": 1 },
-            { "texto": "Pocas alternativas baratas", "en": 1 }
+            {
+              "texto": "Fondos activos de sucursal",
+              "en": 1
+            },
+            {
+              "texto": "Bolsa con comisiones mínimas altas",
+              "en": 1
+            },
+            {
+              "texto": "Pocas alternativas baratas",
+              "en": 1
+            }
           ]
         },
         "b": {
           "rotulo": "Ahora",
           "tono": "resuelto",
           "puntos": [
-            { "texto": "Indexados y ETF baratos", "en": 2 },
-            { "texto": "Brókeres de bajo coste", "en": 2 },
-            { "texto": "Gestores automatizados", "en": 2 },
-            { "texto": "Coste medio EE. UU.: 0,11 % frente a 0,59 %", "en": 3 }
+            {
+              "texto": "Indexados y ETF baratos",
+              "en": 2
+            },
+            {
+              "texto": "Brókeres de bajo coste",
+              "en": 2
+            },
+            {
+              "texto": "Gestores automatizados",
+              "en": 2
+            },
+            {
+              "texto": "Coste medio EE. UU.: 0,11 % frente a 0,59 %",
+              "en": 3
+            }
           ]
         }
       }
@@ -146,9 +222,24 @@
       "visual": {
         "titulo": "Lo que antes no tenías a mano",
         "items": [
-          { "texto": "Aportación automática", "detalle": "Cobras, inviertes, sin pensarlo", "tono": "resuelto", "en": 1 },
-          { "texto": "Traspasos sin tributar", "detalle": "Entre fondos, no entre ETF", "tono": "resuelto", "en": 2 },
-          { "texto": "Información abierta", "detalle": "CNMV y Tesoro, gratis", "tono": "resuelto", "en": 3 }
+          {
+            "texto": "Aportación automática",
+            "detalle": "Cobras, inviertes, sin pensarlo",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "Traspasos sin tributar",
+            "detalle": "Entre fondos, no entre ETF",
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "texto": "Información abierta",
+            "detalle": "CNMV y Tesoro, gratis",
+            "tono": "resuelto",
+            "en": 3
+          }
         ]
       }
     },
@@ -164,11 +255,31 @@
       "visual": {
         "titulo": "Lo que no cambia",
         "items": [
-          { "texto": "Costes bajos", "tono": "resuelto", "en": 1 },
-          { "texto": "Diversificación", "tono": "resuelto", "en": 1 },
-          { "texto": "Horizonte largo", "tono": "resuelto", "en": 1 },
-          { "texto": "Entender lo que compras", "tono": "resuelto", "en": 2 },
-          { "texto": "Revisar cada año", "tono": "neutro", "en": 3 }
+          {
+            "texto": "Costes bajos",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "Diversificación",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "Horizonte largo",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "Entender lo que compras",
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "texto": "Revisar cada año",
+            "tono": "neutro",
+            "en": 3
+          }
         ]
       }
     },
@@ -195,9 +306,18 @@
       ],
       "visual": {
         "principios": [
-          { "texto": "Las reglas fiscales y los tipos cambian", "en": 0 },
-          { "texto": "Los principios no caducan", "en": 1 },
-          { "texto": "Revisa tu plan una vez al año", "en": 1 }
+          {
+            "texto": "Las reglas fiscales y los tipos cambian",
+            "en": 0
+          },
+          {
+            "texto": "Los principios no caducan",
+            "en": 1
+          },
+          {
+            "texto": "Revisa tu plan una vez al año",
+            "en": 1
+          }
         ],
         "tarea": "Tabla de tus productos: coste, rentabilidad y decisión"
       }
@@ -222,16 +342,33 @@
     "titulo": "Laura y el depósito de su padre",
     "texto": "Laura, diseñadora de 34 años que vive en Madrid, tiene 20.000 € ahorrados. Su padre le cuenta que en 2012 puso una cantidad parecida en un depósito al 4 % y cobraba 800 € al año sin mover un dedo. Hoy, con una Letra del Tesoro a 12 meses en torno al 3,1 %, esos mismos 20.000 € rendirían unos 620 € brutos al año, antes de impuestos. Él también aportaba 8.000 € a un plan de pensiones y, con un tipo marginal ilustrativo del 30 %, se ahorraba 2.400 € en la renta; Laura, con el tope de 1.500 €, se ahorraría 450 €. Laura no se desanima: compara el tipo con la inflación, mira las comisiones de sus productos y apunta en el calendario revisar todo cada diciembre. Descubre que el consejo de su padre sirve en el fondo, pero que los números de su época ya no son los suyos.",
     "numeros": [
-      { "etiqueta": "Depósito 2012 (4 %) sobre 20.000 €", "valor": "800 € al año" },
-      { "etiqueta": "Letra a 12 meses hoy (3,1 %) sobre 20.000 €", "valor": "620 € brutos" },
-      { "etiqueta": "Ahorro fiscal plan, tope antiguo (30 %)", "valor": "2.400 €" },
-      { "etiqueta": "Ahorro fiscal plan, tope actual (30 %)", "valor": "450 €" }
+      {
+        "etiqueta": "Depósito 2012 (4 %) sobre 20.000 €",
+        "valor": "800 € al año"
+      },
+      {
+        "etiqueta": "Letra a 12 meses hoy (3,1 %) sobre 20.000 €",
+        "valor": "620 € brutos"
+      },
+      {
+        "etiqueta": "Ahorro fiscal plan, tope antiguo (30 %)",
+        "valor": "2.400 €"
+      },
+      {
+        "etiqueta": "Ahorro fiscal plan, tope actual (30 %)",
+        "valor": "450 €"
+      }
     ]
   },
   "quiz": [
     {
       "pregunta": "Ana, de 35 años, aporta 4.000 € este año a su plan de pensiones individual, esperando reducir toda la cantidad de su renta como hacía su padre. ¿Cuánto podrá reducir por el plan individual, sin aportación de su empresa?",
-      "opciones": ["4.000 €", "1.500 €", "8.000 €", "2.000 €"],
+      "opciones": [
+        "4.000 €",
+        "1.500 €",
+        "8.000 €",
+        "2.000 €"
+      ],
       "correcta": 1,
       "explicacion": "Desde 2022 el tope individual es de 1.500 € al año, y el exceso no reduce la renta. 8.000 € fue el tope hasta 2020 y 2.000 € solo rigió en 2021. Si su empresa aporta, puede ampliarse hasta 8.500 € más, pero ese no es el caso aquí."
     },
@@ -248,7 +385,12 @@
     },
     {
       "pregunta": "En 2012 un depósito al 4 % daba 800 € al año sobre 20.000 €. Si hoy esos 20.000 € van a una Letra a 12 meses al 3,1 %, ¿cuánto rinde en un año antes de impuestos?",
-      "opciones": ["620 €", "310 €", "800 €", "1.240 €"],
+      "opciones": [
+        "620 €",
+        "310 €",
+        "800 €",
+        "1.240 €"
+      ],
       "correcta": 0,
       "explicacion": "20.000 € × 3,1 % = 620 € brutos. 310 € sería la mitad; 800 € es el rendimiento al 4 %; 1.240 € resultaría de multiplicar por 6,2 %. La cifra puede cambiar en cada subasta: compruébala siempre en la web del Tesoro."
     },
@@ -276,14 +418,22 @@
     },
     {
       "pregunta": "Un familiar dice que en 2007 invirtió 100.000 € en un piso porque «el ladrillo nunca baja». Si el precio medio cayó un 37 % nominal hasta 2014, ¿cuánto valdría de media esa inversión en el mínimo?",
-      "opciones": ["37.000 €", "63.000 €", "100.000 €", "45.000 €"],
+      "opciones": [
+        "37.000 €",
+        "63.000 €",
+        "100.000 €",
+        "45.000 €"
+      ],
       "correcta": 1,
       "explicacion": "100.000 € × (1 − 0,37) = 63.000 €. Es una media nacional: un piso concreto pudo caer más o menos, y en Madrid la evolución fue distinta. Pero sirve para desmontar la frase."
     }
   ],
   "ficha": {
     "titular": "Lo que cambió y lo que no",
-    "dato_gigante": { "valor": "1.500 €", "etiqueta": "tope actual de aportación individual a planes de pensiones (hasta 2020: 8.000 €)" },
+    "dato_gigante": {
+      "valor": "1.500 €",
+      "etiqueta": "tope actual de aportación individual a planes de pensiones (hasta 2020: 8.000 €)"
+    },
     "bloques": [
       {
         "titulo": "Antes / ahora",
@@ -334,34 +484,155 @@
     ]
   },
   "glosario": [
-    { "termino": "Tipo marginal", "definicion": "Porcentaje de impuesto que pagas por el último euro que ganas; determina cuánto ahorras al reducir tu base." },
-    { "termino": "Letra del Tesoro", "definicion": "Deuda del Estado a un año o menos que se compra a descuento y se cobra completa al vencimiento." },
-    { "termino": "Participaciones preferentes", "definicion": "Deuda perpetua de un banco sin vencimiento, sin fondo de garantía y de riesgo elevado; no apta para ahorradores sin experiencia." },
-    { "termino": "Bien tangible", "definicion": "Objeto físico (sellos, arte, vino) vendido como inversión. Su valor depende de que alguien lo compre después." },
-    { "termino": "Traspaso entre fondos", "definicion": "Cambiar tu inversión de un fondo a otro sin pagar impuestos en ese momento; el impuesto llega al reembolsar." },
-    { "termino": "Deducción", "definicion": "Cantidad que se resta directamente de la cuota del impuesto, a diferencia de una reducción que se resta de la base." },
-    { "termino": "Comisión total anual", "definicion": "Suma de gestión, depósito y otros gastos corrientes de un fondo, expresada en porcentaje del dinero invertido." }
+    {
+      "termino": "Tipo marginal",
+      "definicion": "Porcentaje de impuesto que pagas por el último euro que ganas; determina cuánto ahorras al reducir tu base."
+    },
+    {
+      "termino": "Letra del Tesoro",
+      "definicion": "Deuda del Estado a un año o menos que se compra a descuento y se cobra completa al vencimiento."
+    },
+    {
+      "termino": "Participaciones preferentes",
+      "definicion": "Deuda perpetua de un banco sin vencimiento, sin fondo de garantía y de riesgo elevado; no apta para ahorradores sin experiencia."
+    },
+    {
+      "termino": "Bien tangible",
+      "definicion": "Objeto físico (sellos, arte, vino) vendido como inversión. Su valor depende de que alguien lo compre después."
+    },
+    {
+      "termino": "Traspaso entre fondos",
+      "definicion": "Cambiar tu inversión de un fondo a otro sin pagar impuestos en ese momento; el impuesto llega al reembolsar."
+    },
+    {
+      "termino": "Deducción",
+      "definicion": "Cantidad que se resta directamente de la cuota del impuesto, a diferencia de una reducción que se resta de la base."
+    },
+    {
+      "termino": "Comisión total anual",
+      "definicion": "Suma de gestión, depósito y otros gastos corrientes de un fondo, expresada en porcentaje del dinero invertido."
+    }
   ],
   "fuentes": [
-    { "dato": "Letras del Tesoro a 12 meses, subasta del 1 de diciembre de 2026: tipo medio 3,071 %, tipo marginal 3,096 %, precio medio 96,931", "fuente": "Tesoro Público, resultado de las últimas subastas de Letras", "url": "https://www.tesoro.es/deuda-publica/subastas/resultado-ultimas-subastas/letras-del-tesoro", "consultado": "2026-12" },
-    { "dato": "Letras a 6 y 12 meses rozando el 4 % en 2023", "fuente": "El Independiente", "url": "https://www.elindependiente.com/economia/2023/10/03/la-rentabilidad-de-las-letras-a-6-y-12-meses-vuelve-a-rozar-el-4/amp/", "consultado": "2026-12" },
-    { "dato": "Letras españolas con rendimiento negativo por primera vez", "fuente": "Fundssociety", "url": "https://www.fundssociety.com/es/?p=20674", "consultado": "2026-12" },
-    { "dato": "Emisión de Letras a 6 y 12 meses con tipos negativos en marzo de 2016", "fuente": "Bankinter", "url": "https://www.bankinter.com/blog/lo-ultimo/emision-letras-tesoro-espana-marzo-2016", "consultado": "2026-12" },
-    { "dato": "Tipos del BCE en 0 % desde marzo de 2016 y primera subida en julio de 2022", "fuente": "Euribor.com.es / Banco de España", "url": "https://www.euribor.com.es/valores/tipos-bce", "consultado": "2026-12" },
-    { "dato": "Depósitos de grandes bancos al 4,00 % TAE en 2012", "fuente": "Euribor.com.es", "url": "https://www.euribor.com.es/2012/09/28/los-grandes-bancos-entran-en-la-guerra-del-pasivo/?amp=1", "consultado": "2026-12" },
-    { "dato": "Guerra de depósitos en España desde 2009", "fuente": "BBVA Research", "url": "https://www.bbvaresearch.com/publicaciones/observatorio-economico-es-espana-el-unico-pais-con-guerra-de-depositos-causas-evolucion-y-soluciones/", "consultado": "2026-12" },
-    { "dato": "Límite de reducción por planes de pensiones: 8.000 € hasta 2020, 2.000 € en 2021", "fuente": "OCU", "url": "https://www.ocu.org/inversiones/ahorrar/planes-de-pensiones/analisis/2021/01/aportaciones-al-plan-de-pensiones-asociado-de-ocu", "consultado": "2026-12" },
-    { "dato": "Límite de 1.500 € desde 2022 (Ley de Presupuestos 2022) y ampliación de 8.500 € con aportación empresarial", "fuente": "Agencia Tributaria", "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2022/principales-novedades-ley-presupuestos-generales-2022.html", "consultado": "2026-12" },
-    { "dato": "Límite de 1.500 € vigente en 2026 sin cambios estructurales", "fuente": "Bankinter", "url": "https://www.bankinter.com/blog/finanzas-personales/planes-pensiones-cambios-fiscalidad", "consultado": "2026-12" },
-    { "dato": "Deducción por vivienda habitual suprimida desde 1-1-2013; régimen transitorio y exclusión de las cuentas vivienda", "fuente": "Agencia Tributaria", "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deduccion-inversion-vivienda-habitual-regimen-transitorio/regimen-transitorio.html", "consultado": "2026-12" },
-    { "dato": "Exención de 1.500 € de dividendos suprimida desde 2015 (Ley 26/2014)", "fuente": "Agencia Tributaria", "url": "https://www3.agenciatributaria.gob.es/static_files/Sede/Tema/Estadisticas/Estadisticas_impuesto/Irpf_patrimonio/Irpf/Documentacion/Nota_impacto_reforma_IRPF_2015.pdf", "consultado": "2026-12" },
-    { "dato": "Precio de la vivienda: caída del 37 % nominal entre el 3T 2007 y el 1T 2014", "fuente": "Banco de España, Boletín Económico 3/2017", "url": "https://repositorio.bde.es/bitstream/123456789/8311/1/be1703-it-Rec4.pdf", "consultado": "2026-12" },
-    { "dato": "Fórum Filatélico y Afinsa: unos 350.000 afectados, rentabilidades garantizadas del 7 al 10 %, intervención judicial de mayo de 2006", "fuente": "Consumer EROSKI", "url": "https://www.consumer.es/economia-domestica/finanzas/las-claves-legales-del-caso-forum-filatelico-afinsa.html", "consultado": "2026-12" },
-    { "dato": "Participaciones preferentes: perpetuas, rentabilidad no garantizada, sin fondo de garantía", "fuente": "Consumo Responde", "url": "https://www.consumoresponde.es/art%C3%ADculos/las_participaciones_preferentes", "consultado": "2026-12" },
-    { "dato": "La CNMV sancionará a 11 de los 19 bancos y cajas que vendieron preferentes", "fuente": "LegalToday", "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-cnmv-sancionara-a-11-de-los-19-bancos-y-cajas-que-vendieron-preferentes-2012-09-14/", "consultado": "2026-12" },
-    { "dato": "Costes medios en EE. UU. a finales de 2024: indexados 0,11 %, activos 0,59 % (Morningstar)", "fuente": "Vanguard, citando Morningstar U.S. Fund Fee Study 2024", "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html", "consultado": "2026-12" },
-    { "dato": "Traspasos entre fondos: sin ganancia ni pérdida en el momento, tributación diferida", "fuente": "CNMV", "url": "https://www.cnmv.es/DocPortal/Publicaciones/Fichas/TraspasosEntreFondosDeInversion.pdf", "consultado": "2026-12" },
-    { "dato": "Tarifas de intermediarios con mínimos por operación y libertad de fijarlas", "fuente": "CNMV, ficha de tarifas", "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Fichas/Ficha_Tarifas.pdf", "consultado": "2026-12" },
-    { "dato": "Coeficientes de abatimiento: persisten solo para bienes comprados antes del 31-12-1994 con límite de 400.000 €", "fuente": "Garrigues", "url": "https://www.garrigues.com/es_ES/noticia/la-desaparicion-de-los-coeficientes-de-abatimiento", "consultado": "2026-12" }
+    {
+      "dato": "Letras del Tesoro a 12 meses, subasta del 1 de diciembre de 2026: tipo medio 3,071 %, tipo marginal 3,096 %, precio medio 96,931",
+      "fuente": "Tesoro Público, resultado de las últimas subastas de Letras",
+      "url": "https://www.tesoro.es/deuda-publica/subastas/resultado-ultimas-subastas/letras-del-tesoro",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Letras a 6 y 12 meses rozando el 4 % en 2023",
+      "fuente": "El Independiente",
+      "url": "https://www.elindependiente.com/economia/2023/10/03/la-rentabilidad-de-las-letras-a-6-y-12-meses-vuelve-a-rozar-el-4/amp/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Letras españolas con rendimiento negativo por primera vez",
+      "fuente": "Fundssociety",
+      "url": "https://www.fundssociety.com/es/?p=20674",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Emisión de Letras a 6 y 12 meses con tipos negativos en marzo de 2016",
+      "fuente": "Bankinter",
+      "url": "https://www.bankinter.com/blog/lo-ultimo/emision-letras-tesoro-espana-marzo-2016",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Tipos del BCE en 0 % desde marzo de 2016 y primera subida en julio de 2022",
+      "fuente": "Euribor.com.es / Banco de España",
+      "url": "https://www.euribor.com.es/valores/tipos-bce",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Depósitos de grandes bancos al 4,00 % TAE en 2012",
+      "fuente": "Euribor.com.es",
+      "url": "https://www.euribor.com.es/2012/09/28/los-grandes-bancos-entran-en-la-guerra-del-pasivo/?amp=1",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Guerra de depósitos en España desde 2009",
+      "fuente": "BBVA Research",
+      "url": "https://www.bbvaresearch.com/publicaciones/observatorio-economico-es-espana-el-unico-pais-con-guerra-de-depositos-causas-evolucion-y-soluciones/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Límite de reducción por planes de pensiones: 8.000 € hasta 2020, 2.000 € en 2021",
+      "fuente": "OCU",
+      "url": "https://www.ocu.org/inversiones/ahorrar/planes-de-pensiones/analisis/2021/01/aportaciones-al-plan-de-pensiones-asociado-de-ocu",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Límite de 1.500 € desde 2022 (Ley de Presupuestos 2022) y ampliación de 8.500 € con aportación empresarial",
+      "fuente": "Agencia Tributaria",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2022/principales-novedades-ley-presupuestos-generales-2022.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Límite de 1.500 € vigente en 2026 sin cambios estructurales",
+      "fuente": "Bankinter",
+      "url": "https://www.bankinter.com/blog/finanzas-personales/planes-pensiones-cambios-fiscalidad",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Deducción por vivienda habitual suprimida desde 1-1-2013; régimen transitorio y exclusión de las cuentas vivienda",
+      "fuente": "Agencia Tributaria",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deduccion-inversion-vivienda-habitual-regimen-transitorio/regimen-transitorio.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Exención de 1.500 € de dividendos suprimida desde 2015 (Ley 26/2014)",
+      "fuente": "Agencia Tributaria",
+      "url": "https://www3.agenciatributaria.gob.es/static_files/Sede/Tema/Estadisticas/Estadisticas_impuesto/Irpf_patrimonio/Irpf/Documentacion/Nota_impacto_reforma_IRPF_2015.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Precio de la vivienda: caída del 37 % nominal entre el 3T 2007 y el 1T 2014",
+      "fuente": "Banco de España, Boletín Económico 3/2017",
+      "url": "https://repositorio.bde.es/bitstream/123456789/8311/1/be1703-it-Rec4.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Fórum Filatélico y Afinsa: unos 350.000 afectados, rentabilidades garantizadas del 7 al 10 %, intervención judicial de mayo de 2006",
+      "fuente": "Consumer EROSKI",
+      "url": "https://www.consumer.es/economia-domestica/finanzas/las-claves-legales-del-caso-forum-filatelico-afinsa.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Participaciones preferentes: perpetuas, rentabilidad no garantizada, sin fondo de garantía",
+      "fuente": "Consumo Responde",
+      "url": "https://www.consumoresponde.es/art%C3%ADculos/las_participaciones_preferentes",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "La CNMV sancionará a 11 de los 19 bancos y cajas que vendieron preferentes",
+      "fuente": "LegalToday",
+      "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-cnmv-sancionara-a-11-de-los-19-bancos-y-cajas-que-vendieron-preferentes-2012-09-14/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Costes medios en EE. UU. a finales de 2024: indexados 0,11 %, activos 0,59 % (Morningstar)",
+      "fuente": "Vanguard, citando Morningstar U.S. Fund Fee Study 2024",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Traspasos entre fondos: sin ganancia ni pérdida en el momento, tributación diferida",
+      "fuente": "CNMV",
+      "url": "https://www.cnmv.es/DocPortal/Publicaciones/Fichas/TraspasosEntreFondosDeInversion.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Tarifas de intermediarios con mínimos por operación y libertad de fijarlas",
+      "fuente": "CNMV, ficha de tarifas",
+      "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Fichas/Ficha_Tarifas.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Coeficientes de abatimiento: persisten solo para bienes comprados antes del 31-12-1994 con límite de 400.000 €",
+      "fuente": "Garrigues",
+      "url": "https://www.garrigues.com/es_ES/noticia/la-desaparicion-de-los-coeficientes-de-abatimiento",
+      "consultado": "2026-12"
+    }
   ]
 }

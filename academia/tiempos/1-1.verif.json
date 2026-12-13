@@ -1,0 +1,303 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Cobras dos mil cien euros al mes y el día veinte ya no sabes dónde están.",
+  "oido": "Cobras 2.100 euros al mes y el día 20 ya no sabes dónde están."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "No es falta de cabeza: es que nadie te ha enseñado a mirar tu dinero como un mapa.",
+  "oido": "No es falta de cabeza, es que nadie te ha enseñado a mirar tu dinero como un mapa."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Hoy aprendes a leer tu nómina, a repartirla, a pagarte primero y a montar el colchón que te deja dormir tranquilo. Sin eso, invertir es construir sobre arena.",
+  "oido": "Hoy aprendes a leer tu nómina, a repartirla, a pagarte primero y a montar el colchón que te deja dormir tranquilo. Sin eso, invertir es construir sobre arena."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Empezamos por la nómina. Tu contrato dice treinta y tres mil euros brutos al año, pero eso no es lo que cobras.",
+  "oido": "Empezamos por la nómina. Tu contrato dice 30 y 3 mil euros brutos al año, pero eso no es lo que cobras."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 0.943,
+  "texto": "Al bruto le quitan tu parte de la Seguridad Social, alrededor del seis y medio por ciento, y la retención a cuenta del impuesto sobre la renta.",
+  "oido": "Albruto le quitan tu parte de la seguridad social alrededor del 6 y medio por ciento y la retención a cuenta del impuesto sobre la renta."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Para Lucía, una madrileña de veintinueve años sin hijos, quedan unos dos mil cien euros netos al mes, en doce pagas. Es una cifra aproximada: tu retención depende de tu situación.",
+  "oido": "Para Lucía, una madrileña de 29 años sin hijos, quedan unos 2.100 euros netos al mes en 12 pagas. Es una cifra aproximada. Tu retención depende de tu situación."
+ },
+ {
+  "e": 1,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Haz siempre las cuentas con el neto. Es lo único que puedes gastar.",
+  "oido": "Haz siempre las cuentas con el neto, es lo único que puedes gastar."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Ahora, a dónde va ese dinero. Una regla orientativa muy conocida es la de cincuenta, treinta, veinte.",
+  "oido": "Ahora, ¿a dónde va ese dinero? Una regla orientativa muy conocida es la de 50-30-20."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Cincuenta por ciento para necesidades: casa, comida, transporte, suministros. Treinta para deseos: ocio, viajes, caprichos. Veinte para ahorrar y pagar deudas.",
+  "oido": "50% para necesidades, casa, comida, transporte, suministros, 30 para deseos, ocio, viajes, caprichos, 20 para ahorrar y pagar deudas."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Sobre dos mil cien euros, son mil cincuenta, seiscientos treinta y cuatrocientos veinte.",
+  "oido": "Sobre dos mil cien euros, son mil cincuenta, seiscientos treinta y cuatrocientos veinte."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Piénsala como una brújula, no como una ley.",
+  "oido": "Piénsala como una brújula, no como una ley."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "En Madrid esa brújula se desvía, casi siempre por el mismo sitio: el alquiler.",
+  "oido": "En Madrid esa brújula se desvía casi siempre por el mismo sitio, el alquiler."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "En idealista, en octubre de dos mil veintiséis, alquilar en la capital costaba unos veintitrés euros por metro cuadrado: ochenta metros, unos mil ochocientos setenta al mes. Lucía paga mil ciento cincuenta por uno pequeño.",
+  "oido": "En Idealista, en octubre de 2026, Alquilar en la capital costaba unos 23 euros por metro cuadrado, 80 metros, unos 1.870 al mes. Lucía paga 1.150 por uno pequeño."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Con comida, transporte y suministros, sus necesidades suman mil ochocientos euros, casi el ochenta y seis por ciento de lo que cobra.",
+  "oido": "Con comida, transporte y suministros, sus necesidades suman 1.800 euros, casi el 86% de lo que cobra."
+ },
+ {
+  "e": 3,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Le quedan doscientos para ocio y apenas cien para ahorrar.",
+  "oido": "le quedan 200 para ocio y apenas 100 para ahorrar."
+ },
+ {
+  "e": 3,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "No gasta mal: la regla no conoce los precios de aquí. Adáptala, pero con una condición: el ahorro no puede ser lo que sobra.",
+  "oido": "No gasta mal, la regla no conoce los precios de aquí. Adáptala, pero con una condición el ahorro no puede ser lo que sobra."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Esa fotografía tiene un nombre: tasa de ahorro. Es lo que apartas, dividido entre lo que cobras.",
+  "oido": "Esa fotografía tiene un nombre, tasa de ahorro, es lo que apartas dividido entre lo que cobras."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Lucía aparta cien euros de dos mil cien: menos del cinco por ciento.",
+  "oido": "Lucía aparta 100 euros de 2.100, menos del 5%."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Un primer objetivo realista es el diez por ciento, doscientos diez euros al mes. Y si el alquiler se come más de la mitad del sueldo, recortar cafés no basta: toca atacar ese gasto grande o subir ingresos.",
+  "oido": "Un primer objetivo realista es el 10% 210 euros al mes y si el alquiler se come más de la mitad del sueldo, recortar cafés no basta, toca atacar ese gasto grande o subir ingresos."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "¿Cómo se llega ahí sin fuerza de voluntad? Con el orden. Si ahorras lo que sobra a final de mes, casi nunca sobra.",
+  "oido": "Cómo se llega ahí sin fuerza de voluntad, con el orden, si ahorras lo que sobra a final de mes casi nunca sobra."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Programa una transferencia automática el mismo día que cobras.",
+  "oido": "Programa una transferencia automática el mismo día que cobras."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Que vaya a una cuenta aparte, sin tarjeta, a la que no tengas la tentación de entrar.",
+  "oido": "que vaya a una cuenta aparte sin tarjeta a la que no tengas la tentación de entrar."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Lo que queda en tu cuenta del día a día es tu presupuesto del mes, y no hay nada que decidir.",
+  "oido": "Lo que queda en tu cuenta del día a día es tu presupuesto del mes y no hay nada que decidir."
+ },
+ {
+  "e": 5,
+  "i": 4,
+  "parecido": 0.889,
+  "texto": "Esto se llama pagarte primero, y funciona porque quita la decisión de en medio.",
+  "oido": "Esto se llama pagarte primero y funciona porque quita la decisión de enmedio."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 0.962,
+  "texto": "Antes de ahorrar para invertir, mira si debes dinero caro. Hablo de las tarjetas revolving: pagas una cuota pequeña cada mes y te financian el resto.",
+  "oido": "Antes de ahorrar para invertir, miras si debes dinero caro. Hablo de las tarjetas revolving, pagas una cuota pequeña cada mes y te financian el resto."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 0.9,
+  "texto": "En dos mil veinte el Tribunal Supremo analizó el contrato de una de ellas. Tenía una te a e del veintiséis coma ochenta y dos por ciento, y lo declaró usurario. La te a e es el coste anual real, comisiones incluidas.",
+  "oido": "En 2020, el Tribunal Supremo analizó el contrato de una de ellas. Tenía una TAE del 26,82% y lo declaró usurario. La TAE es el coste anual real, comisiones incluidas."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 0.95,
+  "texto": "En euros: tres mil de deuda a ese ritmo generan unos ochocientos euros de intereses al año si no amortizas.",
+  "oido": "En euros, 3.000 de deuda a ese ritmo, generan unos 800 euros de intereses al año si no amortizan."
+ },
+ {
+  "e": 6,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Liquidar una deuda así equivale a una inversión sin riesgo de ese rendimiento. Ninguna bolsa te lo promete. Primero la deuda cara, después lo demás.",
+  "oido": "Liquidar una deuda así equivale a una inversión sin riesgo de ese rendimiento. Ninguna bolsa te lo promete. Primero la deuda cara, después lo demás."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Segunda prioridad: el colchón, o fondo de emergencia. Es dinero para que un despido, una avería o una factura grande no te obliguen a endeudarte.",
+  "oido": "Segunda prioridad, el colchón o fondo de emergencia. Es dinero para que un despido, una avería o una factura grande no te obliguen a endeudarte."
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "La referencia habitual es entre tres y seis meses de gastos esenciales, no de sueldo. Los esenciales de Lucía son mil ochocientos euros.",
+  "oido": "La referencia habitual es entre 3 y 6 meses de gastos esenciales, no de sueldo. Los esenciales de Lucía son 1.800 euros."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Tres meses son cinco mil cuatrocientos euros, y seis meses, diez mil ochocientos.",
+  "oido": "Tres meses son 5.400 euros y seis meses 10.800."
+ },
+ {
+  "e": 7,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Con doscientos diez euros al mes, el primer tramo le llevaría algo más de dos años. Es lento, y está bien: cada mes cuenta.",
+  "oido": "Con 210 euros al mes, el primer tramo le llevaría algo más de dos años. Es lento y está bien cada mes cuenta."
+ },
+ {
+  "e": 7,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Si eres autónomo o tu sector es inestable, apunta al extremo alto.",
+  "oido": "Si eres autónomo o tu sector es inestable, apunta al extremo alto."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 0.933,
+  "texto": "¿Dónde se guarda? Donde puedas sacarlo en un día y donde no baje de valor.",
+  "oido": "donde se guarda, donde pueda sacarlo en un día y donde no baje de valor."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Una cuenta de ahorro o un depósito sin penalización encajan. El Fondo de Garantía de Depósitos cubre hasta cien mil euros por titular y por entidad; lo vemos en la lección de cuentas y depósitos.",
+  "oido": "Una cuenta de ahorro o un depósito sin penalización encajan. El Fondo de Garantía de Depósitos cubre hasta 100.000 euros por titular y por entidad. Lo vemos en la lección de cuentas y depósitos."
+ },
+ {
+  "e": 8,
+  "i": 2,
+  "parecido": 0.957,
+  "texto": "La bolsa no es sitio para el colchón: si pierdes el empleo en plena crisis, tus inversiones estarán cayendo justo cuando las necesitas.",
+  "oido": "Esta bolsa no es sitio para el colchón. Si pierdes el empleo en plena crisis, tus inversiones estarán cayendo justo cuando las necesitas."
+ },
+ {
+  "e": 8,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Aquí el rendimiento es lo de menos. Importa la disponibilidad.",
+  "oido": "Aquí el rendimiento es lo de menos, importa la disponibilidad."
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Si te quedas con una sola idea: págate primero, liquida la deuda cara y monta el colchón antes de invertir un solo euro.",
+  "oido": "Si te quedas con una sola idea, págate primero, liquida la deuda cara y monta el colchón antes de invertir un solo euro."
+ },
+ {
+  "e": 10,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Tres principios para esta semana.",
+  "oido": "Tres principios para esta semana."
+ },
+ {
+  "e": 10,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Uno: trabaja siempre con tu sueldo neto, no con el bruto.",
+  "oido": "Uno trabaja siempre con tu sueldo neto, no con el bruto."
+ },
+ {
+  "e": 10,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Dos: adapta la regla a tu ciudad, pero no dejes el ahorro para lo que sobre.",
+  "oido": "Dos, adapta la regla a tu ciudad, pero no dejes el ahorro para lo que sobre."
+ },
+ {
+  "e": 10,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Tres: deuda cara fuera y colchón de tres a seis meses antes de pensar en invertir.",
+  "oido": "Tres deuda cara fuera y colchón de tres a seis meses antes de pensar en invertir."
+ },
+ {
+  "e": 10,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Tu tarea dura media hora: coge tu última nómina y tus tres últimos extractos, calcula tu tasa de ahorro y programa la transferencia del día de cobro.",
+  "oido": "Tu tarea dura media hora, coge tu última nómina y tus tres últimos extractos, calcula tu tasa de ahorro y programa la transferencia del día de cobro."
+ }
+]

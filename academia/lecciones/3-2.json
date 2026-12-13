@@ -14,7 +14,7 @@
         "Hoy vas a entender por qué pasó, y cómo se arma una cartera que puedas aguantar cuando todo se tuerce."
       ],
       "visual": {
-        "antetitulo": "Módulo 3 · Lección 2",
+        "antetitulo": "Módulo 3 · Invertir de verdad",
         "titular": "Acciones, bonos y tu cartera",
         "sub": "Repartir según tu horizonte y tu estómago"
       }
@@ -32,17 +32,37 @@
         "a": {
           "rotulo": "Acción",
           "puntos": [
-            { "texto": "Eres socio de la empresa", "en": 0 },
-            { "texto": "Dividendo + revalorización", "en": 0 },
-            { "texto": "Sin vencimiento; puede ir a 0", "tono": "duele", "en": 0 }
+            {
+              "texto": "Eres socio de la empresa",
+              "en": 0
+            },
+            {
+              "texto": "Dividendo + revalorización",
+              "en": 0
+            },
+            {
+              "texto": "Sin vencimiento; puede ir a 0",
+              "tono": "duele",
+              "en": 0
+            }
           ]
         },
         "b": {
           "rotulo": "Bono",
           "puntos": [
-            { "texto": "Prestas tu dinero", "en": 1 },
-            { "texto": "Cupón fijo + devolución", "en": 1 },
-            { "texto": "Riesgo de impago y de tipos", "tono": "duele", "en": 1 }
+            {
+              "texto": "Prestas tu dinero",
+              "en": 1
+            },
+            {
+              "texto": "Cupón fijo + devolución",
+              "en": 1
+            },
+            {
+              "texto": "Riesgo de impago y de tipos",
+              "tono": "duele",
+              "en": 1
+            }
           ]
         }
       }
@@ -60,9 +80,24 @@
         "titulo": "2022: cayó también la parte «segura»",
         "unidad": "%",
         "barras": [
-          { "etiqueta": "Bonos Estados zona euro", "valor": -18.4, "tono": "duele", "en": 2 },
-          { "etiqueta": "Bonos empresas en €", "valor": -13.8, "tono": "duele", "en": 2 },
-          { "etiqueta": "Bolsa zona euro", "valor": -12.5, "tono": "duele", "en": 2 }
+          {
+            "etiqueta": "Bonos Estados zona euro",
+            "valor": -18.4,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Bonos empresas en €",
+            "valor": -13.8,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Bolsa zona euro",
+            "valor": -12.5,
+            "tono": "duele",
+            "en": 2
+          }
         ],
         "nota": "Índices MSCI en euros, 2022. Bono 1.000 € al 1 %, tipos al 3 %: ≈830 €"
       }
@@ -97,12 +132,43 @@
         "ejeX": "Riesgo",
         "ejeY": "Rentabilidad esperada",
         "puntos": [
-          { "etiqueta": "Cuenta y Letras", "x": 1, "y": 1.5, "en": 0 },
-          { "etiqueta": "Cartera 40/60", "x": 4, "y": 4, "en": 1 },
-          { "etiqueta": "Cartera 60/40", "x": 5.5, "y": 5.5, "en": 1 },
-          { "etiqueta": "Cartera 80/20", "x": 7, "y": 6.5, "en": 1 },
-          { "etiqueta": "100 % bolsa global", "x": 8.5, "y": 7.5, "en": 1 },
-          { "etiqueta": "Pocas acciones sueltas", "x": 9.8, "y": 7.5, "tono": "duele", "en": 2 }
+          {
+            "etiqueta": "Cuenta y Letras",
+            "x": 1,
+            "y": 1.5,
+            "en": 0
+          },
+          {
+            "etiqueta": "Cartera 40/60",
+            "x": 4,
+            "y": 4,
+            "en": 1
+          },
+          {
+            "etiqueta": "Cartera 60/40",
+            "x": 5.5,
+            "y": 5.5,
+            "en": 1
+          },
+          {
+            "etiqueta": "Cartera 80/20",
+            "x": 7,
+            "y": 6.5,
+            "en": 1
+          },
+          {
+            "etiqueta": "100 % bolsa global",
+            "x": 8.5,
+            "y": 7.5,
+            "en": 1
+          },
+          {
+            "etiqueta": "Pocas acciones sueltas",
+            "x": 9.8,
+            "y": 7.5,
+            "tono": "duele",
+            "en": 2
+          }
         ]
       }
     },
@@ -119,10 +185,30 @@
         "titulo": "Peor año natural, 1928-2025",
         "unidad": "%",
         "barras": [
-          { "etiqueta": "100 % bolsa", "valor": -43.3, "tono": "duele", "en": 0 },
-          { "etiqueta": "80/20", "valor": -35.1, "tono": "duele", "en": 1 },
-          { "etiqueta": "60/40", "valor": -26.9, "tono": "duele", "en": 1 },
-          { "etiqueta": "40/60", "valor": -18.7, "tono": "duele", "en": 1 }
+          {
+            "etiqueta": "100 % bolsa",
+            "valor": -43.3,
+            "tono": "duele",
+            "en": 0
+          },
+          {
+            "etiqueta": "80/20",
+            "valor": -35.1,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "60/40",
+            "valor": -26.9,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "40/60",
+            "valor": -18.7,
+            "tono": "duele",
+            "en": 1
+          }
         ],
         "nota": "Vanguard: bolsa y bonos de EE. UU., en dólares. Orientativo"
       }
@@ -139,10 +225,28 @@
       "visual": {
         "titulo": "Volver al 60/40",
         "pasos": [
-          { "texto": "Punto de partida", "detalle": "6.000 € bolsa · 4.000 € bonos", "en": 0 },
-          { "texto": "La bolsa sube un 30 %", "detalle": "7.800 € · 4.000 € → 66/34", "tono": "duele", "en": 0 },
-          { "texto": "Traspasa 720 € a bonos", "detalle": "7.080 € · 4.720 € → 60/40", "tono": "resuelto", "en": 1 },
-          { "texto": "Revisión anual", "detalle": "O si se desvía más de 5 puntos", "en": 3 }
+          {
+            "texto": "Punto de partida",
+            "detalle": "6.000 € bolsa · 4.000 € bonos",
+            "en": 0
+          },
+          {
+            "texto": "La bolsa sube un 30 %",
+            "detalle": "7.800 € · 4.000 € → 66/34",
+            "tono": "duele",
+            "en": 0
+          },
+          {
+            "texto": "Traspasa 720 € a bonos",
+            "detalle": "7.080 € · 4.720 € → 60/40",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "Revisión anual",
+            "detalle": "O si se desvía más de 5 puntos",
+            "en": 3
+          }
         ]
       }
     },
@@ -161,17 +265,35 @@
           "rotulo": "De golpe",
           "tono": "resuelto",
           "puntos": [
-            { "texto": "Gana ≈2 de cada 3 veces", "en": 1 },
-            { "texto": "Más tiempo invertido", "en": 1 },
-            { "texto": "Más disgusto si cae al día siguiente", "en": 2 }
+            {
+              "texto": "Gana ≈2 de cada 3 veces",
+              "en": 1
+            },
+            {
+              "texto": "Más tiempo invertido",
+              "en": 1
+            },
+            {
+              "texto": "Más disgusto si cae al día siguiente",
+              "en": 2
+            }
           ]
         },
         "b": {
           "rotulo": "Poco a poco",
           "puntos": [
-            { "texto": "Reduce el arrepentimiento", "en": 2 },
-            { "texto": "Útil para empezar sin miedo", "en": 2 },
-            { "texto": "Lo natural si inviertes de la nómina", "en": 3 }
+            {
+              "texto": "Reduce el arrepentimiento",
+              "en": 2
+            },
+            {
+              "texto": "Útil para empezar sin miedo",
+              "en": 2
+            },
+            {
+              "texto": "Lo natural si inviertes de la nómina",
+              "en": 3
+            }
           ]
         }
       }
@@ -204,9 +326,22 @@
       "visual": {
         "titulo": "Ejemplo didáctico 70/30",
         "partes": [
-          { "etiqueta": "Bolsa desarrollados", "valor": 60, "en": 1 },
-          { "etiqueta": "Bolsa emergentes", "valor": 10, "en": 1 },
-          { "etiqueta": "Renta fija euro", "valor": 30, "tono": "resuelto", "en": 1 }
+          {
+            "etiqueta": "Bolsa desarrollados",
+            "valor": 60,
+            "en": 1
+          },
+          {
+            "etiqueta": "Bolsa emergentes",
+            "valor": 10,
+            "en": 1
+          },
+          {
+            "etiqueta": "Renta fija euro",
+            "valor": 30,
+            "tono": "resuelto",
+            "en": 1
+          }
         ],
         "centro": "3 fondos"
       }
@@ -231,9 +366,18 @@
       ],
       "visual": {
         "principios": [
-          { "texto": "Compra el mercado, no acciones sueltas", "en": 0 },
-          { "texto": "Reparto según horizonte y estómago", "en": 0 },
-          { "texto": "Rebalancea; no adivines", "en": 0 }
+          {
+            "texto": "Compra el mercado, no acciones sueltas",
+            "en": 0
+          },
+          {
+            "texto": "Reparto según horizonte y estómago",
+            "en": 0
+          },
+          {
+            "texto": "Rebalancea; no adivines",
+            "en": 0
+          }
         ],
         "tarea": "Colchón aparte, reparto y pérdida máxima en euros"
       }
@@ -258,53 +402,98 @@
     "titulo": "Marta y Diego, Alcalá de Henares: 70/30 con fondo de emergencia aparte",
     "texto": "Marta (41) y Diego (39) viven en Alcalá de Henares con su hijo de cuatro años y gastan unos 2.500 € al mes. Tienen 30.000 € ahorrados. Primero apartan 15.000 € como fondo de emergencia (seis meses de gastos) en una cuenta remunerada. Los otros 15.000 € los invierten pensando en dentro de 20 años, y añaden 300 € al mes. Eligen un ejemplo de cartera 70/30 con tres fondos indexados: 60 % bolsa de países desarrollados, 10 % emergentes y 30 % renta fija en euros. Antes de decidir hicieron la cuenta con los datos históricos de Vanguard (bolsa y bonos de EE. UU.): una 60/40 perdió un 26,9 % en su peor año natural y una 80/20, un 35,1 %; con 15.000 €, eso supondría ver entre unos 4.000 y 5.300 € menos. Lo aceptan. Cada enero comprueban si alguna parte se ha desviado más de cinco puntos y, si es así, lo corrigen con un traspaso o con las nuevas aportaciones.",
     "numeros": [
-      { "etiqueta": "Fondo de emergencia", "valor": "15.000 €" },
-      { "etiqueta": "Inversión inicial", "valor": "15.000 € + 300 €/mes" },
-      { "etiqueta": "Reparto", "valor": "60 % / 10 % / 30 %" },
-      { "etiqueta": "Caída posible en un mal año", "valor": "≈4.000-5.300 €" }
+      {
+        "etiqueta": "Fondo de emergencia",
+        "valor": "15.000 €"
+      },
+      {
+        "etiqueta": "Inversión inicial",
+        "valor": "15.000 € + 300 €/mes"
+      },
+      {
+        "etiqueta": "Reparto",
+        "valor": "60 % / 10 % / 30 %"
+      },
+      {
+        "etiqueta": "Caída posible en un mal año",
+        "valor": "≈4.000-5.300 €"
+      }
     ]
   },
   "quiz": [
     {
       "pregunta": "Compraste por 1.000 € un bono a 10 años que paga un 1 % anual. Al día siguiente, los bonos nuevos similares pasan a pagar un 3 %. Si quisieras venderlo ya, ¿qué precio es más razonable?",
-      "opciones": ["Unos 1.170 €", "Exactamente 1.000 €", "Unos 980 €", "Unos 830 €"],
+      "opciones": [
+        "Unos 1.170 €",
+        "Exactamente 1.000 €",
+        "Unos 980 €",
+        "Unos 830 €"
+      ],
       "correcta": 3,
       "explicacion": "Precio y tipos van al revés: para que tu bono rinda como uno nuevo al 3 %, su precio debe bajar a unos 830 € (valor actual de sus cupones y de los 1.000 € finales al 3 %). Subir a 1.170 € sería el efecto contrario; 1.000 € solo lo recuperas si esperas al vencimiento; 980 € subestima la caída."
     },
     {
       "pregunta": "Tu cartera 60/40 empezó con 20.000 €. Tras un año, tienes 15.000 € en bolsa y 7.000 € en bonos. ¿Cuánto debes mover de bolsa a bonos para volver al 60/40?",
-      "opciones": ["3.000 €", "1.800 €", "2.200 €", "1.000 €"],
+      "opciones": [
+        "3.000 €",
+        "1.800 €",
+        "2.200 €",
+        "1.000 €"
+      ],
       "correcta": 1,
       "explicacion": "El total es 22.000 €; el 60 % son 13.200 €. Tienes 15.000 € en bolsa: sobran 1.800 €, que pasan a bonos (que quedan en 8.800 €, el 40 %). 3.000 € tomaría como referencia los 20.000 € iniciales; 2.200 € y 1.000 € no cuadran con el nuevo total."
     },
     {
       "pregunta": "Tienes 50.000 € en una cartera 80/20. Si viviera un año como su peor año natural histórico (−35,1 %), ¿cuánto quedaría aproximadamente?",
-      "opciones": ["Unos 32.450 €", "Unos 40.000 €", "Unos 45.000 €", "Unos 17.550 €"],
+      "opciones": [
+        "Unos 32.450 €",
+        "Unos 40.000 €",
+        "Unos 45.000 €",
+        "Unos 17.550 €"
+      ],
       "correcta": 0,
       "explicacion": "50.000 × 0,351 ≈ 17.550 € de pérdida, así que quedarían unos 32.450 €. 17.550 € es la pérdida, no lo que queda; 40.000 € y 45.000 € corresponden a caídas del 20 % y del 10 %, propias de carteras mucho más conservadoras."
     },
     {
       "pregunta": "Gastas 2.000 € al mes y tienes 30.000 € ahorrados. Quieres un fondo de emergencia de seis meses fuera de la cartera. ¿Cuánto podrías invertir a largo plazo?",
-      "opciones": ["30.000 €", "24.000 €", "18.000 €", "12.000 €"],
+      "opciones": [
+        "30.000 €",
+        "24.000 €",
+        "18.000 €",
+        "12.000 €"
+      ],
       "correcta": 2,
       "explicacion": "Seis meses × 2.000 € = 12.000 € de colchón, que se queda en una cuenta o en Letras. El resto, 18.000 €, puede invertirse a largo plazo. Invertirlo todo te obligaría a vender en mal momento ante un imprevisto; 12.000 € es el colchón, no lo invertible."
     },
     {
       "pregunta": "Según el estudio de Bessembinder sobre la bolsa de EE. UU. desde 1926, ¿qué implicación práctica tiene para ti?",
-      "opciones": ["Que conviene concentrarse en 5 o 10 acciones de calidad", "Que la mayoría de acciones bate a la renta fija", "Que conviene evitar la bolsa", "Que es fácil quedarse fuera de las pocas empresas que crean casi toda la riqueza, y un indexado las incluye"],
+      "opciones": [
+        "Que conviene concentrarse en 5 o 10 acciones de calidad",
+        "Que la mayoría de acciones bate a la renta fija",
+        "Que conviene evitar la bolsa",
+        "Que es fácil quedarse fuera de las pocas empresas que crean casi toda la riqueza, y un indexado las incluye"
+      ],
       "correcta": 3,
       "explicacion": "Un 4 % de empresas explicó toda la riqueza neta creada, y 4 de cada 7 acciones rindieron menos que las letras del Tesoro. Con pocas acciones es fácil perderte a las estrellas; un indexado las lleva. No dice que haya que evitar la bolsa: el mercado en conjunto sí batió a las letras."
     },
     {
       "pregunta": "En plena caída fuerte, un amigo te dice que vende todo y volverá «cuando se calme». ¿Qué dice la evidencia de J.P. Morgan sobre perderse días de mercado?",
-      "opciones": ["Que salir y volver suele mejorar la rentabilidad", "Que muchos de los mejores días llegan cerca de los peores, y perderse solo 10 en 20 años casi reduce a la mitad la rentabilidad anual", "Que no influye: lo que cuenta es la media", "Que solo importa en carteras 100 % renta fija"],
+      "opciones": [
+        "Que salir y volver suele mejorar la rentabilidad",
+        "Que muchos de los mejores días llegan cerca de los peores, y perderse solo 10 en 20 años casi reduce a la mitad la rentabilidad anual",
+        "Que no influye: lo que cuenta es la media",
+        "Que solo importa en carteras 100 % renta fija"
+      ],
       "correcta": 1,
       "explicacion": "Los mejores días suelen llegar en plena volatilidad, cerca de los peores; quien sale por miedo suele perdérselos. Por eso el plan y el rebalanceo funcionan mejor que intentar adivinar el mercado."
     }
   ],
   "ficha": {
     "titular": "Reparte según tu horizonte y la caída que aguantas",
-    "dato_gigante": { "valor": "−26,9 %", "etiqueta": "peor año natural de una cartera 60/40 de EE. UU. en dólares (Vanguard, 1928-2025)" },
+    "dato_gigante": {
+      "valor": "−26,9 %",
+      "etiqueta": "peor año natural de una cartera 60/40 de EE. UU. en dólares (Vanguard, 1928-2025)"
+    },
     "bloques": [
       {
         "titulo": "Acción y bono",
@@ -316,7 +505,12 @@
       },
       {
         "titulo": "Peor año natural (EE. UU., USD, 1928-2025)",
-        "puntos": ["100 % bolsa: −43,3 %", "80/20: −35,1 %", "60/40: −26,9 %", "40/60: −18,7 %"]
+        "puntos": [
+          "100 % bolsa: −43,3 %",
+          "80/20: −35,1 %",
+          "60/40: −26,9 %",
+          "40/60: −18,7 %"
+        ]
       },
       {
         "titulo": "Reglas de mantenimiento",
@@ -344,28 +538,117 @@
     ]
   },
   "glosario": [
-    { "termino": "Acción", "definicion": "Parte del capital de una empresa. Da derecho a dividendos y a la revalorización, y puede perder todo su valor." },
-    { "termino": "Bono", "definicion": "Préstamo a un Estado o empresa que paga un interés fijo (cupón) y devuelve el capital en una fecha (vencimiento)." },
-    { "termino": "Cupón", "definicion": "Interés periódico que paga un bono, normalmente un porcentaje fijo sobre su valor nominal." },
-    { "termino": "Renta fija", "definicion": "Inversión en bonos y similares, con pagos pactados de antemano, aunque su precio de mercado varía." },
-    { "termino": "Reparto de activos", "definicion": "Proporción de tu cartera en bolsa, renta fija y liquidez; por ejemplo, 60/40." },
-    { "termino": "Rebalanceo", "definicion": "Volver periódicamente al reparto elegido moviendo dinero entre partes de la cartera." },
-    { "termino": "Horizonte", "definicion": "Tiempo que falta hasta que necesites el dinero invertido." },
-    { "termino": "Tolerancia al riesgo", "definicion": "Caída que puedes soportar sin vender ni perder el sueño, en euros y no solo en porcentaje." }
+    {
+      "termino": "Acción",
+      "definicion": "Parte del capital de una empresa. Da derecho a dividendos y a la revalorización, y puede perder todo su valor."
+    },
+    {
+      "termino": "Bono",
+      "definicion": "Préstamo a un Estado o empresa que paga un interés fijo (cupón) y devuelve el capital en una fecha (vencimiento)."
+    },
+    {
+      "termino": "Cupón",
+      "definicion": "Interés periódico que paga un bono, normalmente un porcentaje fijo sobre su valor nominal."
+    },
+    {
+      "termino": "Renta fija",
+      "definicion": "Inversión en bonos y similares, con pagos pactados de antemano, aunque su precio de mercado varía."
+    },
+    {
+      "termino": "Reparto de activos",
+      "definicion": "Proporción de tu cartera en bolsa, renta fija y liquidez; por ejemplo, 60/40."
+    },
+    {
+      "termino": "Rebalanceo",
+      "definicion": "Volver periódicamente al reparto elegido moviendo dinero entre partes de la cartera."
+    },
+    {
+      "termino": "Horizonte",
+      "definicion": "Tiempo que falta hasta que necesites el dinero invertido."
+    },
+    {
+      "termino": "Tolerancia al riesgo",
+      "definicion": "Caída que puedes soportar sin vender ni perder el sueño, en euros y no solo en porcentaje."
+    }
   ],
   "fuentes": [
-    { "dato": "2022 fue la peor caída registrada de los bonos de la zona euro (en su serie de largo plazo, −21,8 %)", "fuente": "Cambridge Associates, Decades of Data: Europe ex UK 1900-2022", "url": "https://publishedresearch.cambridgeassociates.com/decades-of-data-europe-ex-uk-1900-2022/", "consultado": "2026-12" },
-    { "dato": "MSCI Eurozone Government Bond Index (EUR): −18,42 % en 2022", "fuente": "MSCI, ficha del índice MSCI Eurozone Government Bond Index", "url": "https://www.msci.com/documents/1296102/a830277f-896a-918b-9e79-087473739e3f", "consultado": "2026-12" },
-    { "dato": "MSCI EUR Investment Grade Corporate Bond Index: −13,80 % en 2022", "fuente": "MSCI, ficha del índice", "url": "https://www.msci.com/documents/1296102/52702add-5a87-3380-9cbb-d3445cbd523c", "consultado": "2026-12" },
-    { "dato": "MSCI EMU (EUR, neto): −12,47 % en 2022", "fuente": "MSCI, ficha del índice MSCI EMU (EUR)", "url": "https://www.msci.com/documents/10199/255599/msci-emu-index-eur-net.pdf", "consultado": "2026-12" },
-    { "dato": "Índice iBoxx € Liquid Corporates −13,83 % en 2022", "fuente": "Trackinsight, A terrible year for bonds", "url": "https://www.trackinsight.com/en/etf-news/terrible-year-for-bonds", "consultado": "2026-12" },
-    { "dato": "4 de cada 7 acciones con rentabilidad vital inferior a las letras del Tesoro; el 4 % de empresas explica la creación neta de riqueza (EE. UU., 1926-2016)", "fuente": "Bessembinder, H. (2018), Do stocks outperform Treasury bills?, Journal of Financial Economics 129(3)", "url": "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457", "consultado": "2026-12" },
-    { "dato": "Resumen del estudio: 1.092 empresas (4,3 %) de casi 26.000", "fuente": "W. P. Carey School of Business, Arizona State University", "url": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills", "consultado": "2026-12" },
-    { "dato": "Peor año natural 1928-2025: 100 % bolsa −43,3 %; 80/20 −35,1 %; 60/40 −26,9 %; 40/60 −18,7 % (cálculos de Vanguard con datos de Morningstar a 31-12-2025)", "fuente": "Vanguard, Model portfolio allocation (tabla reproducida por Walnut Invest)", "url": "https://walnutinvest.com/stats/asset-allocation-statistics", "consultado": "2026-12" },
-    { "dato": "Página original de Vanguard con las carteras modelo (datos desde 1928, Morningstar a 31-12-2025)", "fuente": "Vanguard, Investor education", "url": "https://investor.vanguard.com/investor-resources-education/education/model-portfolio-allocation", "consultado": "2026-12" },
-    { "dato": "Invertir de golpe superó a promediar en torno a dos tercios (68 %) de los periodos, 1976-2022, MSCI World y Bloomberg US Aggregate", "fuente": "Vanguard Research, Cost averaging: Invest now or temporarily hold your cash? (2023)", "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf", "consultado": "2026-12" },
-    { "dato": "Perderse los 10 mejores días de los últimos 20 años reduce casi a la mitad la rentabilidad anualizada (Guide to Retirement 2025)", "fuente": "J.P. Morgan Asset Management, nota de prensa del Guide to Retirement 2025", "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-asset-management-releases-2025-guide-to-retirement/", "consultado": "2026-12" },
-    { "dato": "Los peores días suelen estar cerca de los mejores", "fuente": "J.P. Morgan Asset Management, Guide to Retirement", "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/retirement-insights/navigating-market-volatility-retirement-guide/", "consultado": "2026-12" },
-    { "dato": "S&P 500, 20 años: 11,3 % anual invertido todo el tiempo; perderse los 10 mejores días lo recorta en más de la mitad (datos a 30-6-2026)", "fuente": "Chase / J.P. Morgan, Reasons to stay invested", "url": "https://www.chase.com/personal/investments/learning-and-insights/article/reasons-to-stay-invested", "consultado": "2026-12" }
+    {
+      "dato": "2022 fue la peor caída registrada de los bonos de la zona euro (en su serie de largo plazo, −21,8 %)",
+      "fuente": "Cambridge Associates, Decades of Data: Europe ex UK 1900-2022",
+      "url": "https://publishedresearch.cambridgeassociates.com/decades-of-data-europe-ex-uk-1900-2022/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "MSCI Eurozone Government Bond Index (EUR): −18,42 % en 2022",
+      "fuente": "MSCI, ficha del índice MSCI Eurozone Government Bond Index",
+      "url": "https://www.msci.com/documents/1296102/a830277f-896a-918b-9e79-087473739e3f",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "MSCI EUR Investment Grade Corporate Bond Index: −13,80 % en 2022",
+      "fuente": "MSCI, ficha del índice",
+      "url": "https://www.msci.com/documents/1296102/52702add-5a87-3380-9cbb-d3445cbd523c",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "MSCI EMU (EUR, neto): −12,47 % en 2022",
+      "fuente": "MSCI, ficha del índice MSCI EMU (EUR)",
+      "url": "https://www.msci.com/documents/10199/255599/msci-emu-index-eur-net.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Índice iBoxx € Liquid Corporates −13,83 % en 2022",
+      "fuente": "Trackinsight, A terrible year for bonds",
+      "url": "https://www.trackinsight.com/en/etf-news/terrible-year-for-bonds",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "4 de cada 7 acciones con rentabilidad vital inferior a las letras del Tesoro; el 4 % de empresas explica la creación neta de riqueza (EE. UU., 1926-2016)",
+      "fuente": "Bessembinder, H. (2018), Do stocks outperform Treasury bills?, Journal of Financial Economics 129(3)",
+      "url": "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Resumen del estudio: 1.092 empresas (4,3 %) de casi 26.000",
+      "fuente": "W. P. Carey School of Business, Arizona State University",
+      "url": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Peor año natural 1928-2025: 100 % bolsa −43,3 %; 80/20 −35,1 %; 60/40 −26,9 %; 40/60 −18,7 % (cálculos de Vanguard con datos de Morningstar a 31-12-2025)",
+      "fuente": "Vanguard, Model portfolio allocation (tabla reproducida por Walnut Invest)",
+      "url": "https://walnutinvest.com/stats/asset-allocation-statistics",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Página original de Vanguard con las carteras modelo (datos desde 1928, Morningstar a 31-12-2025)",
+      "fuente": "Vanguard, Investor education",
+      "url": "https://investor.vanguard.com/investor-resources-education/education/model-portfolio-allocation",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Invertir de golpe superó a promediar en torno a dos tercios (68 %) de los periodos, 1976-2022, MSCI World y Bloomberg US Aggregate",
+      "fuente": "Vanguard Research, Cost averaging: Invest now or temporarily hold your cash? (2023)",
+      "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Perderse los 10 mejores días de los últimos 20 años reduce casi a la mitad la rentabilidad anualizada (Guide to Retirement 2025)",
+      "fuente": "J.P. Morgan Asset Management, nota de prensa del Guide to Retirement 2025",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-asset-management-releases-2025-guide-to-retirement/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Los peores días suelen estar cerca de los mejores",
+      "fuente": "J.P. Morgan Asset Management, Guide to Retirement",
+      "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/retirement-insights/navigating-market-volatility-retirement-guide/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "S&P 500, 20 años: 11,3 % anual invertido todo el tiempo; perderse los 10 mejores días lo recorta en más de la mitad (datos a 30-6-2026)",
+      "fuente": "Chase / J.P. Morgan, Reasons to stay invested",
+      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/reasons-to-stay-invested",
+      "consultado": "2026-12"
+    }
   ]
 }
