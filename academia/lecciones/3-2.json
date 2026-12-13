@@ -64,7 +64,7 @@
           { "etiqueta": "Bonos empresas en €", "valor": -13.8, "tono": "duele", "en": 2 },
           { "etiqueta": "Bolsa zona euro", "valor": -12.3, "tono": "duele", "en": 2 }
         ],
-        "nota": "Bono de 1.000 € al 1 % a 10 años si los tipos suben al 3 %: ≈830 €"
+        "nota": "Bono 1.000 € al 1 %, tipos al 3 %: ≈830 €"
       }
     },
     {
@@ -78,7 +78,7 @@
       ],
       "visual": {
         "valor": "4 %",
-        "etiqueta": "de las acciones explicó toda la riqueza neta creada en la bolsa de EE. UU., 1926-2016",
+        "etiqueta": "de las acciones creó toda la riqueza neta (EE. UU., 1926-2016)",
         "nota": "Bessembinder, Journal of Financial Economics, 2018",
         "tono": "duele",
         "en": 2
@@ -93,7 +93,7 @@
         "Depende de dos cosas: tu horizonte, es decir, cuándo necesitarás el dinero, y tu tolerancia, cuánto puedes ver caer sin vender por miedo."
       ],
       "visual": {
-        "titulo": "Más bolsa: más subida esperada y más caída",
+        "titulo": "Más bolsa: más subida y más caída",
         "ejeX": "Riesgo",
         "ejeY": "Rentabilidad esperada",
         "puntos": [
@@ -124,7 +124,7 @@
           { "etiqueta": "60/40", "valor": -26.9, "tono": "duele", "en": 1 },
           { "etiqueta": "40/60", "valor": -18.7, "tono": "duele", "en": 1 }
         ],
-        "nota": "Carteras modelo de Vanguard (EE. UU. e internacional). Orientativo"
+        "nota": "Carteras modelo de Vanguard. Orientativo"
       }
     },
     {
@@ -186,7 +186,7 @@
       ],
       "visual": {
         "valor": "10 días",
-        "etiqueta": "perderte los 10 mejores en 20 años reduce casi a la mitad tu rentabilidad anual",
+        "etiqueta": "mejores perdidos en 20 años: rentabilidad casi a la mitad",
         "nota": "S&P 500. J.P. Morgan Asset Management, Guide to Retirement",
         "tono": "duele",
         "en": 1
@@ -235,7 +235,7 @@
           { "texto": "Reparto según horizonte y estómago", "en": 0 },
           { "texto": "Rebalancea; no adivines", "en": 0 }
         ],
-        "tarea": "Fondo de emergencia aparte, un reparto elegido y tu pérdida máxima aceptable escrita en euros."
+        "tarea": "Colchón aparte, reparto y pérdida máxima en euros"
       }
     }
   ],

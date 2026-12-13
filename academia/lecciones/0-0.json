@@ -1,0 +1,684 @@
+{
+  "id": "0-0",
+  "modulo": 0,
+  "orden": 0,
+  "titulo": "Lección de prueba: el café que se come tu ahorro",
+  "idea": "Lección de prueba del motor: un gasto pequeño y repetido, medido, decidido y automatizado.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Cada mañana pagas un café y un cruasán en el bar de abajo, y nunca te ha parecido una decisión financiera.",
+        "En esta lección de prueba vamos a ver cuánto suma ese gesto en diez años y qué pasaría si ese dinero trabajara para ti.",
+        "No se trata de prohibirte el café, sino de que decidas con los números delante y no por inercia.",
+        "Al final de esta lección tendrás una cifra tuya, una decisión tomada y una pequeña tarea para esta misma semana."
+      ],
+      "visual": {
+        "antetitulo": "Lección de prueba · Módulo 0",
+        "titular": "El café que se come tu ahorro",
+        "sub": "Un gasto pequeño, repetido doscientas sesenta veces al año."
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "El dato",
+      "narracion": [
+        "Pongamos que el desayuno te cuesta cuatro euros con veinte, cinco días a la semana, todas las semanas del año.",
+        "Al año son unos mil noventa euros, casi lo mismo que una semana de vacaciones para dos personas.",
+        "Lo importante no es la cifra en sí, sino que casi nadie la ha calculado nunca.",
+        "Haz la cuenta con tu propio desayuno, tu propio precio y tus propios días, porque cada caso es distinto y el tuyo es el que importa."
+      ],
+      "visual": {
+        "valor": "1.092 €",
+        "etiqueta": "al año en desayunos fuera de casa",
+        "nota": "4,20 € × 5 días × 52 semanas",
+        "tono": "duele",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Comparar",
+      "narracion": [
+        "Ahora ponlo al lado de otros gastos pequeños que se repiten sin que los mires.",
+        "Las suscripciones que ya no usas y las comisiones de una cuenta mal elegida también suman cada mes.",
+        "Y fíjate en la última barra: el mismo café hecho en casa cuesta una fracción y sigue siendo café.",
+        "Ninguno de estos gastos es un drama por separado; el problema aparece cuando se juntan y nadie los revisa durante años."
+      ],
+      "visual": {
+        "titulo": "Gasto anual por hábito",
+        "unidad": "€",
+        "nota": "Cifras de ejemplo",
+        "barras": [
+          {
+            "etiqueta": "Desayuno en el bar",
+            "valor": 1092,
+            "tono": "duele"
+          },
+          {
+            "etiqueta": "Suscripciones olvidadas",
+            "valor": 420,
+            "en": 1
+          },
+          {
+            "etiqueta": "Comisiones de la cuenta",
+            "valor": 120,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "Café en casa",
+            "valor": 180,
+            "tono": "resuelto",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "curvas",
+      "chip": "Diez años",
+      "narracion": [
+        "Si guardas esos mil noventa euros en un cajón cada año, al cabo de diez años tienes algo menos de once mil euros.",
+        "Si los inviertes y obtienen, por ejemplo, un cuatro por ciento anual, la curva se separa poco a poco y luego cada vez más.",
+        "Ojo: ese cuatro por ciento es un supuesto para el ejemplo, no una promesa, y antes habría que restar costes e impuestos.",
+        "Aun así, la diferencia entre ahorrar y no ahorrar es mucho mayor que la diferencia entre invertir bien y regular."
+      ],
+      "visual": {
+        "titulo": "El desayuno, diez años después",
+        "ejeX": "años",
+        "unidad": "€",
+        "series": [
+          {
+            "nombre": "En un cajón",
+            "tono": "neutro",
+            "puntos": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1092
+              ],
+              [
+                2,
+                2184
+              ],
+              [
+                3,
+                3276
+              ],
+              [
+                4,
+                4368
+              ],
+              [
+                5,
+                5460
+              ],
+              [
+                6,
+                6552
+              ],
+              [
+                7,
+                7644
+              ],
+              [
+                8,
+                8736
+              ],
+              [
+                9,
+                9828
+              ],
+              [
+                10,
+                10920
+              ]
+            ]
+          },
+          {
+            "nombre": "Invertido al 4 %",
+            "tono": "resuelto",
+            "en": 1,
+            "puntos": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1092
+              ],
+              [
+                2,
+                2228
+              ],
+              [
+                3,
+                3409
+              ],
+              [
+                4,
+                4637
+              ],
+              [
+                5,
+                5915
+              ],
+              [
+                6,
+                7243
+              ],
+              [
+                7,
+                8625
+              ],
+              [
+                8,
+                10062
+              ],
+              [
+                9,
+                11556
+              ],
+              [
+                10,
+                13111
+              ]
+            ]
+          }
+        ],
+        "marcas": [
+          {
+            "x": 10,
+            "y": 13111,
+            "texto": "+2.191 € por el tiempo",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "reparto",
+      "chip": "Tu sueldo",
+      "narracion": [
+        "Mira ahora un sueldo de dos mil euros al mes en Madrid y a dónde se va.",
+        "La vivienda se lleva la parte más grande, y el ocio con los bares se queda con más de lo que crees.",
+        "El ahorro, en verde, es lo único que trabaja para tu yo del futuro.",
+        "Si no sabes cuánto apartas cada mes, este es el primer número que deberías conocer, antes incluso que tu rentabilidad."
+      ],
+      "visual": {
+        "titulo": "Un sueldo de 2.000 € al mes",
+        "unidad": "€",
+        "centro": "2.000 € al mes",
+        "partes": [
+          {
+            "etiqueta": "Vivienda",
+            "valor": 800,
+            "tono": "duele"
+          },
+          {
+            "etiqueta": "Comida",
+            "valor": 350
+          },
+          {
+            "etiqueta": "Transporte",
+            "valor": 120
+          },
+          {
+            "etiqueta": "Ocio y bares",
+            "valor": 230,
+            "en": 1
+          },
+          {
+            "etiqueta": "Otros",
+            "valor": 200,
+            "en": 1
+          },
+          {
+            "etiqueta": "Ahorro",
+            "valor": 300,
+            "tono": "resuelto",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Dos formas",
+      "narracion": [
+        "Hay dos maneras de vivir el mismo sueldo.",
+        "Sin plan, gastas primero y ahorras lo que sobra, que muchas veces es nada.",
+        "Con plan, apartas el ahorro el día que cobras y el café se paga con lo que queda, sin culpa.",
+        "La diferencia no está en el sueldo ni en el café, sino en el orden en el que haces las cosas cuando cobras."
+      ],
+      "visual": {
+        "titulo": "El mismo café, dos planes",
+        "a": {
+          "rotulo": "Sin plan",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Gastas primero, ahorras lo que sobra",
+              "en": 1
+            },
+            {
+              "texto": "El ahorro depende del humor del mes",
+              "en": 1
+            },
+            {
+              "texto": "Cada café es una pequeña culpa",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "Con plan",
+          "tono": "resuelto",
+          "puntos": [
+            {
+              "texto": "Ahorras primero, el día de cobro",
+              "en": 2
+            },
+            {
+              "texto": "Cantidad fija y automática",
+              "en": 2
+            },
+            {
+              "texto": "El café se disfruta sin culpa",
+              "en": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Ajustes",
+      "narracion": [
+        "No hace falta renunciar a todo; bastan unos pocos ajustes que casi no se notan.",
+        "Primero, revisa tus suscripciones y quédate solo con las que usas cada semana.",
+        "Segundo, pregunta en tu banco por las comisiones y, si no te las quitan, cambia de cuenta.",
+        "Tercero, elige qué cafés valen la pena de verdad y prepara el resto en casa.",
+        "Ninguno de los tres exige fuerza de voluntad diaria; se deciden una vez y luego funcionan solos durante meses."
+      ],
+      "visual": {
+        "titulo": "Tres ajustes que no duelen",
+        "items": [
+          {
+            "texto": "Suscripciones: quédate con las que usas",
+            "detalle": "Revisa el extracto de los últimos tres meses",
+            "en": 1
+          },
+          {
+            "texto": "Comisiones: exige cuenta sin coste",
+            "detalle": "Hay cuentas sin comisiones con requisitos sencillos",
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "texto": "Cafés: elige los que valen la pena",
+            "detalle": "El del viernes con amigos sí; el de pie y con prisa, no",
+            "tono": "resuelto",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "linea_tiempo",
+      "chip": "El camino",
+      "narracion": [
+        "Pongamos el ahorro en el tiempo para ver cómo crece.",
+        "El primer año apartas unos mil euros y apenas lo notas.",
+        "Al quinto año ya tienes un colchón que cubre una avería o un mes sin ingresos.",
+        "Y al décimo año, con un rendimiento modesto, el ahorro empieza a generar su propio dinero.",
+        "Lo que parece poco un martes cualquiera se convierte, con paciencia y constancia, en una decisión que te da margen y tranquilidad."
+      ],
+      "visual": {
+        "titulo": "Diez años de cafés apartados",
+        "hitos": [
+          {
+            "fecha": "Año 1",
+            "texto": "1.092 € apartados",
+            "en": 1
+          },
+          {
+            "fecha": "Año 3",
+            "texto": "Ya cubre una avería grande",
+            "en": 1
+          },
+          {
+            "fecha": "Año 5",
+            "texto": "≈ 5.900 € de colchón",
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "fecha": "Año 7",
+            "texto": "Los intereses pagan tus cafés",
+            "en": 3
+          },
+          {
+            "fecha": "Año 10",
+            "texto": "≈ 13.100 € si rinde un 4 %",
+            "tono": "resuelto",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "mapa_riesgo",
+      "chip": "Dónde ponerlo",
+      "narracion": [
+        "Dónde guardes ese dinero importa tanto como guardarlo.",
+        "Una cuenta corriente no tiene riesgo, pero tampoco rinde, y la inflación se come su valor.",
+        "Un fondo indexado global ofrece más rentabilidad esperada a cambio de vaivenes que hay que aguantar.",
+        "Y una sola acción o una criptomoneda suben el riesgo mucho más de lo que suben lo que puedes esperar ganar.",
+        "Antes de elegir producto, piensa cuándo vas a necesitar el dinero y cuánto podrías soportar verlo bajar sin venderlo."
+      ],
+      "visual": {
+        "titulo": "Dónde guardar el dinero del café",
+        "ejeX": "Riesgo",
+        "ejeY": "Rentabilidad esperada",
+        "puntos": [
+          {
+            "etiqueta": "Cuenta corriente",
+            "x": 0.5,
+            "y": 0.3,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "Depósito",
+            "x": 1.5,
+            "y": 2.2,
+            "en": 1
+          },
+          {
+            "etiqueta": "Letras del Tesoro",
+            "x": 1.8,
+            "y": 2.6,
+            "en": 1
+          },
+          {
+            "etiqueta": "Fondo indexado global",
+            "x": 5.5,
+            "y": 6.5,
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "etiqueta": "Una sola acción",
+            "x": 8.5,
+            "y": 7,
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "etiqueta": "Criptomoneda",
+            "x": 9.8,
+            "y": 6.2,
+            "tono": "duele",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "El sistema",
+      "narracion": [
+        "Para que esto funcione sin fuerza de voluntad, conviértelo en un sistema.",
+        "Mide un mes de gastos, decide qué cafés quieres de verdad y automatiza la transferencia el día de cobro.",
+        "Una vez al trimestre, revisa diez minutos si el sistema sigue encajando con tu vida.",
+        "Un sistema sencillo que cumples todos los meses vale mucho más que un plan perfecto que abandonas en febrero."
+      ],
+      "visual": {
+        "titulo": "Del café al ahorro automático",
+        "pasos": [
+          {
+            "texto": "Mide",
+            "detalle": "Un mes de tiques",
+            "en": 1
+          },
+          {
+            "texto": "Decide",
+            "detalle": "Qué cafés valen la pena",
+            "en": 1
+          },
+          {
+            "texto": "Automatiza",
+            "detalle": "Transferencia el día de cobro",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "Revisa",
+            "detalle": "Diez minutos al trimestre",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Si te quedas con una sola idea, que sea esta.",
+        "Lo pequeño y repetido pesa más que lo grande y puntual, para bien y para mal.",
+        "Repítela cuando dudes ante un gasto que se repite cada día, cada semana o cada mes."
+      ],
+      "visual": {
+        "texto": "Lo pequeño y repetido pesa más que lo grande y puntual.",
+        "firma": "Principio de la lección"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Cierre",
+      "narracion": [
+        "Tres principios para llevarte.",
+        "Mide antes de juzgar, ahorra antes de gastar y automatiza lo que no quieras decidir cada mes.",
+        "Tu tarea de hoy: apunta durante una semana cada gasto de menos de diez euros y súmalos el domingo.",
+        "Cuando la tengas, decide qué gastos mantienes porque te hacen feliz y cuáles eran solo costumbre."
+      ],
+      "visual": {
+        "principios": [
+          {
+            "texto": "Mide antes de juzgar",
+            "en": 1
+          },
+          {
+            "texto": "Ahorra antes de gastar",
+            "en": 1
+          },
+          {
+            "texto": "Automatiza lo que no quieras decidir",
+            "en": 1
+          }
+        ],
+        "tarea": {
+          "titulo": "Una semana de gastos pequeños",
+          "pasos": [
+            "Apunta cada gasto de menos de 10 €",
+            "Súmalos el domingo",
+            "Multiplica por 52"
+          ],
+          "hecho_cuando": "Tienes la cifra anual escrita."
+        }
+      }
+    }
+  ],
+  "principios": [
+    "Mide antes de juzgar.",
+    "Ahorra antes de gastar.",
+    "Automatiza lo que no quieras decidir cada mes."
+  ],
+  "tarea": {
+    "titulo": "Una semana de gastos pequeños",
+    "pasos": [
+      "Apunta durante siete días cada gasto de menos de 10 €.",
+      "El domingo, súmalos.",
+      "Multiplica el total por 52 y escríbelo en tu nota de finanzas."
+    ],
+    "hecho_cuando": "Tienes escrita tu cifra anual de gastos pequeños y una decisión sobre ella."
+  },
+  "caso_madrid": {
+    "titulo": "Lucía, 29 años, Chamberí",
+    "texto": "Lucía cobra 2.000 € netos al mes y comparte piso en Chamberí por 800 €. Desayuna cada día laborable en el bar de su calle: café con leche y tostada por 4,20 €. Nunca lo había sumado hasta que hizo la tarea de esta lección: 1.092 € al año. Decidió mantener los cafés de los viernes con sus compañeros y preparar el resto en casa, lo que le cuesta unos 180 € al año en café y pan. La diferencia, unos 900 € anuales, la aparta con una transferencia automática de 75 € el día 1 de cada mes a una cuenta separada. No ha cambiado su vida: sigue saliendo y no se siente culpable por el café del viernes. Lo que sí ha cambiado es que ahora sabe en qué se va su dinero y que ese ahorro tiene un destino.",
+    "numeros": [
+      {
+        "etiqueta": "Gasto anual en desayunos",
+        "valor": "1.092 €"
+      },
+      {
+        "etiqueta": "Coste en casa",
+        "valor": "180 €"
+      },
+      {
+        "etiqueta": "Transferencia mensual",
+        "valor": "75 €"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Gastas 3,50 € en un café cada día laborable (5 días, 52 semanas). ¿Cuánto suma en un año?",
+      "opciones": [
+        "182 €",
+        "910 €",
+        "1.277 €",
+        "350 €"
+      ],
+      "correcta": 1,
+      "explicacion": "3,50 × 5 × 52 = 910 €. 182 € sería solo un día por semana; 1.277 € contaría los 365 días; 350 € no sale de ninguna operación razonable."
+    },
+    {
+      "pregunta": "¿Qué significa «ahorrar primero»?",
+      "opciones": [
+        "Ahorrar lo que sobra a final de mes",
+        "Apartar el ahorro el día de cobro, antes de gastar",
+        "Ahorrar solo en enero",
+        "No gastar nada en ocio"
+      ],
+      "correcta": 1,
+      "explicacion": "Ahorrar primero es apartar la cantidad decidida al cobrar. Lo que sobra a final de mes suele ser poco o nada, y no se trata de prohibirse el ocio."
+    },
+    {
+      "pregunta": "Apartas 1.000 € al año durante 10 años con un 4 % anual de ejemplo. ¿Qué afirmación es correcta?",
+      "opciones": [
+        "Tendrás exactamente 14.000 €",
+        "Tendrás algo más de 10.000 € antes de costes e impuestos",
+        "Perderás dinero seguro",
+        "Tendrás 10.000 € justos"
+      ],
+      "correcta": 1,
+      "explicacion": "Con un 4 % anual el total ronda 12.000 €, más que lo aportado, pero es un supuesto: no está garantizado y hay que restar costes e impuestos. Ni es exacto ni hay pérdida segura."
+    },
+    {
+      "pregunta": "Tu cuenta cobra 10 € de comisión al mes. ¿Cuánto te cuesta en 3 años?",
+      "opciones": [
+        "30 €",
+        "120 €",
+        "360 €",
+        "3.600 €"
+      ],
+      "correcta": 2,
+      "explicacion": "10 € × 12 meses × 3 años = 360 €. 30 € sería un trimestre; 120 € es un año; 3.600 € multiplica de más."
+    },
+    {
+      "pregunta": "¿Cuál de estos productos tiene, en general, más riesgo?",
+      "opciones": [
+        "Una sola acción",
+        "Un depósito",
+        "Letras del Tesoro",
+        "Una cuenta corriente"
+      ],
+      "correcta": 0,
+      "explicacion": "Concentrar el dinero en una sola empresa es mucho más arriesgado que un depósito, una Letra o una cuenta, que tienen poco o ningún riesgo de pérdida nominal."
+    }
+  ],
+  "ficha": {
+    "titular": "El café que se come tu ahorro",
+    "dato_gigante": {
+      "valor": "1.092 €",
+      "etiqueta": "al año en desayunos de 4,20 € cada día laborable"
+    },
+    "bloques": [
+      {
+        "titulo": "Mide",
+        "puntos": [
+          "Un mes de tiques",
+          "Gasto × días × semanas"
+        ]
+      },
+      {
+        "titulo": "Decide",
+        "puntos": [
+          "Qué cafés valen la pena",
+          "Qué se prepara en casa"
+        ]
+      },
+      {
+        "titulo": "Automatiza",
+        "puntos": [
+          "Transferencia el día de cobro",
+          "Cuenta separada"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "El café con amigos que disfrutas",
+      "Automatizar el ahorro"
+    ],
+    "no_vale_la_pena": [
+      "Suscripciones que no usas",
+      "Pagar comisiones por una cuenta"
+    ],
+    "ojo": [
+      "Un 4 % anual es un supuesto, no una promesa",
+      "Resta costes e impuestos"
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Ahorrar primero",
+      "definicion": "Apartar el ahorro el día de cobro, antes de gastar en nada más."
+    },
+    {
+      "termino": "Interés compuesto",
+      "definicion": "Rendimiento que se calcula sobre el capital y sobre los intereses ya acumulados."
+    },
+    {
+      "termino": "Comisión de mantenimiento",
+      "definicion": "Cantidad que cobra el banco periódicamente por tener abierta una cuenta."
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Encuesta de presupuestos familiares: gasto de los hogares en restaurantes y cafés",
+      "fuente": "INE",
+      "url": "https://www.ine.es/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Comisiones bancarias y portal del cliente bancario",
+      "fuente": "Banco de España",
+      "url": "https://clientebancario.bde.es/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Riesgo y rentabilidad de los productos de inversión",
+      "fuente": "CNMV",
+      "url": "https://www.cnmv.es/",
+      "consultado": "2026-12"
+    }
+  ]
+}
