@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conceptos transversales y casos de éxito y fracaso · Ficha · Academia de Finanzas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<style>
+  :root { --paper:#F2EFE9; --paper-2:#E7E2D8; --ink:#0F0F0F; --ink-2:#4A4A4A; --grey:#6E6A63; --rule:#D8D2C6;
+    --yellow:#F5C451; --yellow-ink:#8A5E00; --yellow-soft:rgba(245,196,81,.14); --green:#4ADE80; --green-ink:#0E6B3C; --green-soft:rgba(74,222,128,.14); }
+  @page { size: A4 portrait; margin: 11mm 12mm 12mm; }
+  * { box-sizing: border-box; border-radius: 0; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: 'Inter', system-ui, sans-serif; font-size: 9.6pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  @media print { .hoja { padding: 0; } .no-imprimir { display: none !important; } }
+  @media screen { body { padding: 0 12px; } }
+  .titular { font-family: 'Antonio', 'Arial Narrow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: .9; letter-spacing: -0.02em; margin: 0; }
+  .etq { font-weight: 600; font-size: 7.4pt; letter-spacing: .12em; text-transform: uppercase; color: var(--grey); }
+  .cintillo { display: flex; justify-content: space-between; border-bottom: 1px solid var(--ink); padding-bottom: 2.5mm; }
+  .cab { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end; padding: 5mm 0 4mm; border-bottom: 1px solid var(--ink); }
+  .cab h1 { font-size: 31pt; }
+  .idea { margin: 2.5mm 0 0; font-size: 10.5pt; font-weight: 300; max-width: 110mm; }
+  .dato { text-align: right; max-width: 70mm; }
+  .dato .cifra { font-family: 'Six Caps', 'Antonio', sans-serif; font-size: 74pt; line-height: .85; letter-spacing: .05em; white-space: nowrap; }
+  .dato .cifra span { border-bottom: 2.2mm solid var(--yellow); }
+  .dato.resuelto .cifra span { border-bottom-color: var(--green); }
+  .dato .et { font-weight: 600; font-size: 9pt; line-height: 1.25; margin-top: 2mm; }
+  .bloques { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 4mm; padding: 4mm 0; border-bottom: 1px solid var(--rule); }
+  .bloque h2 { font-size: 13pt; border-bottom: 1px solid var(--ink); padding-bottom: 1.2mm; margin-bottom: 1.5mm; }
+  ul { margin: 0; padding-left: 4mm; } li { margin: .8mm 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; padding: 4mm 0; }
+  .col { border: 1px solid var(--ink); padding: 3mm; }
+  .col .tag { display: inline-block; font-weight: 600; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: .4mm 2mm; margin-bottom: 1.5mm; }
+  .col.si { background: var(--green-soft); } .col.si .tag { background: var(--green); }
+  .col.no { background: var(--yellow-soft); } .col.no .tag { background: var(--yellow); }
+  .col.ojo .tag { background: var(--ink); color: var(--paper); }
+  .final { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5mm; padding: 1mm 0 4mm; }
+  .principios, .tarea { break-inside: avoid; }
+  .principios ol { list-style: none; margin: 1.5mm 0 0; padding: 0; }
+  .principios li { display: grid; grid-template-columns: auto 1fr; gap: 2.5mm; padding: 2mm 0; border-top: 1px solid var(--rule); font-weight: 600; font-size: 10pt; margin: 0; }
+  .marca { font-weight: 600; font-size: 7.6pt; border: 1px solid var(--ink); background: var(--green); padding: .3mm 1.2mm; height: fit-content; white-space: pre; }
+  .tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 3.5mm; }
+  .tarea h2 { font-size: 15pt; margin: 1.5mm 0 2mm; }
+  .tarea ol { margin: 0 0 2mm; padding-left: 4.5mm; }
+  .tarea .hecho { border-top: 1px solid var(--ink); padding-top: 1.5mm; }
+  .tarea .hecho b { background: var(--green); padding: 0 1mm; font-weight: 600; }
+  .glosario { border-top: 1px solid var(--ink); padding: 3mm 0; break-inside: avoid; }
+  .glosario dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; margin: 2mm 0 0; }
+  .glosario dt { font-family: 'Antonio', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 10pt; }
+  .glosario dd { margin: .3mm 0 0; font-size: 8.4pt; color: var(--ink-2); line-height: 1.3; }
+  .pie { border-top: 1px solid var(--ink); padding-top: 2.5mm; font-size: 7.2pt; color: var(--ink-2); line-height: 1.35; break-inside: avoid; }
+  .pie .fuentes { margin: 1mm 0 2mm; }
+  .pie .aviso { border: 1px solid var(--ink); background: var(--yellow-soft); padding: 1.8mm 2.5mm; color: var(--ink); }
+  .volver { display: inline-block; margin: 0 0 4mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<a class="volver no-imprimir" href="../leccion.html#5-2">← Volver a la lección 5-2</a>
+<div class="cintillo"><span class="etq">Academia de Finanzas · Ficha</span><span class="etq">Módulo 5 · Lección 5-2</span></div>
+<header class="cab">
+  <div><h1 class="titular">Cinco ideas, cinco casos</h1><p class="idea">Un puñado de ideas (caja, margen, deuda, liquidez, incentivos) explican por qué prosperan unos negocios y se hunden otros, y te sirven para decidir en tu propio bolsillo.</p></div>
+  <div class="dato "><div class="cifra"><span>80&nbsp;%</span></div><div class="et">del beneficio de 2025 que Mercadona reinvirtió (1.383 de 1.729 M€)</div></div>
+</header>
+<section class="bloques" style="--n:3"><div class="bloque"><h2 class="titular">Conceptos clave</h2><ul><li>Caja ≠ beneficio: se quiebra por falta de caja</li><li>Margen: lo que queda de cada euro vendido</li><li>Apalancamiento: deuda que multiplica ganancias y pérdidas</li><li>Coste de oportunidad: lo que dejas de ganar</li><li>Margen de seguridad: comprar con colchón</li><li>Liquidez (pagar hoy) ≠ solvencia (valer más de lo que debes)</li><li>Incentivos: ¿quién cobra cuando tú inviertes?</li><li>Interés compuesto de negocio: reinvertir el beneficio</li></ul></div><div class="bloque"><h2 class="titular">Casos de éxito</h2><ul><li>Inditex: cobra al contado, paga a proveedores más tarde, caja neta cercana a 11.000 M€</li><li>Mercadona: 1.729 M€ de beneficio en 2025 sobre 41.858 M€ de ventas; reinvirtió el 80&nbsp;%</li><li>Vanguard: propiedad de sus fondos y costes bajos (0,11&nbsp;% frente a 0,59&nbsp;%, EE. UU., 2024)</li><li>Berkshire Hathaway: el float de los seguros, unos 176.000 M$ a cierre de 2025</li><li>Costco: las cuotas de socio equivalen a cerca de la mitad del beneficio operativo (ejercicio 2025: 5.323 de 10.383 M$)</li></ul></div><div class="bloque"><h2 class="titular">Casos de fracaso</h2><ul><li>Banco Popular (2017): fuga de depósitos y venta por 1&nbsp;€ al Santander</li><li>Nueva Rumasa (2011): pagarés al 8-10&nbsp;% que dejaron de pagarse</li><li>Abengoa (2015): preconcurso con unos 9.000 M€ de deuda bruta financiera</li><li>Pescanova (2013): concurso con deuda de miles de millones de euros</li><li>Kodak: inventó la cámara digital en 1975 y entró en concurso (Capítulo 11) en enero de 2012</li></ul></div></section>
+<section class="cols">
+  <div class="col si"><span class="tag">Vale la pena</span><ul><li>Mirar caja y deuda antes que beneficio</li><li>Preguntar siempre quién cobra y cuánto</li><li>Mantener liquidez y repartir más de 100.000&nbsp;€ entre entidades</li></ul></div>
+  <div class="col no"><span class="tag">No vale la pena</span><ul><li>Confundir ganar dinero con tener dinero</li><li>Perseguir rentabilidades altas garantizadas</li><li>Apalancarte sin colchón de liquidez</li></ul></div>
+  <div class="col ojo"><span class="tag">Ojo</span><ul><li>Las cifras de empresas cambian cada año: usa siempre el último informe anual</li><li>Los casos judiciales (Nueva Rumasa) siguen sus procedimientos: usa solo hechos contrastados</li><li>Educativo, no asesoramiento personalizado; el pasado no garantiza resultados</li></ul></div>
+</section>
+<section class="final">
+  <div class="principios"><div class="etq">Tres principios</div><ol><li><span class="marca">[ 01 ]</span><span>Mira la caja y no solo el beneficio: se quiebra por falta de liquidez.</span></li><li><span class="marca">[ 02 ]</span><span>Pregunta quién cobra y de dónde sale la rentabilidad antes de comprar.</span></li><li><span class="marca">[ 03 ]</span><span>Reinvierte de forma constante y conserva siempre liquidez.</span></li></ol></div>
+  <div class="tarea"><div class="etq">Tu tarea · menos de 30 minutos</div><h2 class="titular">Tu calendario de caja y una ficha de empresa en 30 minutos</h2>
+    <ol><li>En una hoja, anota semana a semana durante 90 días lo que esperas cobrar y lo que tienes que pagar, y calcula el saldo acumulado.</li><li>Marca la semana con el saldo más bajo y decide cuánto colchón necesitas para no depender de la tarjeta de crédito.</li><li>Elige una empresa que conozcas, abre su último informe anual (en su web de inversores o en la CNMV) y apunta ventas, beneficio, deuda neta y caja.</li><li>Escribe una frase: ¿gana dinero y además genera caja, o solo lo primero?</li></ol>
+    <div class="hecho"><b>Hecho cuando:</b> Tienes un calendario de 90 días con el saldo mínimo marcado y una ficha con cuatro cifras de una empresa y tu conclusión en una frase.</div></div>
+</section>
+<section class="glosario"><div class="etq">Mini-glosario</div><dl><div><dt>Flujo de caja</dt><dd>Dinero que realmente entra y sale de un negocio o de tu cuenta en un periodo; no coincide necesariamente con el beneficio.</dd></div><div><dt>Margen</dt><dd>Parte de cada euro vendido que queda como beneficio una vez pagados los costes.</dd></div><div><dt>Apalancamiento</dt><dd>Usar deuda para invertir o crecer; amplía las ganancias y también las pérdidas.</dd></div><div><dt>Coste de oportunidad</dt><dd>Lo que dejas de ganar al elegir una opción en lugar de la mejor alternativa.</dd></div><div><dt>Fondo de maniobra</dt><dd>Diferencia entre lo que una empresa tiene por cobrar o en stock y lo que debe a corto plazo; si es negativo, usa dinero de proveedores.</dd></div><div><dt>Liquidez</dt><dd>Capacidad de pagar lo que vence ya con dinero disponible o fácil de convertir en efectivo.</dd></div><div><dt>Solvencia</dt><dd>Situación en la que lo que posees vale más que lo que debes.</dd></div><div><dt>Float</dt><dd>Dinero que una aseguradora cobra por adelantado en primas y mantiene invertido hasta que paga los siniestros.</dd></div></dl></section>
+<footer class="pie">
+  <div class="fuentes"><b>Fuentes</b> (consultadas 2026-12): Forbes España (forbes.es) · Modaes (modaes.com) · Inditex, Resultados 9M2025 (documento oficial, copia en Hispanidad) (hispanidad.com) · elDiario.es (eldiario.es) · Vanguard (corporate.vanguard.com) · Money (money.com) · Junta Única de Resolución (srb.europa.eu) · Diari de Tarragona (datos de la AEB) (diaridetarragona.com) · Banco de España, Portal del Cliente Bancario (clientebancario.bde.es) · Público, cronología de Nueva Rumasa (publico.es) · Poder Judicial, Audiencia Nacional, nota de 30 de mayo de 2025 (poderjudicial.es) · Berkshire Hathaway, nota de resultados de 2025 (Business Wire, 28-2-2026) (businesswire.com) · Insurance Business (insurancebusinessmag.com) · CBC (cbc.ca) · Público (publico.es) · Costco, resultados del cuarto trimestre y del ejercicio 2025 (nota oficial) (investor.costco.com). Lista completa con enlaces en la lección.</div>
+  <div class="aviso"><b>Contenido educativo, no asesoramiento financiero personalizado.</b> Las cifras cambian (tipos, impuestos, límites): comprueba los datos vigentes antes de decidir. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
+</footer>
+</div>
+</body>
+</html>

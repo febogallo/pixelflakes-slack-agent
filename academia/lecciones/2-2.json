@@ -72,7 +72,7 @@
       "tipo": "flujo",
       "chip": "Los tests",
       "narracion": [
-        "Antes de venderte un producto de inversión, el banco te hará un test.",
+        "Antes de venderte un producto de inversión, lo normal es que el banco te haga un test.",
         "El de conveniencia comprueba si tienes conocimientos y experiencia para entender el producto.",
         "El de idoneidad, obligatorio cuando te recomiendan algo, mira además tus objetivos y tu situación económica.",
         "Contesta con la verdad, nunca dejes que te lo rellenen, y si el resultado dice que no es para ti, créetelo."
@@ -698,9 +698,15 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Límite de reducción por aportaciones: el menor de 30 % de rendimientos netos del trabajo y actividades o 1.500 € anuales (+8.500 € por contribuciones empresariales); prestaciones de planes = rendimientos del trabajo (art. 17); PIAS 8.000 €/año y 240.000 €, más de cinco años; SIALP 5.000 €/año, garantía 85 %, cinco años (DA 26.ª; existe además la variante «Financia Europa» con 10.000 €/año)",
+      "dato": "Límite de reducción por aportaciones: el menor de 30 % de rendimientos netos del trabajo y actividades o 1.500 € anuales (+8.500 € por contribuciones empresariales); prestaciones de planes = rendimientos del trabajo (art. 17); PIAS 8.000 €/año y 240.000 €, más de cinco años; SIALP 5.000 €/año, garantía 85 %, cinco años (DA 26.ª)",
       "fuente": "BOE, Ley 35/2006 del IRPF, texto consolidado (última actualización 25-nov-2026)",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Nuevo SIALP «Financia Europa» (SIALPFE): hasta 10.000 €/año, sin garantía legal del 85 %, exención a 5 años; convive con el SIALP ordinario de 5.000 €/año y garantía del 85 %. Convalidado el 12-nov-2026; comercialización pendiente de desarrollo",
+      "fuente": "BOE, Real Decreto-ley 29/2026, de 6 de octubre",
+      "url": "https://www.boe.es/boe/dias/2026/10/07/pdfs/BOE-A-2026-20823.pdf",
       "consultado": "2026-12"
     },
     {

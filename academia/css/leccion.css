@@ -163,7 +163,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .ci-principios ol { list-style: none; margin: 0; padding: 0; }
 .ci-principios li { display: grid; grid-template-columns: auto auto 1fr; gap: .7em; align-items: start; padding: .75em 0; border-top: 1px solid var(--rule); font-size: clamp(11px, 2.05cqw, 27px); line-height: 1.2; font-weight: 600; }
 .ci-principios li:last-child { border-bottom: 1px solid var(--rule); }
-.ci-hueco { width: max(12px, 2.3cqw); height: max(12px, 2.3cqw); margin-top: .05em; }
+.ci-hueco { width: max(12px, 2.3cqw); height: max(12px, 2.3cqw); margin-top: .05em; margin-right: .35em; }
 .ci-num { font-family: var(--f-cuerpo); font-size: var(--fs-lab); font-weight: 600; color: var(--grey); padding-top: .25em; }
 .ci-tarea { position: absolute; right: var(--pad); top: 50%; transform: translateY(-50%); width: 39%; background: var(--paper-2); border: 1px solid var(--ink); padding: 2.4cqw; }
 .ci-tarea-tit { font-size: clamp(15px, 3.1cqw, 42px); line-height: .95; margin-bottom: .45em; }

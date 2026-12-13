@@ -236,7 +236,7 @@
       ],
       "visual": {
         "valor": "−67 %",
-        "etiqueta": "Bitcoin: de 126.000 $ (oct. 2025) a 41.000 $",
+        "etiqueta": "Bitcoin: de 126.000 $ (oct. 2025) a < 42.000 $ (dic. 2026)",
         "nota": "Caídas previas: −84 % (2018) y −77 % (2022)",
         "tono": "duele",
         "en": 1
@@ -247,7 +247,7 @@
       "chip": "Señales de estafa",
       "narracion": [
         "En mayo de dos mil seis, la Audiencia Nacional intervino Fórum Filatélico y Afinsa, que vendían sellos como inversión con una revalorización pactada.",
-        "Afectó a unos trescientos cincuenta mil ahorradores, con un agujero de unos tres mil quinientos millones de euros según la Fiscalía.",
+        "Afectó a más de trescientos cincuenta mil ahorradores, con un agujero de unos tres mil quinientos millones de euros según la Fiscalía.",
         "La lección vale para cualquier bien tangible, cripto o plataforma: una rentabilidad alta y segura es la primera señal de alarma.",
         "Antes de poner un euro, busca la entidad en la lista de advertencias de la comisión nacional del mercado de valores, la de los chiringuitos financieros."
       ],
@@ -262,7 +262,7 @@
           },
           {
             "fecha": "2006",
-            "texto": "≈ 350.000 ahorradores afectados",
+            "texto": "Más de 350.000 ahorradores",
             "tono": "duele",
             "en": 1
           },
@@ -274,7 +274,7 @@
           },
           {
             "fecha": "2014",
-            "texto": "Fórum: pago del 10,5 % de créditos",
+            "texto": "Fórum: segundo pago, del 10,5 %",
             "tono": "neutro",
             "en": 1
           },
@@ -292,7 +292,7 @@
       "chip": "Inversión privada",
       "narracion": [
         "Además de objetos, hay alternativos financieros.",
-        "En el crowdlending prestas a empresas o promotores a cambio de un interés; el riesgo es el impago, y si pones más de mil euros o del cinco por ciento de tu patrimonio en un proyecto, la plataforma debe advertirte.",
+        "En el crowdlending prestas a empresas o promotores a cambio de un interés; el riesgo es el impago, y si pones en un proyecto más de mil euros y más del cinco por ciento de tu patrimonio, la plataforma debe advertirte.",
         "Desde la ley Crea y Crece puedes entrar en capital riesgo con diez mil euros si te asesoran, sin pasar del diez por ciento de tu patrimonio financiero cuando este no llega a quinientos mil.",
         "Los fondos europeos de inversión a largo plazo ya no exigen mínimo, y el arte fraccionado te vende un trocito de un cuadro; en ambos, tu dinero puede quedar atado años."
       ],
@@ -414,7 +414,7 @@
       "tipo": "comparativa",
       "chip": "Qué vale la pena",
       "narracion": [
-        "Vale la pena coleccionar lo que entiendes y disfrutas, y aprender mirando antes de comprar: en Madrid tienes ARCOmadrid cada mes de marzo, la próxima del tres al siete de marzo de dos mil veintisiete.",
+        "Vale la pena coleccionar lo que entiendes y disfrutas, y aprender mirando antes de comprar: en Madrid tienes ARCOmadrid cada año a finales de invierno, la próxima del tres al siete de marzo de dos mil veintisiete.",
         "Vale la pena, si quieres oro, una porción pequeña y barata de mantener.",
         "No vale la pena comprar por la historia de revalorización, fiarte de una rentabilidad prometida ni meter en cripto dinero que vas a necesitar."
       ],
@@ -633,7 +633,7 @@
       {
         "titulo": "Cripto",
         "puntos": [
-          "Bitcoin: máximo ≈ 126.000 $ (oct. 2025), mínimo ≈ 41.000 $ (dic. 2026)",
+          "Bitcoin: máximo ≈ 126.000 $ (oct. 2025); 41.000-42.000 $ el 4-dic-2026 y ≈ 47.000 $ el 11-dic",
           "Caídas históricas: −84 % (2018), −77 % (2022)",
           "MiCA: desde el 1-7-2026 solo plataformas autorizadas en España",
           "IRPF: base del ahorro 19-30 %; las permutas entre criptos tributan; modelo 721 si > 50.000 € en el extranjero"
@@ -642,7 +642,7 @@
       {
         "titulo": "Inversión privada",
         "puntos": [
-          "Crowdfunding y crowdlending: plataformas autorizadas por la CNMV; advertencia si inviertes > 1.000 € o > 5 % del patrimonio",
+          "Crowdfunding y crowdlending: plataformas autorizadas por la CNMV; advertencia si superas la mayor de estas cifras: 1.000 € o el 5 % del patrimonio",
           "Capital riesgo (ley Crea y Crece): 10.000 € con asesoramiento y ≤ 10 % si el patrimonio financiero ≤ 500.000 €",
           "FILPE/ELTIF: sin mínimo desde 2024, pero dinero bloqueado años",
           "Arte fraccionado: entrada barata, salida incierta"
@@ -793,9 +793,15 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Bitcoin: máximo ≈ 126.000 $ el 6-10-2025; por debajo de 42.000 $ el 4-12-2026; ≈ 46.700 $ el 11-12-2026",
+      "dato": "Bitcoin: máximo ≈ 126.200 $ el 6-10-2025; ≈ 46.700 $ el 11-12-2026",
       "fuente": "Fortune, precio de bitcoin; Yahoo Finance",
       "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Bitcoin cae por debajo de 42.000 $ (intradía, cerca de 41.000 $) el 4-dic-2026",
+      "fuente": "Crypto Briefing (5-dic-2026) y CryptoSlate",
+      "url": "https://www.cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
       "consultado": "2026-12"
     },
     {
@@ -817,9 +823,21 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Fórum Filatélico y Afinsa: intervención del 9-5-2006, ≈ 350.000 afectados, desfase ≈ 3.500 M€ según la Fiscalía, pago del 10,5 % en 2014 (Fórum)",
+      "dato": "Fórum Filatélico y Afinsa: intervención del 9-5-2006; desfase ≈ 3.500 M€ según la Fiscalía Anticorrupción; cerca de 465.000 clientes (unos 350.000 según los primeros recuentos de 2006)",
       "fuente": "Consumer (Fundación Eroski)",
       "url": "https://www.consumer.es/economia-domestica/forum-filatelico-y-afinsa-multiplicaron-hasta-diez-veces-el-valor-de-los-sellos-mediante-operaciones-internacionales.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Unos 350.000 ahorradores afectados en los primeros recuentos de 2006",
+      "fuente": "Consumer (Fundación Eroski), mayo de 2006",
+      "url": "https://www.consumer.es/?p=26761",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Fórum: pago del 10,5 % de los créditos ordinarios a más de 288.000 acreedores en diciembre de 2014, tras un primer pago del 10 %",
+      "fuente": "OCU",
+      "url": "https://www.ocu.org/info/acciones-ocu/forum-filatelico",
       "consultado": "2026-12"
     },
     {
@@ -847,9 +865,9 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "ARCOmadrid 2027: del 3 al 7 de marzo en IFEMA; funcionamiento de las subastas de arte en España",
+      "dato": "ARCOmadrid 2027: del 3 al 7 de marzo en IFEMA",
       "fuente": "IFEMA Madrid",
-      "url": "https://www.ifema.es/noticias/arte/subastas-arte-como-funcionan",
+      "url": "https://www.ifema.es/arco/madrid",
       "consultado": "2026-12"
     }
   ]

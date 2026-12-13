@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lo que valía la pena y ya no (y lo que ahora sí) · Ficha · Academia de Finanzas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<style>
+  :root { --paper:#F2EFE9; --paper-2:#E7E2D8; --ink:#0F0F0F; --ink-2:#4A4A4A; --grey:#6E6A63; --rule:#D8D2C6;
+    --yellow:#F5C451; --yellow-ink:#8A5E00; --yellow-soft:rgba(245,196,81,.14); --green:#4ADE80; --green-ink:#0E6B3C; --green-soft:rgba(74,222,128,.14); }
+  @page { size: A4 portrait; margin: 11mm 12mm 12mm; }
+  * { box-sizing: border-box; border-radius: 0; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: 'Inter', system-ui, sans-serif; font-size: 9.6pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  @media print { .hoja { padding: 0; } .no-imprimir { display: none !important; } }
+  @media screen { body { padding: 0 12px; } }
+  .titular { font-family: 'Antonio', 'Arial Narrow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: .9; letter-spacing: -0.02em; margin: 0; }
+  .etq { font-weight: 600; font-size: 7.4pt; letter-spacing: .12em; text-transform: uppercase; color: var(--grey); }
+  .cintillo { display: flex; justify-content: space-between; border-bottom: 1px solid var(--ink); padding-bottom: 2.5mm; }
+  .cab { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end; padding: 5mm 0 4mm; border-bottom: 1px solid var(--ink); }
+  .cab h1 { font-size: 31pt; }
+  .idea { margin: 2.5mm 0 0; font-size: 10.5pt; font-weight: 300; max-width: 110mm; }
+  .dato { text-align: right; max-width: 70mm; }
+  .dato .cifra { font-family: 'Six Caps', 'Antonio', sans-serif; font-size: 74pt; line-height: .85; letter-spacing: .05em; white-space: nowrap; }
+  .dato .cifra span { border-bottom: 2.2mm solid var(--yellow); }
+  .dato.resuelto .cifra span { border-bottom-color: var(--green); }
+  .dato .et { font-weight: 600; font-size: 9pt; line-height: 1.25; margin-top: 2mm; }
+  .bloques { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 4mm; padding: 4mm 0; border-bottom: 1px solid var(--rule); }
+  .bloque h2 { font-size: 13pt; border-bottom: 1px solid var(--ink); padding-bottom: 1.2mm; margin-bottom: 1.5mm; }
+  ul { margin: 0; padding-left: 4mm; } li { margin: .8mm 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; padding: 4mm 0; }
+  .col { border: 1px solid var(--ink); padding: 3mm; }
+  .col .tag { display: inline-block; font-weight: 600; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: .4mm 2mm; margin-bottom: 1.5mm; }
+  .col.si { background: var(--green-soft); } .col.si .tag { background: var(--green); }
+  .col.no { background: var(--yellow-soft); } .col.no .tag { background: var(--yellow); }
+  .col.ojo .tag { background: var(--ink); color: var(--paper); }
+  .final { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5mm; padding: 1mm 0 4mm; }
+  .principios, .tarea { break-inside: avoid; }
+  .principios ol { list-style: none; margin: 1.5mm 0 0; padding: 0; }
+  .principios li { display: grid; grid-template-columns: auto 1fr; gap: 2.5mm; padding: 2mm 0; border-top: 1px solid var(--rule); font-weight: 600; font-size: 10pt; margin: 0; }
+  .marca { font-weight: 600; font-size: 7.6pt; border: 1px solid var(--ink); background: var(--green); padding: .3mm 1.2mm; height: fit-content; white-space: pre; }
+  .tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 3.5mm; }
+  .tarea h2 { font-size: 15pt; margin: 1.5mm 0 2mm; }
+  .tarea ol { margin: 0 0 2mm; padding-left: 4.5mm; }
+  .tarea .hecho { border-top: 1px solid var(--ink); padding-top: 1.5mm; }
+  .tarea .hecho b { background: var(--green); padding: 0 1mm; font-weight: 600; }
+  .glosario { border-top: 1px solid var(--ink); padding: 3mm 0; break-inside: avoid; }
+  .glosario dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; margin: 2mm 0 0; }
+  .glosario dt { font-family: 'Antonio', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 10pt; }
+  .glosario dd { margin: .3mm 0 0; font-size: 8.4pt; color: var(--ink-2); line-height: 1.3; }
+  .pie { border-top: 1px solid var(--ink); padding-top: 2.5mm; font-size: 7.2pt; color: var(--ink-2); line-height: 1.35; break-inside: avoid; }
+  .pie .fuentes { margin: 1mm 0 2mm; }
+  .pie .aviso { border: 1px solid var(--ink); background: var(--yellow-soft); padding: 1.8mm 2.5mm; color: var(--ink); }
+  .volver { display: inline-block; margin: 0 0 4mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<a class="volver no-imprimir" href="../leccion.html#5-1">← Volver a la lección 5-1</a>
+<div class="cintillo"><span class="etq">Academia de Finanzas · Ficha</span><span class="etq">Módulo 5 · Lección 5-1</span></div>
+<header class="cab">
+  <div><h1 class="titular">Lo que cambió y lo que no</h1><p class="idea">Las reglas del dinero cambian cada pocos años; si sabes cuáles caducan y cuáles no, revisas tu plan una vez al año en lugar de heredar el de tus padres.</p></div>
+  <div class="dato "><div class="cifra"><span>1.500&nbsp;€</span></div><div class="et">tope actual de aportación individual a planes de pensiones (hasta 2020: 8.000&nbsp;€)</div></div>
+</header>
+<section class="bloques" style="--n:3"><div class="bloque"><h2 class="titular">Antes / ahora</h2><ul><li>Depósitos: ~4&nbsp;% en 2012 → Letra a 12 meses ~3,1&nbsp;% en dic. 2026</li><li>Tipo del BCE al 0&nbsp;%: marzo 2016 – julio 2022</li><li>Plan de pensiones: 8.000&nbsp;€ (hasta 2020), 2.000&nbsp;€ (2021), 1.500&nbsp;€ (desde 2022)</li><li>Deducción estatal por vivienda habitual: eliminada para compras desde 2013</li><li>Dividendos: la exención de 1.500&nbsp;€ desapareció en 2015</li><li>Vivienda: −37&nbsp;% nominal entre 3T 2007 y 1T 2014</li></ul></div><div class="bloque"><h2 class="titular">Lo que ahora sí tienes</h2><ul><li>Fondos indexados, ETF y gestores automatizados</li><li>Brókeres con tarifas de pocos euros</li><li>Aportaciones automáticas mensuales</li><li>Traspaso entre fondos sin tributar en el momento</li><li>Información abierta: CNMV, Tesoro, Banco de España</li></ul></div><div class="bloque"><h2 class="titular">Lo que nunca cambia</h2><ul><li>Costes bajos</li><li>Diversificación</li><li>Horizonte largo</li><li>Entender lo que compras</li><li>Revisar tu plan una vez al año</li></ul></div></section>
+<section class="cols">
+  <div class="col si"><span class="tag">Vale la pena</span><ul><li>Revisar tipos, comisiones y topes cada año</li><li>Comparar con la Letra a 12 meses y la inflación</li><li>Automatizar aportaciones a productos baratos y diversificados</li></ul></div>
+  <div class="col no"><span class="tag">No vale la pena</span><ul><li>Heredar el plan de tus padres sin revisarlo</li><li>Comprar por una desgravación que ya no existe</li><li>Cualquier rentabilidad garantizada alta que no sepas explicar</li></ul></div>
+  <div class="col ojo"><span class="tag">Ojo</span><ul><li>Los coeficientes de abatimiento solo sobreviven para bienes adquiridos hasta el 31-12-1994, con límite de 400.000&nbsp;€ de ventas</li><li>Los datos de tipos cambian en cada subasta: mira la web del Tesoro</li><li>Educativo, no asesoramiento personalizado; lo histórico no está garantizado</li></ul></div>
+</section>
+<section class="final">
+  <div class="principios"><div class="etq">Tres principios</div><ol><li><span class="marca">[ 01 ]</span><span>Las reglas fiscales y los tipos cambian; revisa tu plan una vez al año.</span></li><li><span class="marca">[ 02 ]</span><span>Costes bajos, diversificación, horizonte y entender lo que compras no caducan.</span></li><li><span class="marca">[ 03 ]</span><span>Si no sabes explicar de dónde sale la rentabilidad, no compres.</span></li></ol></div>
+  <div class="tarea"><div class="etq">Tu tarea · menos de 30 minutos</div><h2 class="titular">Auditoría anual de tus productos en 30 minutos</h2>
+    <ol><li>Haz una tabla con cada producto que tienes (cuenta, depósito, fondo, plan, broker): fecha de contratación, comisión anual y rentabilidad actual.</li><li>Compara cada rentabilidad con la última Letra del Tesoro a 12 meses (resultados en la web del Tesoro y del Banco de España) y con la inflación.</li><li>Si tienes plan de pensiones, anota cuánto aportas al año frente al tope individual de 1.500&nbsp;€ y qué comisión total paga.</li><li>Escribe al lado de cada producto: mantener, cambiar o investigar, con una fecha para decidirlo.</li></ol>
+    <div class="hecho"><b>Hecho cuando:</b> Tienes una tabla con cada producto, su coste y su rentabilidad actual, y cada fila tiene una decisión y una fecha.</div></div>
+</section>
+<section class="glosario"><div class="etq">Mini-glosario</div><dl><div><dt>Tipo marginal</dt><dd>Porcentaje de impuesto que pagas por el último euro que ganas; determina cuánto ahorras al reducir tu base.</dd></div><div><dt>Letra del Tesoro</dt><dd>Deuda del Estado a un año o menos que se compra a descuento y se cobra completa al vencimiento.</dd></div><div><dt>Participaciones preferentes</dt><dd>Deuda perpetua de un banco sin vencimiento, sin fondo de garantía y de riesgo elevado; no apta para ahorradores sin experiencia.</dd></div><div><dt>Bien tangible</dt><dd>Objeto físico (sellos, arte, vino) vendido como inversión. Su valor depende de que alguien lo compre después.</dd></div><div><dt>Traspaso entre fondos</dt><dd>Cambiar tu inversión de un fondo a otro sin pagar impuestos en ese momento; el impuesto llega al reembolsar.</dd></div><div><dt>Deducción</dt><dd>Cantidad que se resta directamente de la cuota del impuesto, a diferencia de una reducción que se resta de la base.</dd></div><div><dt>Comisión total anual</dt><dd>Suma de gestión, depósito y otros gastos corrientes de un fondo, expresada en porcentaje del dinero invertido.</dd></div></dl></section>
+<footer class="pie">
+  <div class="fuentes"><b>Fuentes</b> (consultadas 2026-12): Tesoro Público, resultado de las últimas subastas de Letras (tesoro.es) · El Independiente (elindependiente.com) · Fundssociety (fundssociety.com) · Bankinter (bankinter.com) · Euribor.com.es / Banco de España (euribor.com.es) · Euribor.com.es (euribor.com.es) · BBVA Research (bbvaresearch.com) · OCU (ocu.org) · Agencia Tributaria (sede.agenciatributaria.gob.es) · Banco de España, Boletín Económico 3/2017 (repositorio.bde.es) · Consumer EROSKI (consumer.es) · Consumo Responde (consumoresponde.es) · LegalToday (legaltoday.com) · Vanguard, citando Morningstar U.S. Fund Fee Study 2024 (corporate.vanguard.com) · CNMV (cnmv.es) · CNMV, ficha de tarifas (internet.cnmv.es) · Garrigues (garrigues.com). Lista completa con enlaces en la lección.</div>
+  <div class="aviso"><b>Contenido educativo, no asesoramiento financiero personalizado.</b> Las cifras cambian (tipos, impuestos, límites): comprueba los datos vigentes antes de decidir. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
+</footer>
+</div>
+</body>
+</html>

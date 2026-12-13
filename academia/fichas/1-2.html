@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inflación e interés compuesto · Ficha · Academia de Finanzas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<style>
+  :root { --paper:#F2EFE9; --paper-2:#E7E2D8; --ink:#0F0F0F; --ink-2:#4A4A4A; --grey:#6E6A63; --rule:#D8D2C6;
+    --yellow:#F5C451; --yellow-ink:#8A5E00; --yellow-soft:rgba(245,196,81,.14); --green:#4ADE80; --green-ink:#0E6B3C; --green-soft:rgba(74,222,128,.14); }
+  @page { size: A4 portrait; margin: 11mm 12mm 12mm; }
+  * { box-sizing: border-box; border-radius: 0; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: 'Inter', system-ui, sans-serif; font-size: 9.6pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  @media print { .hoja { padding: 0; } .no-imprimir { display: none !important; } }
+  @media screen { body { padding: 0 12px; } }
+  .titular { font-family: 'Antonio', 'Arial Narrow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: .9; letter-spacing: -0.02em; margin: 0; }
+  .etq { font-weight: 600; font-size: 7.4pt; letter-spacing: .12em; text-transform: uppercase; color: var(--grey); }
+  .cintillo { display: flex; justify-content: space-between; border-bottom: 1px solid var(--ink); padding-bottom: 2.5mm; }
+  .cab { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end; padding: 5mm 0 4mm; border-bottom: 1px solid var(--ink); }
+  .cab h1 { font-size: 31pt; }
+  .idea { margin: 2.5mm 0 0; font-size: 10.5pt; font-weight: 300; max-width: 110mm; }
+  .dato { text-align: right; max-width: 70mm; }
+  .dato .cifra { font-family: 'Six Caps', 'Antonio', sans-serif; font-size: 74pt; line-height: .85; letter-spacing: .05em; white-space: nowrap; }
+  .dato .cifra span { border-bottom: 2.2mm solid var(--yellow); }
+  .dato.resuelto .cifra span { border-bottom-color: var(--green); }
+  .dato .et { font-weight: 600; font-size: 9pt; line-height: 1.25; margin-top: 2mm; }
+  .bloques { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 4mm; padding: 4mm 0; border-bottom: 1px solid var(--rule); }
+  .bloque h2 { font-size: 13pt; border-bottom: 1px solid var(--ink); padding-bottom: 1.2mm; margin-bottom: 1.5mm; }
+  ul { margin: 0; padding-left: 4mm; } li { margin: .8mm 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; padding: 4mm 0; }
+  .col { border: 1px solid var(--ink); padding: 3mm; }
+  .col .tag { display: inline-block; font-weight: 600; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: .4mm 2mm; margin-bottom: 1.5mm; }
+  .col.si { background: var(--green-soft); } .col.si .tag { background: var(--green); }
+  .col.no { background: var(--yellow-soft); } .col.no .tag { background: var(--yellow); }
+  .col.ojo .tag { background: var(--ink); color: var(--paper); }
+  .final { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5mm; padding: 1mm 0 4mm; }
+  .principios, .tarea { break-inside: avoid; }
+  .principios ol { list-style: none; margin: 1.5mm 0 0; padding: 0; }
+  .principios li { display: grid; grid-template-columns: auto 1fr; gap: 2.5mm; padding: 2mm 0; border-top: 1px solid var(--rule); font-weight: 600; font-size: 10pt; margin: 0; }
+  .marca { font-weight: 600; font-size: 7.6pt; border: 1px solid var(--ink); background: var(--green); padding: .3mm 1.2mm; height: fit-content; white-space: pre; }
+  .tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 3.5mm; }
+  .tarea h2 { font-size: 15pt; margin: 1.5mm 0 2mm; }
+  .tarea ol { margin: 0 0 2mm; padding-left: 4.5mm; }
+  .tarea .hecho { border-top: 1px solid var(--ink); padding-top: 1.5mm; }
+  .tarea .hecho b { background: var(--green); padding: 0 1mm; font-weight: 600; }
+  .glosario { border-top: 1px solid var(--ink); padding: 3mm 0; break-inside: avoid; }
+  .glosario dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; margin: 2mm 0 0; }
+  .glosario dt { font-family: 'Antonio', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 10pt; }
+  .glosario dd { margin: .3mm 0 0; font-size: 8.4pt; color: var(--ink-2); line-height: 1.3; }
+  .pie { border-top: 1px solid var(--ink); padding-top: 2.5mm; font-size: 7.2pt; color: var(--ink-2); line-height: 1.35; break-inside: avoid; }
+  .pie .fuentes { margin: 1mm 0 2mm; }
+  .pie .aviso { border: 1px solid var(--ink); background: var(--yellow-soft); padding: 1.8mm 2.5mm; color: var(--ink); }
+  .volver { display: inline-block; margin: 0 0 4mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<a class="volver no-imprimir" href="../leccion.html#1-2">← Volver a la lección 1-2</a>
+<div class="cintillo"><span class="etq">Academia de Finanzas · Ficha</span><span class="etq">Módulo 1 · Lección 1-2</span></div>
+<header class="cab">
+  <div><h1 class="titular">Inflación e interés compuesto</h1><p class="idea">Entiende cómo la inflación se come el dinero parado y cómo el tiempo y las comisiones deciden cuánto crece el que invierte.</p></div>
+  <div class="dato "><div class="cifra"><span>8.675&nbsp;€</span></div><div class="et">Lo que compran hoy 10.000&nbsp;€ parados desde dic. 2021</div></div>
+</header>
+<section class="bloques" style="--n:3"><div class="bloque"><h2 class="titular">Inflación (INE, dic. a dic.)</h2><ul><li>2022: 5,7&nbsp;%</li><li>2023: 3,1&nbsp;%</li><li>2024: 2,8&nbsp;%</li><li>2025: 2,9&nbsp;%</li><li>Objetivo del BCE: 2&nbsp;% a medio plazo</li></ul></div><div class="bloque"><h2 class="titular">Interés compuesto</h2><ul><li>10.000&nbsp;€ al 5&nbsp;% en 30 años: 43.219&nbsp;€</li><li>Con interés simple: 25.000&nbsp;€</li><li>Regla del 72: 72 / tasa = años para duplicar</li></ul></div><div class="bloque"><h2 class="titular">Tiempo y comisiones</h2><ul><li>200&nbsp;€/mes desde los 25: 296.505&nbsp;€</li><li>200&nbsp;€/mes desde los 35: 163.075&nbsp;€</li><li>Comisión 1,5&nbsp;% frente a 0,2&nbsp;% en 30 años: 31.575&nbsp;€</li></ul></div></section>
+<section class="cols">
+  <div class="col si"><span class="tag">Vale la pena</span><ul><li>Empezar pronto, aunque sea con poco</li><li>Comparar siempre rentabilidad real, no solo la nominal</li><li>Elegir productos con comisiones anuales bajas</li></ul></div>
+  <div class="col no"><span class="tag">No vale la pena</span><ul><li>Dejar grandes sumas años en una cuenta que no paga</li><li>Posponer empezar hasta tener más dinero</li><li>Ignorar el coste anual de un fondo porque parece pequeño</li></ul></div>
+  <div class="col ojo"><span class="tag">Ojo</span><ul><li>Los ejemplos usan un 5&nbsp;% hipotético: no es una promesa</li><li>Los impuestos reducen el resultado real</li><li>La inflación futura es incierta; usa rangos, no certezas</li></ul></div>
+</section>
+<section class="final">
+  <div class="principios"><div class="etq">Tres principios</div><ol><li><span class="marca">[ 01 ]</span><span>El dinero parado pierde poder de compra cada año.</span></li><li><span class="marca">[ 02 ]</span><span>Empezar pronto pesa más que aportar mucho.</span></li><li><span class="marca">[ 03 ]</span><span>Mide siempre en términos reales y vigila la comisión anual.</span></li></ol></div>
+  <div class="tarea"><div class="etq">Tu tarea · menos de 30 minutos</div><h2 class="titular">Tu rentabilidad real en 20 minutos</h2>
+    <ol><li>Busca en la web del INE la última tasa anual del índice de precios de consumo.</li><li>Mira cuánto interés paga hoy tu cuenta principal (la TAE que figura en el contrato o en la app).</li><li>Resta la inflación del interés para obtener tu rentabilidad real aproximada.</li><li>Multiplica por tu saldo medio para ver cuántos euros de poder de compra ganas o pierdes al año.</li></ol>
+    <div class="hecho"><b>Hecho cuando:</b> Tienes por escrito tu rentabilidad real aproximada y la cifra anual en euros.</div></div>
+</section>
+<section class="glosario"><div class="etq">Mini-glosario</div><dl><div><dt>Inflación</dt><dd>Subida general y sostenida de los precios; hace que un mismo importe compre menos con el tiempo.</dd></div><div><dt>Poder de compra</dt><dd>Cantidad de bienes y servicios que puedes comprar con una cantidad de dinero.</dd></div><div><dt>Interés compuesto</dt><dd>Interés que se calcula sobre el capital inicial más los intereses ya acumulados.</dd></div><div><dt>Interés simple</dt><dd>Interés calculado siempre sobre el capital inicial, sin reinvertir lo ganado.</dd></div><div><dt>Rentabilidad nominal</dt><dd>Rentabilidad anunciada, antes de descontar inflación y, a menudo, impuestos.</dd></div><div><dt>Rentabilidad real</dt><dd>Rentabilidad una vez descontada la inflación: lo que realmente gana tu poder de compra.</dd></div><div><dt>Regla del 72</dt><dd>Atajo: 72 dividido entre la tasa anual da los años aproximados para duplicar un capital.</dd></div></dl></section>
+<footer class="pie">
+  <div class="fuentes"><b>Fuentes</b> (consultadas 2026-12): INE, nota de prensa IPC de 15 de enero de 2026 (ine.es) · INE, nota de prensa IPC diciembre 2024 (ine.es) · INE, nota de prensa IPC diciembre 2023 (ine.es) · INE, IPC diciembre 2022 (ine.es) · Banco Central Europeo, estrategia de política monetaria (ecb.europa.eu) · Elaboración propia a partir de los datos del INE (ine.es) · CNMV, Estadísticas de IIC, cuarto trimestre de 2024, cuadros 2.4.9 y de patrimonio (cnmv.es) · OCU, El fondo de acciones más barato del mundo (noviembre de 2025) (ocu.org). Lista completa con enlaces en la lección.</div>
+  <div class="aviso"><b>Contenido educativo, no asesoramiento financiero personalizado.</b> Las cifras cambian (tipos, impuestos, límites): comprueba los datos vigentes antes de decidir. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
+</footer>
+</div>
+</body>
+</html>

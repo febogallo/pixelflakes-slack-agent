@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiscalidad del inversor en España (y Madrid) · Ficha · Academia de Finanzas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<style>
+  :root { --paper:#F2EFE9; --paper-2:#E7E2D8; --ink:#0F0F0F; --ink-2:#4A4A4A; --grey:#6E6A63; --rule:#D8D2C6;
+    --yellow:#F5C451; --yellow-ink:#8A5E00; --yellow-soft:rgba(245,196,81,.14); --green:#4ADE80; --green-ink:#0E6B3C; --green-soft:rgba(74,222,128,.14); }
+  @page { size: A4 portrait; margin: 11mm 12mm 12mm; }
+  * { box-sizing: border-box; border-radius: 0; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: 'Inter', system-ui, sans-serif; font-size: 9.6pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  @media print { .hoja { padding: 0; } .no-imprimir { display: none !important; } }
+  @media screen { body { padding: 0 12px; } }
+  .titular { font-family: 'Antonio', 'Arial Narrow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: .9; letter-spacing: -0.02em; margin: 0; }
+  .etq { font-weight: 600; font-size: 7.4pt; letter-spacing: .12em; text-transform: uppercase; color: var(--grey); }
+  .cintillo { display: flex; justify-content: space-between; border-bottom: 1px solid var(--ink); padding-bottom: 2.5mm; }
+  .cab { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end; padding: 5mm 0 4mm; border-bottom: 1px solid var(--ink); }
+  .cab h1 { font-size: 31pt; }
+  .idea { margin: 2.5mm 0 0; font-size: 10.5pt; font-weight: 300; max-width: 110mm; }
+  .dato { text-align: right; max-width: 70mm; }
+  .dato .cifra { font-family: 'Six Caps', 'Antonio', sans-serif; font-size: 74pt; line-height: .85; letter-spacing: .05em; white-space: nowrap; }
+  .dato .cifra span { border-bottom: 2.2mm solid var(--yellow); }
+  .dato.resuelto .cifra span { border-bottom-color: var(--green); }
+  .dato .et { font-weight: 600; font-size: 9pt; line-height: 1.25; margin-top: 2mm; }
+  .bloques { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 4mm; padding: 4mm 0; border-bottom: 1px solid var(--rule); }
+  .bloque h2 { font-size: 13pt; border-bottom: 1px solid var(--ink); padding-bottom: 1.2mm; margin-bottom: 1.5mm; }
+  ul { margin: 0; padding-left: 4mm; } li { margin: .8mm 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; padding: 4mm 0; }
+  .col { border: 1px solid var(--ink); padding: 3mm; }
+  .col .tag { display: inline-block; font-weight: 600; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: .4mm 2mm; margin-bottom: 1.5mm; }
+  .col.si { background: var(--green-soft); } .col.si .tag { background: var(--green); }
+  .col.no { background: var(--yellow-soft); } .col.no .tag { background: var(--yellow); }
+  .col.ojo .tag { background: var(--ink); color: var(--paper); }
+  .final { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5mm; padding: 1mm 0 4mm; }
+  .principios, .tarea { break-inside: avoid; }
+  .principios ol { list-style: none; margin: 1.5mm 0 0; padding: 0; }
+  .principios li { display: grid; grid-template-columns: auto 1fr; gap: 2.5mm; padding: 2mm 0; border-top: 1px solid var(--rule); font-weight: 600; font-size: 10pt; margin: 0; }
+  .marca { font-weight: 600; font-size: 7.6pt; border: 1px solid var(--ink); background: var(--green); padding: .3mm 1.2mm; height: fit-content; white-space: pre; }
+  .tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 3.5mm; }
+  .tarea h2 { font-size: 15pt; margin: 1.5mm 0 2mm; }
+  .tarea ol { margin: 0 0 2mm; padding-left: 4.5mm; }
+  .tarea .hecho { border-top: 1px solid var(--ink); padding-top: 1.5mm; }
+  .tarea .hecho b { background: var(--green); padding: 0 1mm; font-weight: 600; }
+  .glosario { border-top: 1px solid var(--ink); padding: 3mm 0; break-inside: avoid; }
+  .glosario dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; margin: 2mm 0 0; }
+  .glosario dt { font-family: 'Antonio', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 10pt; }
+  .glosario dd { margin: .3mm 0 0; font-size: 8.4pt; color: var(--ink-2); line-height: 1.3; }
+  .pie { border-top: 1px solid var(--ink); padding-top: 2.5mm; font-size: 7.2pt; color: var(--ink-2); line-height: 1.35; break-inside: avoid; }
+  .pie .fuentes { margin: 1mm 0 2mm; }
+  .pie .aviso { border: 1px solid var(--ink); background: var(--yellow-soft); padding: 1.8mm 2.5mm; color: var(--ink); }
+  .volver { display: inline-block; margin: 0 0 4mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<a class="volver no-imprimir" href="../leccion.html#3-3">← Volver a la lección 3-3</a>
+<div class="cintillo"><span class="etq">Academia de Finanzas · Ficha</span><span class="etq">Módulo 3 · Lección 3-3</span></div>
+<header class="cab">
+  <div><h1 class="titular">Paga lo justo, y cuando te convenga</h1><p class="idea">Cuánto y cuándo tributan tus inversiones en 2026, y cómo decidir entre vender, traspasar o compensar pérdidas para pagar lo justo.</p></div>
+  <div class="dato resuelto"><div class="cifra"><span>19-30&nbsp;%</span></div><div class="et">tipos de la base del ahorro en 2026</div></div>
+</header>
+<section class="bloques" style="--n:3"><div class="bloque"><h2 class="titular">Escala del ahorro 2026</h2><ul><li>Hasta 6.000&nbsp;€: 19&nbsp;%</li><li>6.000-50.000&nbsp;€: 21&nbsp;%</li><li>50.000-200.000&nbsp;€: 23&nbsp;%</li><li>200.000-300.000&nbsp;€: 27&nbsp;%</li><li>Más de 300.000&nbsp;€: 30&nbsp;%</li></ul></div><div class="bloque"><h2 class="titular">Reglas clave</h2><ul><li>Solo tributas al vender; traspaso entre fondos sin impuesto (no ETF)</li><li>FIFO: se venden primero las participaciones más antiguas</li><li>Pérdidas: sin límite con ganancias; 25&nbsp;% con rendimientos; 4 años</li><li>Recompra en ±2 meses (1 año si no cotiza): pérdida aplazada</li><li>Retención del 19&nbsp;% en dividendos, intereses y ventas de fondos</li></ul></div><div class="bloque"><h2 class="titular">Madrid y obligaciones</h2><ul><li>Patrimonio bonificado al 100&nbsp;% (salvo Grandes Fortunas)</li><li>Herencias y donaciones a familia directa: 99&nbsp;%</li><li>Modelos 720 y 721 si &gt; 50.000&nbsp;€ en el extranjero</li></ul></div></section>
+<section class="cols">
+  <div class="col si"><span class="tag">Vale la pena</span><ul><li>Fondos traspasables para diferir el impuesto</li><li>Realizar pérdidas el mismo año que ganancias</li><li>Reclamar la deducción por doble imposición internacional</li></ul></div>
+  <div class="col no"><span class="tag">No vale la pena</span><ul><li>Vender solo para ahorrar impuestos sin motivo inversor</li><li>Recomprar en dos meses esperando compensar</li><li>Donaciones de dinero sin escritura ni origen justificado</li></ul></div>
+  <div class="col ojo"><span class="tag">Ojo</span><ul><li>Escala vigente en 2026; revísala cada año en la Agencia Tributaria</li><li>País Vasco y Navarra tienen normas propias</li><li>Contenido educativo: ante un caso complejo, consulta a un asesor fiscal</li></ul></div>
+</section>
+<section class="final">
+  <div class="principios"><div class="etq">Tres principios</div><ol><li><span class="marca">[ 01 ]</span><span>Las rentas del ahorro tributan del 19&nbsp;% al 30&nbsp;% por tramos, y las ganancias solo cuando vendes.</span></li><li><span class="marca">[ 02 ]</span><span>Traspasar entre fondos aplaza el impuesto y deja trabajar ese dinero durante años.</span></li><li><span class="marca">[ 03 ]</span><span>Las pérdidas se compensan: sin límite con ganancias, hasta el 25&nbsp;% con rendimientos y durante 4 años.</span></li></ol></div>
+  <div class="tarea"><div class="etq">Tu tarea · menos de 30 minutos</div><h2 class="titular">Tu radiografía fiscal de inversor</h2>
+    <ol><li>Entra en la sede de la Agencia Tributaria (Renta, con Cl@ve o certificado) y descarga tus datos fiscales del último ejercicio.</li><li>Apunta tus dividendos, intereses y ganancias o pérdidas patrimoniales, y las retenciones que te practicaron.</li><li>Aplica la escala del ahorro (19-21-23-27-30&nbsp;%) a la suma y compara con lo retenido.</li><li>Revisa si tienes pérdidas de los cuatro años anteriores pendientes de compensar en tus declaraciones pasadas.</li></ol>
+    <div class="hecho"><b>Hecho cuando:</b> Tienes en una nota tu base del ahorro estimada, el impuesto que le corresponde, lo ya retenido y las pérdidas pendientes (o cero).</div></div>
+</section>
+<section class="glosario"><div class="etq">Mini-glosario</div><dl><div><dt>Base del ahorro</dt><dd>Parte del IRPF donde tributan intereses, dividendos y ganancias por venta de inversiones, con tipos del 19&nbsp;% al 30&nbsp;%.</dd></div><div><dt>Ganancia patrimonial</dt><dd>Diferencia positiva entre el precio de venta y el de compra (con gastos) de una inversión.</dd></div><div><dt>Rendimiento del capital mobiliario</dt><dd>Intereses, dividendos y cupones que generan tus inversiones mientras las mantienes.</dd></div><div><dt>Retención</dt><dd>Pago a cuenta que la entidad descuenta y entrega a Hacienda; en la renta se ajusta al impuesto real.</dd></div><div><dt>Diferimiento fiscal</dt><dd>Aplazar el pago del impuesto hasta la venta final, de modo que ese dinero siga invertido.</dd></div><div><dt>FIFO</dt><dd>Regla por la que se consideran vendidos primero los valores o participaciones comprados antes.</dd></div><div><dt>Regla de los dos meses</dt><dd>Si recompras valores homogéneos cotizados dos meses antes o después de vender con pérdidas, la pérdida se aplaza.</dd></div><div><dt>Modelo 720</dt><dd>Declaración informativa de cuentas, valores e inmuebles en el extranjero cuando algún bloque supera 50.000&nbsp;€.</dd></div></dl></section>
+<footer class="pie">
+  <div class="fuentes"><b>Fuentes</b> (consultadas 2026-12): Agencia Tributaria, novedades de la Ley 7/2024 (sede.agenciatributaria.gob.es) · CNMV, Guía Fiscalidad de los fondos de inversión en el IRPF (enero 2026) (internet.cnmv.es) · Agencia Tributaria, Manual práctico IRPF 2025 (sede.agenciatributaria.gob.es) · Agencia Tributaria, Manual Renta 2025 (sede.agenciatributaria.gob.es) · Agencia Tributaria, Manual práctico IRPF 2025, cuadro de reducciones (sede.agenciatributaria.gob.es) · OCU, Cómo tributan los distintos productos de inversión y ahorro (febrero 2026) (ocu.org) · Agencia Tributaria, Manual práctico IRPF 2025, monedas virtuales (sede.agenciatributaria.gob.es) · OCU, Dividendos extranjeros en la Renta 2025 (mayo 2026) (ocu.org) · OCU, Modelo 720 (febrero 2026) (ocu.org) · OCU, Modelo 721 para criptomonedas (febrero 2026) (ocu.org) · Guía Fiscal, Patrimonio en la Comunidad de Madrid, datos 2026 (act. 1-11-2026) (guiafiscal.es) · Comunidad de Madrid, Atención al contribuyente: Patrimonio (comunidad.madrid) · OCU, Impuesto a las grandes fortunas (abril 2026) (ocu.org) · Agencia Tributaria, noticia 29-6-2026 (sede.agenciatributaria.gob.es) · Comunidad de Madrid, Atención al contribuyente: Donaciones (comunidad.madrid) · TaxDown, Impuesto de donaciones en Madrid (act. 2-10-2026) (taxdown.es) · Guía Fiscal, Elecciones del 29 de noviembre: impuestos en 2027 (guiafiscal.es). Lista completa con enlaces en la lección.</div>
+  <div class="aviso"><b>Contenido educativo, no asesoramiento financiero personalizado.</b> Las cifras cambian (tipos, impuestos, límites): comprueba los datos vigentes antes de decidir. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
+</footer>
+</div>
+</body>
+</html>

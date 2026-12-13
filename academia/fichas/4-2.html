@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alternativos: coleccionables, oro, cripto y crowdfunding · Ficha · Academia de Finanzas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<style>
+  :root { --paper:#F2EFE9; --paper-2:#E7E2D8; --ink:#0F0F0F; --ink-2:#4A4A4A; --grey:#6E6A63; --rule:#D8D2C6;
+    --yellow:#F5C451; --yellow-ink:#8A5E00; --yellow-soft:rgba(245,196,81,.14); --green:#4ADE80; --green-ink:#0E6B3C; --green-soft:rgba(74,222,128,.14); }
+  @page { size: A4 portrait; margin: 11mm 12mm 12mm; }
+  * { box-sizing: border-box; border-radius: 0; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: 'Inter', system-ui, sans-serif; font-size: 9.6pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  @media print { .hoja { padding: 0; } .no-imprimir { display: none !important; } }
+  @media screen { body { padding: 0 12px; } }
+  .titular { font-family: 'Antonio', 'Arial Narrow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: .9; letter-spacing: -0.02em; margin: 0; }
+  .etq { font-weight: 600; font-size: 7.4pt; letter-spacing: .12em; text-transform: uppercase; color: var(--grey); }
+  .cintillo { display: flex; justify-content: space-between; border-bottom: 1px solid var(--ink); padding-bottom: 2.5mm; }
+  .cab { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end; padding: 5mm 0 4mm; border-bottom: 1px solid var(--ink); }
+  .cab h1 { font-size: 31pt; }
+  .idea { margin: 2.5mm 0 0; font-size: 10.5pt; font-weight: 300; max-width: 110mm; }
+  .dato { text-align: right; max-width: 70mm; }
+  .dato .cifra { font-family: 'Six Caps', 'Antonio', sans-serif; font-size: 74pt; line-height: .85; letter-spacing: .05em; white-space: nowrap; }
+  .dato .cifra span { border-bottom: 2.2mm solid var(--yellow); }
+  .dato.resuelto .cifra span { border-bottom-color: var(--green); }
+  .dato .et { font-weight: 600; font-size: 9pt; line-height: 1.25; margin-top: 2mm; }
+  .bloques { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 4mm; padding: 4mm 0; border-bottom: 1px solid var(--rule); }
+  .bloque h2 { font-size: 13pt; border-bottom: 1px solid var(--ink); padding-bottom: 1.2mm; margin-bottom: 1.5mm; }
+  ul { margin: 0; padding-left: 4mm; } li { margin: .8mm 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; padding: 4mm 0; }
+  .col { border: 1px solid var(--ink); padding: 3mm; }
+  .col .tag { display: inline-block; font-weight: 600; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: .4mm 2mm; margin-bottom: 1.5mm; }
+  .col.si { background: var(--green-soft); } .col.si .tag { background: var(--green); }
+  .col.no { background: var(--yellow-soft); } .col.no .tag { background: var(--yellow); }
+  .col.ojo .tag { background: var(--ink); color: var(--paper); }
+  .final { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5mm; padding: 1mm 0 4mm; }
+  .principios, .tarea { break-inside: avoid; }
+  .principios ol { list-style: none; margin: 1.5mm 0 0; padding: 0; }
+  .principios li { display: grid; grid-template-columns: auto 1fr; gap: 2.5mm; padding: 2mm 0; border-top: 1px solid var(--rule); font-weight: 600; font-size: 10pt; margin: 0; }
+  .marca { font-weight: 600; font-size: 7.6pt; border: 1px solid var(--ink); background: var(--green); padding: .3mm 1.2mm; height: fit-content; white-space: pre; }
+  .tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 3.5mm; }
+  .tarea h2 { font-size: 15pt; margin: 1.5mm 0 2mm; }
+  .tarea ol { margin: 0 0 2mm; padding-left: 4.5mm; }
+  .tarea .hecho { border-top: 1px solid var(--ink); padding-top: 1.5mm; }
+  .tarea .hecho b { background: var(--green); padding: 0 1mm; font-weight: 600; }
+  .glosario { border-top: 1px solid var(--ink); padding: 3mm 0; break-inside: avoid; }
+  .glosario dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; margin: 2mm 0 0; }
+  .glosario dt { font-family: 'Antonio', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 10pt; }
+  .glosario dd { margin: .3mm 0 0; font-size: 8.4pt; color: var(--ink-2); line-height: 1.3; }
+  .pie { border-top: 1px solid var(--ink); padding-top: 2.5mm; font-size: 7.2pt; color: var(--ink-2); line-height: 1.35; break-inside: avoid; }
+  .pie .fuentes { margin: 1mm 0 2mm; }
+  .pie .aviso { border: 1px solid var(--ink); background: var(--yellow-soft); padding: 1.8mm 2.5mm; color: var(--ink); }
+  .volver { display: inline-block; margin: 0 0 4mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<a class="volver no-imprimir" href="../leccion.html#4-2">← Volver a la lección 4-2</a>
+<div class="cintillo"><span class="etq">Academia de Finanzas · Ficha</span><span class="etq">Módulo 4 · Lección 4-2</span></div>
+<header class="cab">
+  <div><h1 class="titular">Alternativos: disfrutar sí, apostar el patrimonio no</h1><p class="idea">Los alternativos pueden ser una pasión, pero no dan renta y cuestan mucho entrar y salir: trátalos como un satélite pequeño de dinero que puedas perder y pásalos por cinco preguntas antes de comprar.</p></div>
+  <div class="dato "><div class="cifra"><span>+41&nbsp;%</span></div><div class="et">Lo que debe subir una pieza solo para cubrir prima del 27&nbsp;% y comisión del 10&nbsp;%</div></div>
+</header>
+<section class="bloques" style="--n:4"><div class="bloque"><h2 class="titular">Coleccionables</h2><ul><li>Prima del comprador en Christie&#39;s y Sotheby&#39;s: 27-28&nbsp;% en tramos bajos, más impuestos</li><li>Comisión de venta: negociable, a menudo en torno al 10&nbsp;%</li><li>Knight Frank Luxury Investment Index 2025: −0,4&nbsp;% (+38,6&nbsp;% en 10 años)</li><li>Relojes de segunda mano: ≈ 29&nbsp;% bajo el pico de 2022</li><li>Arte mundial 2025: 59.600 M$, +4&nbsp;%, aún por debajo de 2022</li></ul></div><div class="bloque"><h2 class="titular">Oro</h2><ul><li>No da renta; papel de seguro y diversificador</li><li>Récord &gt; 5.500 $/oz en enero de 2026; ≈ 3.730 $ a mediados de diciembre</li><li>Oro de inversión exento de IVA; primas del 2-8&nbsp;% en piezas pequeñas</li><li>ETC de oro físico: ≈ 0,12&nbsp;% anual</li></ul></div><div class="bloque"><h2 class="titular">Cripto</h2><ul><li>Bitcoin: máximo ≈ 126.000 $ (oct. 2025); 41.000-42.000 $ el 4-dic-2026 y ≈ 47.000 $ el 11-dic</li><li>Caídas históricas: −84&nbsp;% (2018), −77&nbsp;% (2022)</li><li>MiCA: desde el 1-7-2026 solo plataformas autorizadas en España</li><li>IRPF: base del ahorro 19-30&nbsp;%; las permutas entre criptos tributan; modelo 721 si &gt; 50.000&nbsp;€ en el extranjero</li></ul></div><div class="bloque"><h2 class="titular">Inversión privada</h2><ul><li>Crowdfunding y crowdlending: plataformas autorizadas por la CNMV; advertencia si superas la mayor de estas cifras: 1.000&nbsp;€ o el 5&nbsp;% del patrimonio</li><li>Capital riesgo (ley Crea y Crece): 10.000&nbsp;€ con asesoramiento y ≤ 10&nbsp;% si el patrimonio financiero ≤ 500.000&nbsp;€</li><li>FILPE/ELTIF: sin mínimo desde 2024, pero dinero bloqueado años</li><li>Arte fraccionado: entrada barata, salida incierta</li></ul></div></section>
+<section class="cols">
+  <div class="col si"><span class="tag">Vale la pena</span><ul><li>Coleccionar por gusto lo que conoces y disfrutas</li><li>Un poco de oro mediante ETC de bajo coste, si quieres ese seguro</li><li>Importes pequeños en plataformas autorizadas, sabiendo que puedes perderlos</li></ul></div>
+  <div class="col no"><span class="tag">No vale la pena</span><ul><li>Comprar un objeto solo por una historia de revalorización</li><li>Productos con rentabilidad fija o recompra garantizada sobre bienes tangibles</li><li>Cripto o crowdlending con el fondo de emergencia</li></ul></div>
+  <div class="col ojo"><span class="tag">Ojo</span><ul><li>Sesgo de supervivencia: los índices solo recogen lo que se vende</li><li>Autenticidad, procedencia y estado: pide certificados y peritajes</li><li>La tributación de ganancias y pérdidas se ve en la lección 3-3</li></ul></div>
+</section>
+<section class="final">
+  <div class="principios"><div class="etq">Tres principios</div><ol><li><span class="marca">[ 01 ]</span><span>Pasión primero: como inversión, los alternativos son un satélite de como mucho el 5-10&nbsp;% y de dinero que puedas perder.</span></li><li><span class="marca">[ 02 ]</span><span>Suma los costes de ida y vuelta (comisiones, primas, seguro, custodia, impuestos) antes de pensar en la revalorización.</span></li><li><span class="marca">[ 03 ]</span><span>Nada sin pasar las cinco preguntas de diligencia debida y sin consultar las advertencias de la CNMV.</span></li></ol></div>
+  <div class="tarea"><div class="etq">Tu tarea · menos de 30 minutos</div><h2 class="titular">Diligencia debida de tu alternativo favorito</h2>
+    <ol><li>Elige un alternativo concreto que te tiente (un reloj, una moneda de oro, una plataforma de crowdlending, una cripto) y el importe que pondrías.</li><li>Busca a quien lo vende en el buscador de entidades registradas y en la lista de advertencias de la CNMV (cnmv.es).</li><li>Anota todos los costes: prima o comisión al comprar, custodia o seguro anual, y comisión o diferencial al vender; calcula cuánto debería subir para no perder.</li><li>Responde por escrito las cinco preguntas y comprueba que el importe no supera el 10&nbsp;% de lo que tienes invertido.</li></ol>
+    <div class="hecho"><b>Hecho cuando:</b> Tienes una hoja con las cinco respuestas, el coste total de ida y vuelta en % y la decisión (sí, no o cuánto) justificada.</div></div>
+</section>
+<section class="glosario"><div class="etq">Mini-glosario</div><dl><div><dt>Precio de martillo</dt><dd>Puja ganadora en una subasta, antes de sumar la prima del comprador y los impuestos.</dd></div><div><dt>Prima del comprador</dt><dd>Porcentaje que la casa de subastas cobra al comprador sobre el precio de martillo.</dd></div><div><dt>Sesgo de supervivencia</dt><dd>Error de mirar solo lo que ha sobrevivido o se ha vendido bien, ignorando lo que fracasó o no encontró comprador.</dd></div><div><dt>ETC de oro</dt><dd>Valor cotizado respaldado por oro físico custodiado; replica su precio sin que tengas que guardarlo tú.</dd></div><div><dt>MiCA</dt><dd>Reglamento europeo de mercados de criptoactivos: exige autorización y normas de custodia a las plataformas que operan en la UE.</dd></div><div><dt>Chiringuito financiero</dt><dd>Entidad que ofrece inversiones sin estar autorizada; la CNMV publica advertencias sobre ellas.</dd></div><div><dt>Crowdlending</dt><dd>Préstamos de muchos particulares a empresas o promotores a través de una plataforma, a cambio de un interés.</dd></div><div><dt>Capital riesgo</dt><dd>Inversión en empresas no cotizadas durante años, con alto riesgo y sin posibilidad de vender cuando quieras.</dd></div></dl></section>
+<footer class="pie">
+  <div class="fuentes"><b>Fuentes</b> (consultadas 2026-12): Sotheby&#39;s / PBS NewsHour (pbs.org) · RM Sotheby&#39;s (rmsothebys.com) · Christie&#39;s, información financiera (christies.com.cn) · The Art Newspaper (theartnewspaper.com) · Sotheby&#39;s, estructura de comisiones (sothebys.com) · Knight Frank, The Wealth Report 2026 (knightfrank.com) · Time and Tide / resumen de WatchCharts (fuente secundaria) (timeandtidewatches.com) · Art Basel y UBS, Art Market Report 2026 (artbasel.com) · Kitco / GoldPrice.com (kitco.com) · iProUP (11-12-2026) y Bloomberg Línea (iproup.com) · World Gold Council / mining.com (mining.com) · Agencia Tributaria, régimen especial del oro de inversión (www3.agenciatributaria.gob.es) · StoneX Bullion, listados de precios (stonexbullion.com) · Invesco España (invesco.com) · Fortune, precio de bitcoin; Yahoo Finance (fortune.com) · Crypto Briefing (5-dic-2026) y CryptoSlate (cryptobriefing.com) · Bankrate (bankrate.com) · Cuatrecasas, con aclaraciones de la CNMV (cuatrecasas.com) · Guía Fiscal (guiafiscal.es) · Consumer (Fundación Eroski) (consumer.es) · Consumer (Fundación Eroski), mayo de 2006 (consumer.es) · OCU (ocu.org) · CNMV (cnmv.es) · Cuatrecasas (cuatrecasas.com) · Schroders (schroders.com) · Reglamento (UE) 2020/1503, EUR-Lex (eur-lex.europa.eu) · IFEMA Madrid (ifema.es). Lista completa con enlaces en la lección.</div>
+  <div class="aviso"><b>Contenido educativo, no asesoramiento financiero personalizado.</b> Las cifras cambian (tipos, impuestos, límites): comprueba los datos vigentes antes de decidir. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
+</footer>
+</div>
+</body>
+</html>

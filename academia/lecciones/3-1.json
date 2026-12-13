@@ -25,8 +25,8 @@
       "narracion": [
         "Un índice es una lista de empresas con una regla fija, como la cesta de la compra que se usa para medir los precios.",
         "El Ibex treinta y cinco recoge las treinta y cinco empresas más negociadas de la bolsa española.",
-        "El ese and pe quinientos sigue a quinientas grandes empresas de Estados Unidos.",
-        "Y el índice mundial de países desarrollados reúne cerca de mil trescientas empresas de veintitrés países.",
+        "El ese y pe quinientos sigue a quinientas grandes empresas de Estados Unidos.",
+        "Y el índice mundial de países desarrollados reúne unas mil doscientas cincuenta empresas de veintitrés países.",
         "Un fondo indexado no elige nada: compra todo el índice, en su proporción, y punto."
       ],
       "visual": {
@@ -34,7 +34,7 @@
         "items": [
           { "texto": "IBEX 35", "detalle": "35 empresas de la bolsa española", "en": 1 },
           { "texto": "S&P 500", "detalle": "500 grandes empresas de EE. UU.", "en": 2 },
-          { "texto": "MSCI World", "detalle": "≈1.300 empresas de 23 países desarrollados", "tono": "resuelto", "en": 3 }
+          { "texto": "MSCI World", "detalle": "≈1.250 empresas de 23 países desarrollados", "tono": "resuelto", "en": 3 }
         ]
       }
     },
@@ -43,8 +43,8 @@
       "chip": "Activa o pasiva",
       "narracion": [
         "¿Y no es mejor que un gestor experto elija las mejores empresas? Los datos dicen que casi nunca.",
-        "Según el informe spiva de cierre de dos mil veinticinco, a diez años, el noventa y siete por ciento de los fondos activos de bolsa europea quedó por detrás de su índice.",
-        "En bolsa global y en bolsa estadounidense, vendidos en euros, la cifra sube al noventa y ocho por ciento.",
+        "Según el informe spiva de cierre de dos mil veinticinco, a diez años, en torno al noventa y siete por ciento de los fondos activos de bolsa europea quedó por detrás de su índice.",
+        "En bolsa global y en bolsa estadounidense, vendidos en euros, la cifra ronda el noventa y ocho por ciento.",
         "Y solo en dos mil veinticinco, el noventa y seis por ciento de los fondos activos de bolsa española perdió contra su índice."
       ],
       "visual": {
@@ -56,7 +56,7 @@
           { "etiqueta": "Bolsa EE. UU. en € · 10 años", "valor": 98, "tono": "duele", "en": 2 },
           { "etiqueta": "Bolsa España · solo 2025", "valor": 96, "tono": "duele", "en": 3 }
         ],
-        "nota": "SPIVA Europa, cierre de 2025 (S&P Dow Jones Indices)"
+        "nota": "SPIVA Europa, cierre de 2025 (S&P Dow Jones Indices). Cifras redondeadas"
       }
     },
     {
@@ -136,7 +136,7 @@
       "tipo": "flujo",
       "chip": "Dónde se compran",
       "narracion": [
-        "¿Dónde se contratan? En bancos y plataformas online como MyInvestor, Openbank, Renta cuatro o ING, que venden fondos indexados de gestoras como Vanguard, iShares o Amundi, en algunos casos desde un euro.",
+        "¿Dónde se contratan? En bancos y plataformas online, como MyInvestor entre otras, que venden fondos indexados de gestoras como Vanguard, iShares o Amundi, a veces con importes mínimos muy bajos.",
         "También existen los gestores automatizados, llamados roboadvisors, como Indexa Capital, que te montan y equilibran una cartera de indexados a cambio de una comisión extra; Indexa pide mil euros para empezar.",
         "Mira la comisión de custodia: según la entidad va de cero a unas pocas décimas al año, y suma.",
         "Y programa una aportación automática, por ejemplo cien euros cada mes el día después de cobrar: inviertes sin pensarlo ni dudar."
@@ -144,7 +144,7 @@
       "visual": {
         "titulo": "De cero a invertir cada mes",
         "pasos": [
-          { "texto": "Elige plataforma", "detalle": "Custodia: de 0 % a ≈0,3 % al año", "en": 0 },
+          { "texto": "Elige plataforma", "detalle": "Custodia: de 0 % a unas décimas al año", "en": 0 },
           { "texto": "O un roboadvisor", "detalle": "Cartera hecha; comisión extra", "en": 1 },
           { "texto": "Compara costes totales", "detalle": "Gastos corrientes + custodia", "tono": "duele", "en": 2 },
           { "texto": "Aportación automática", "detalle": "Ej.: 100 €/mes tras cobrar", "tono": "resuelto", "en": 3 }
@@ -180,9 +180,9 @@
         "Solo deberías poner en bolsa dinero que no vayas a necesitar en muchos años, y con un fondo de emergencia aparte. Rentabilidad pasada no es rentabilidad garantizada."
       ],
       "visual": {
-        "valor": "−56 %",
+        "valor": "−57 %",
         "etiqueta": "Caída máxima del MSCI World en 2007-2009",
-        "nota": "En dólares. Un indexado cae lo mismo que su índice",
+        "nota": "En dólares, 31-10-2007 a 9-3-2009. Un indexado cae como su índice",
         "tono": "duele",
         "en": 1
       }
@@ -285,10 +285,10 @@
       "explicacion": "La diferencia es 1,3 puntos: 1,3 % de 30.000 € = 390 € al año, y además ese dinero deja de crecer. 450 € es solo el coste de B; 60 € es solo el de A; 1.300 € confunde puntos con euros."
     },
     {
-      "pregunta": "Vendes un ETF con 3.000 € de ganancia para comprar otro ETF distinto. ¿Qué retención o impuesto aproximado te aplica, si no tienes otras rentas del ahorro?",
+      "pregunta": "Vendes un ETF con 3.000 € de ganancia para comprar otro ETF distinto. ¿Qué impuesto aproximado pagarás por esa ganancia, si no tienes otras rentas del ahorro?",
       "opciones": ["0 €, porque reinviertes todo", "300 €", "630 € (21 %)", "570 € (19 % de 3.000 €)"],
       "correcta": 3,
-      "explicacion": "Los ETF, en general, no pueden acogerse al régimen de traspasos: cambiar de uno a otro es una venta y la ganancia tributa en la base del ahorro. Los primeros 6.000 € tributan al 19 %: 3.000 × 0,19 = 570 €. Reinvertir no evita el impuesto; el 21 % solo se aplica por encima de 6.000 €."
+      "explicacion": "Los ETF, en general, no pueden acogerse al régimen de traspasos: cambiar de uno a otro es una venta y la ganancia tributa en la base del ahorro. Los primeros 6.000 € tributan al 19 %: 3.000 × 0,19 = 570 €, que normalmente pagas en la declaración, porque en la venta de ETF no suele haber retención. Reinvertir no evita el impuesto; el 21 % solo se aplica por encima de 6.000 €."
     },
     {
       "pregunta": "Según el informe SPIVA Europa de cierre de 2025, de cada 100 fondos activos de bolsa europea, ¿cuántos batieron a su índice a 10 años, aproximadamente?",
@@ -311,7 +311,7 @@
   ],
   "ficha": {
     "titular": "Compra el mercado entero, y barato",
-    "dato_gigante": { "valor": "97 %", "etiqueta": "fondos activos de bolsa europea que pierden contra su índice a 10 años (SPIVA, cierre 2025)" },
+    "dato_gigante": { "valor": "≈97 %", "etiqueta": "fondos activos de bolsa europea que pierden contra su índice a 10 años (SPIVA, cierre 2025)" },
     "bloques": [
       {
         "titulo": "Qué es",
@@ -325,7 +325,7 @@
         "titulo": "Costes",
         "puntos": [
           "Gastos corrientes de un indexado global: ≈0,2 % anual",
-          "Custodia de la plataforma: de 0 % a ≈0,3 %",
+          "Custodia de la plataforma: de 0 % a unas décimas al año",
           "10.000 € a 30 años: 0,2 % → 54.271 €; 1,5 % → 37.453 € (6 % bruto hipotético)"
         ]
       },
@@ -345,7 +345,7 @@
       "Comprar y vender según las noticias"
     ],
     "ojo": [
-      "El MSCI World cayó un 56 % en 2007-2009: un indexado cae igual",
+      "El MSCI World cayó un 57 % en 2007-2009 (en dólares): un indexado cae igual",
       "Rentabilidad histórica no es rentabilidad garantizada",
       "Comisiones y mínimos cambian: compruébalos en la web de cada entidad"
     ]
@@ -361,15 +361,15 @@
     { "termino": "Réplica sintética", "definicion": "Forma de seguir un índice mediante derivados en lugar de comprar directamente sus acciones." }
   ],
   "fuentes": [
-    { "dato": "97 % de fondos activos de bolsa europea, 98 % de bolsa global y 98 % de bolsa EE. UU. (en euros) por detrás de su índice a 10 años", "fuente": "S&P Dow Jones Indices, SPIVA Europe Year-End 2025 (cifras por categoría vía resumen de Rika Tillsammans)", "url": "https://www.spglobal.com/spdji/en/spiva/article/spiva-europe-year-end-2025/", "consultado": "2026-12" },
+    { "dato": "97 % de fondos activos de bolsa europea, 98 % de bolsa global y 98 % de bolsa EE. UU. (en euros) por detrás de su índice a 10 años", "fuente": "S&P Dow Jones Indices, SPIVA Europe Year-End 2025 (el original no se pudo abrir al verificar; cifras a 10 años vía resumen de Rika Tillsammans, coherentes con OCU a 1 año)", "url": "https://www.spglobal.com/spdji/en/spiva/article/spiva-europe-year-end-2025/", "consultado": "2026-12" },
     { "dato": "Desglose por categoría del SPIVA Europa cierre 2025 (1, 3, 5 y 10 años)", "fuente": "Rika Tillsammans, resumen de SPIVA Europe 2025", "url": "https://rikatillsammans.se/studier/spiva-europe-2025/", "consultado": "2026-12" },
     { "dato": "96 % de los fondos activos de bolsa española por debajo del S&P Spain BMI en 2025", "fuente": "OCU, ¿Gestión pasiva o activa? (mayo 2026)", "url": "https://www.ocu.org/inversiones/invertir/fondos/articulos/2026/05/gestion-activa-vs-pasiva-fondos", "consultado": "2026-12" },
-    { "dato": "MSCI World: grandes y medianas empresas de 23 países desarrollados; ≈1.280 componentes en agosto de 2026", "fuente": "MSCI, ficha del índice MSCI World", "url": "https://www.msci.com/indexes/index/990100", "consultado": "2026-12" },
+    { "dato": "MSCI World: 1.249 componentes de 23 países desarrollados (30-11-2026); caída máxima del 57,46 % en dólares entre el 31-10-2007 y el 9-3-2009", "fuente": "MSCI, ficha del índice MSCI World (USD), noviembre de 2026", "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb", "consultado": "2026-12" },
     { "dato": "Traspasos entre fondos sin tributar ni retención; no aplica a fondos cotizados (ETF); retención del 19 % en dividendos de fondos de reparto", "fuente": "CNMV, Guía Fiscalidad de los fondos de inversión en el IRPF (enero 2026)", "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadFondosInversion2026.pdf", "consultado": "2026-12" },
-    { "dato": "Plataformas con fondos indexados (MyInvestor, Openbank, Renta 4, ING…), mínimos desde 1 € y comisiones de custodia de 0 % a 0,3 %", "fuente": "Finect, Mejores plataformas para invertir en fondos indexados (act. 1-12-2026)", "url": "https://www.finect.com/usuario/avillanuevae/articulos/mejores-plataformas-invertir-fondos-indexados", "consultado": "2026-12" },
+    { "dato": "MyInvestor comercializa fondos indexados de Vanguard, iShares, Amundi y otras gestoras sin comisiones de la plataforma y sin mínimo o desde importes muy bajos", "fuente": "MyInvestor, página de fondos indexados", "url": "https://myinvestor.es/inversion/fondos-inversion/fondos-indexados/", "consultado": "2026-12" },
     { "dato": "MyInvestor: sin comisiones de custodia, compraventa ni traspaso en fondos indexados", "fuente": "MyInvestor, preguntas frecuentes de inversión", "url": "https://myinvestor.es/ayuda/preguntas-frecuentes/inversion/", "consultado": "2026-12" },
-    { "dato": "Indexa Capital: mínimo inicial de 1.000 € para nuevos clientes en carteras de fondos (junio 2026)", "fuente": "Funds Society", "url": "https://www.fundssociety.com/es/noticias/negocio/indexa-capital-baja-a-1000-euros-la-inversion-inicial-minima/", "consultado": "2026-12" },
+    { "dato": "Indexa Capital: inversión mínima inicial de 1.000 € en carteras de fondos indexados", "fuente": "Indexa Capital, web oficial", "url": "https://indexacapital.com/es/", "consultado": "2026-12" },
     { "dato": "Ejemplo de gastos corrientes de un indexado global: Vanguard Global Stock Index EUR Acc, 0,18 %", "fuente": "Finect, ficha IE00B03HD191", "url": "https://www.finect.com/fondos-inversion/IE00B03HD191-Vanguard_global_stock_index_fund", "consultado": "2026-12" },
-    { "dato": "Caída máxima del MSCI World del 56 % en la crisis financiera (hasta marzo de 2009)", "fuente": "MSCI, A Historical Look at Market Downturns", "url": "https://www.msci.com/research-and-insights/blog-post/a-historical-look-at-market-downturns-to-inform-scenario-analysis", "consultado": "2026-12" }
+    { "dato": "Caída máxima del MSCI World del 57,46 % en dólares, del 31-10-2007 al 9-3-2009", "fuente": "MSCI, ficha del índice MSCI World (USD), noviembre de 2026", "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb", "consultado": "2026-12" }
   ]
 }

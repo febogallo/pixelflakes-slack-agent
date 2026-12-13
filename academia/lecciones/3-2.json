@@ -53,18 +53,18 @@
       "narracion": [
         "Los bonos tienen una regla de balancín: cuando los tipos de interés suben, el precio de los bonos que ya existen baja.",
         "Si tienes un bono de mil euros que paga un uno por ciento a diez años y los nuevos bonos pasan a pagar un tres, nadie te dará mil euros por el tuyo: valdría unos ochocientos treinta.",
-        "Eso pasó en dos mil veintidós: los tipos subieron de golpe y los bonos de la zona euro cayeron cerca de un veintidós por ciento, más que la propia bolsa europea.",
+        "Eso pasó en dos mil veintidós: los tipos subieron de golpe y los bonos de los Estados de la zona euro cayeron cerca de un dieciocho por ciento, más que la bolsa de la zona euro.",
         "Si aguantas hasta el vencimiento y el emisor paga, recuperas tu dinero; pero si necesitas vender antes, encajas la pérdida."
       ],
       "visual": {
         "titulo": "2022: cayó también la parte «segura»",
         "unidad": "%",
         "barras": [
-          { "etiqueta": "Bonos zona euro", "valor": -21.8, "tono": "duele", "en": 2 },
+          { "etiqueta": "Bonos Estados zona euro", "valor": -18.4, "tono": "duele", "en": 2 },
           { "etiqueta": "Bonos empresas en €", "valor": -13.8, "tono": "duele", "en": 2 },
-          { "etiqueta": "Bolsa zona euro", "valor": -12.3, "tono": "duele", "en": 2 }
+          { "etiqueta": "Bolsa zona euro", "valor": -12.5, "tono": "duele", "en": 2 }
         ],
-        "nota": "Bono 1.000 € al 1 %, tipos al 3 %: ≈830 €"
+        "nota": "Índices MSCI en euros, 2022. Bono 1.000 € al 1 %, tipos al 3 %: ≈830 €"
       }
     },
     {
@@ -110,7 +110,7 @@
       "tipo": "barras",
       "chip": "Caídas posibles",
       "narracion": [
-        "Pon números a tu estómago con el peor año natural de la historia de cada mezcla, según datos de Vanguard desde mil novecientos veintiocho.",
+        "Pon números a tu estómago con el peor año natural de cada mezcla, según Vanguard, con bolsa y bonos de Estados Unidos en dólares desde mil novecientos veintiocho.",
         "Una cartera de ochenta por ciento en bolsa y veinte en bonos llegó a perder un treinta y cinco por ciento en un año; una sesenta cuarenta, casi un veintisiete; una cuarenta sesenta, cerca de un diecinueve.",
         "Y dentro de un año la caída puede ser aún mayor que la del cierre. Si con cien mil euros no podrías ver sesenta y cinco mil sin vender, el ochenta veinte no es para ti.",
         "Como regla orientativa, el dinero que necesitarás en menos de cinco años no debería estar en bolsa."
@@ -124,7 +124,7 @@
           { "etiqueta": "60/40", "valor": -26.9, "tono": "duele", "en": 1 },
           { "etiqueta": "40/60", "valor": -18.7, "tono": "duele", "en": 1 }
         ],
-        "nota": "Carteras modelo de Vanguard. Orientativo"
+        "nota": "Vanguard: bolsa y bonos de EE. UU., en dólares. Orientativo"
       }
     },
     {
@@ -187,7 +187,7 @@
       "visual": {
         "valor": "10 días",
         "etiqueta": "mejores perdidos en 20 años: rentabilidad casi a la mitad",
-        "nota": "S&P 500. J.P. Morgan Asset Management, Guide to Retirement",
+        "nota": "S&P 500. J.P. Morgan Asset Management, Guide to Retirement 2025",
         "tono": "duele",
         "en": 1
       }
@@ -256,7 +256,7 @@
   },
   "caso_madrid": {
     "titulo": "Marta y Diego, Alcalá de Henares: 70/30 con fondo de emergencia aparte",
-    "texto": "Marta (41) y Diego (39) viven en Alcalá de Henares con su hijo de cuatro años y gastan unos 2.500 € al mes. Tienen 30.000 € ahorrados. Primero apartan 15.000 € como fondo de emergencia (seis meses de gastos) en una cuenta remunerada. Los otros 15.000 € los invierten pensando en dentro de 20 años, y añaden 300 € al mes. Eligen un ejemplo de cartera 70/30 con tres fondos indexados: 60 % bolsa de países desarrollados, 10 % emergentes y 30 % renta fija en euros. Antes de decidir hicieron la cuenta: una 60/40 perdió un 26,9 % en su peor año natural y una 80/20, un 35,1 %; con 15.000 €, eso supondría ver entre unos 4.000 y 5.300 € menos. Lo aceptan. Cada enero comprueban si alguna parte se ha desviado más de cinco puntos y, si es así, lo corrigen con un traspaso o con las nuevas aportaciones.",
+    "texto": "Marta (41) y Diego (39) viven en Alcalá de Henares con su hijo de cuatro años y gastan unos 2.500 € al mes. Tienen 30.000 € ahorrados. Primero apartan 15.000 € como fondo de emergencia (seis meses de gastos) en una cuenta remunerada. Los otros 15.000 € los invierten pensando en dentro de 20 años, y añaden 300 € al mes. Eligen un ejemplo de cartera 70/30 con tres fondos indexados: 60 % bolsa de países desarrollados, 10 % emergentes y 30 % renta fija en euros. Antes de decidir hicieron la cuenta con los datos históricos de Vanguard (bolsa y bonos de EE. UU.): una 60/40 perdió un 26,9 % en su peor año natural y una 80/20, un 35,1 %; con 15.000 €, eso supondría ver entre unos 4.000 y 5.300 € menos. Lo aceptan. Cada enero comprueban si alguna parte se ha desviado más de cinco puntos y, si es así, lo corrigen con un traspaso o con las nuevas aportaciones.",
     "numeros": [
       { "etiqueta": "Fondo de emergencia", "valor": "15.000 €" },
       { "etiqueta": "Inversión inicial", "valor": "15.000 € + 300 €/mes" },
@@ -304,18 +304,18 @@
   ],
   "ficha": {
     "titular": "Reparte según tu horizonte y la caída que aguantas",
-    "dato_gigante": { "valor": "−26,9 %", "etiqueta": "peor año natural de una cartera 60/40 (Vanguard, 1928-2025)" },
+    "dato_gigante": { "valor": "−26,9 %", "etiqueta": "peor año natural de una cartera 60/40 de EE. UU. en dólares (Vanguard, 1928-2025)" },
     "bloques": [
       {
         "titulo": "Acción y bono",
         "puntos": [
           "Acción: dividendo + revalorización; puede ir a 0",
           "Bono: cupón + devolución al vencimiento",
-          "Tipos suben → precio del bono baja (2022: bonos zona euro −21,8 %)"
+          "Tipos suben → precio del bono baja (2022: bonos de Estados zona euro −18,4 %)"
         ]
       },
       {
-        "titulo": "Peor año natural (1928-2025)",
+        "titulo": "Peor año natural (EE. UU., USD, 1928-2025)",
         "puntos": ["100 % bolsa: −43,3 %", "80/20: −35,1 %", "60/40: −26,9 %", "40/60: −18,7 %"]
       },
       {
@@ -354,14 +354,18 @@
     { "termino": "Tolerancia al riesgo", "definicion": "Caída que puedes soportar sin vender ni perder el sueño, en euros y no solo en porcentaje." }
   ],
   "fuentes": [
-    { "dato": "Bonos de la zona euro −21,8 % y bolsa de la zona euro −12,3 % en 2022; peor caída de bonos registrada; subida de 290 p. b. del bono a 10 años", "fuente": "Cambridge Associates, Decades of Data: Europe ex UK 1900-2022", "url": "https://publishedresearch.cambridgeassociates.com/decades-of-data-europe-ex-uk-1900-2022/", "consultado": "2026-12" },
+    { "dato": "2022 fue la peor caída registrada de los bonos de la zona euro (en su serie de largo plazo, −21,8 %)", "fuente": "Cambridge Associates, Decades of Data: Europe ex UK 1900-2022", "url": "https://publishedresearch.cambridgeassociates.com/decades-of-data-europe-ex-uk-1900-2022/", "consultado": "2026-12" },
+    { "dato": "MSCI Eurozone Government Bond Index (EUR): −18,42 % en 2022", "fuente": "MSCI, ficha del índice MSCI Eurozone Government Bond Index", "url": "https://www.msci.com/documents/1296102/a830277f-896a-918b-9e79-087473739e3f", "consultado": "2026-12" },
+    { "dato": "MSCI EUR Investment Grade Corporate Bond Index: −13,80 % en 2022", "fuente": "MSCI, ficha del índice", "url": "https://www.msci.com/documents/1296102/52702add-5a87-3380-9cbb-d3445cbd523c", "consultado": "2026-12" },
+    { "dato": "MSCI EMU (EUR, neto): −12,47 % en 2022", "fuente": "MSCI, ficha del índice MSCI EMU (EUR)", "url": "https://www.msci.com/documents/10199/255599/msci-emu-index-eur-net.pdf", "consultado": "2026-12" },
     { "dato": "Índice iBoxx € Liquid Corporates −13,83 % en 2022", "fuente": "Trackinsight, A terrible year for bonds", "url": "https://www.trackinsight.com/en/etf-news/terrible-year-for-bonds", "consultado": "2026-12" },
     { "dato": "4 de cada 7 acciones con rentabilidad vital inferior a las letras del Tesoro; el 4 % de empresas explica la creación neta de riqueza (EE. UU., 1926-2016)", "fuente": "Bessembinder, H. (2018), Do stocks outperform Treasury bills?, Journal of Financial Economics 129(3)", "url": "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457", "consultado": "2026-12" },
     { "dato": "Resumen del estudio: 1.092 empresas (4,3 %) de casi 26.000", "fuente": "W. P. Carey School of Business, Arizona State University", "url": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills", "consultado": "2026-12" },
     { "dato": "Peor año natural 1928-2025: 100 % bolsa −43,3 %; 80/20 −35,1 %; 60/40 −26,9 %; 40/60 −18,7 % (cálculos de Vanguard con datos de Morningstar a 31-12-2025)", "fuente": "Vanguard, Model portfolio allocation (tabla reproducida por Walnut Invest)", "url": "https://walnutinvest.com/stats/asset-allocation-statistics", "consultado": "2026-12" },
     { "dato": "Página original de Vanguard con las carteras modelo (datos desde 1928, Morningstar a 31-12-2025)", "fuente": "Vanguard, Investor education", "url": "https://investor.vanguard.com/investor-resources-education/education/model-portfolio-allocation", "consultado": "2026-12" },
     { "dato": "Invertir de golpe superó a promediar en torno a dos tercios (68 %) de los periodos, 1976-2022, MSCI World y Bloomberg US Aggregate", "fuente": "Vanguard Research, Cost averaging: Invest now or temporarily hold your cash? (2023)", "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf", "consultado": "2026-12" },
-    { "dato": "Perderse los 10 mejores días en 20 años casi reduce a la mitad la rentabilidad; los peores días suelen estar cerca de los mejores", "fuente": "J.P. Morgan Asset Management, Guide to Retirement", "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/retirement-insights/navigating-market-volatility-retirement-guide/", "consultado": "2026-12" },
+    { "dato": "Perderse los 10 mejores días de los últimos 20 años reduce casi a la mitad la rentabilidad anualizada (Guide to Retirement 2025)", "fuente": "J.P. Morgan Asset Management, nota de prensa del Guide to Retirement 2025", "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-asset-management-releases-2025-guide-to-retirement/", "consultado": "2026-12" },
+    { "dato": "Los peores días suelen estar cerca de los mejores", "fuente": "J.P. Morgan Asset Management, Guide to Retirement", "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/retirement-insights/navigating-market-volatility-retirement-guide/", "consultado": "2026-12" },
     { "dato": "S&P 500, 20 años: 11,3 % anual invertido todo el tiempo; perderse los 10 mejores días lo recorta en más de la mitad (datos a 30-6-2026)", "fuente": "Chase / J.P. Morgan, Reasons to stay invested", "url": "https://www.chase.com/personal/investments/learning-and-insights/article/reasons-to-stay-invested", "consultado": "2026-12" }
   ]
 }

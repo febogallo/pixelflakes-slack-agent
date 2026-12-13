@@ -25,7 +25,7 @@
       "narracion": [
         "Un banco es, en esencia, un intermediario: recoge depósitos y los presta o los invierte.",
         "Su negocio es el margen: lo que gana con tu dinero menos lo que te paga a ti.",
-        "A finales de dos mil veintiséis, el Banco Central Europeo remunera los depósitos de los bancos al dos coma cinco por ciento.",
+        "A mediados de diciembre de dos mil veintiséis, el Banco Central Europeo remunera los depósitos de los bancos al dos coma cinco por ciento.",
         "Si tu cuenta te paga cero, todo ese diferencial se lo queda el banco."
       ],
       "visual": {
@@ -42,7 +42,7 @@
           },
           {
             "texto": "El BCE le paga 2,50 %",
-            "detalle": "Facilidad de depósito, oct. 2026",
+            "detalle": "Facilidad de depósito, dic. 2026",
             "en": 2
           },
           {
@@ -342,7 +342,7 @@
         "La cuenta, para el día a día.",
         "Cuenta remunerada, depósito, Letras o monetario, para el fondo de emergencia y para lo que vayas a gastar en uno o dos años.",
         "Lo que no vayas a tocar en muchos años necesita otra herramienta, y la verás en el módulo tres con los fondos indexados.",
-        "Lucía, en Madrid, cambió a una cuenta sin comisiones y repartió doce mil euros entre cuenta remunerada y Letras: unos cuatrocientos cuarenta y cinco euros mejor al año."
+        "Lucía, en Madrid, cambió a una cuenta sin comisiones y repartió doce mil euros entre cuenta remunerada y Letras: unos cuatrocientos treinta euros mejor al año."
       ],
       "visual": {
         "titulo": "Cada euro a su sitio",
@@ -364,7 +364,7 @@
             "en": 3
           },
           {
-            "texto": "Lucía: +445 € al año",
+            "texto": "Lucía: ≈ +433 € al año",
             "detalle": "12.000 € reordenados",
             "tono": "resuelto",
             "en": 4
@@ -429,7 +429,7 @@
   },
   "caso_madrid": {
     "titulo": "Lucía reordena su colchón de 12.000 €",
-    "texto": "Lucía tiene 31 años, trabaja en Madrid y guardaba su fondo de emergencia, 12.000 €, en la cuenta corriente de siempre: 0 % de interés y 10 € al mes de mantenimiento porque cobra la nómina en otro banco. Primero cambia a una cuenta sin comisiones y se ahorra 120 € al año. Después divide el dinero: deja 4.000 € en una cuenta remunerada al 2 % TAE sin tope, para tener liquidez inmediata (80 € al año), y con 8.000 € pide ocho Letras a 12 meses en tesoro.es con petición no competitiva. En la subasta del 1 de diciembre de 2026 el tipo medio fue del 3,071 %: paga unos 7.754,58 € y al vencimiento, el 10 de diciembre de 2027, cobrará 8.000 €, unos 245 € de rendimiento. En total mejora unos 445 € al año antes de impuestos. Antes comprobó que no supera 100.000 € en ninguna entidad y apuntó en su calendario la fecha de vencimiento para decidir si reinvierte.",
+    "texto": "Lucía tiene 31 años, trabaja en Madrid y guardaba su fondo de emergencia, 12.000 €, en la cuenta corriente de siempre: 0 % de interés y 10 € al mes de mantenimiento porque cobra la nómina en otro banco. Primero cambia a una cuenta sin comisiones y se ahorra 120 € al año. Después divide el dinero: deja 4.000 € en una cuenta remunerada al 2 % TAE sin tope, para tener liquidez inmediata (80 € al año), y con 8.000 € pide ocho Letras a 12 meses en tesoro.es con petición no competitiva. En la subasta del 1 de diciembre de 2026 el tipo medio fue del 3,071 %: paga unos 7.754,58 € y al vencimiento, el 10 de diciembre de 2027, cobrará 8.000 €, unos 245 € de rendimiento, menos 12 € de comisión del Banco de España al transferirle el dinero (1,5 por mil): unos 233 € netos de comisiones. En total mejora unos 433 € al año antes de impuestos. Antes comprobó que no supera 100.000 € en ninguna entidad y apuntó en su calendario la fecha de vencimiento para decidir si reinvierte.",
     "numeros": [
       {
         "etiqueta": "Comisión eliminada",
@@ -441,11 +441,11 @@
       },
       {
         "etiqueta": "8 Letras a 12 meses al 3,071 %",
-        "valor": "≈ 245 €"
+        "valor": "≈ 245 € (233 € tras comisión)"
       },
       {
         "etiqueta": "Mejora total antes de impuestos",
-        "valor": "≈ 445 €/año"
+        "valor": "≈ 433 €/año"
       }
     ]
   },
@@ -607,7 +607,7 @@
   ],
   "fuentes": [
     {
-      "dato": "Tipos oficiales del BCE: facilidad de depósito 2,50 %, operaciones principales 2,65 %, facilidad marginal 2,90 % (decisión del 29-oct-2026)",
+      "dato": "Tipos oficiales del BCE: facilidad de depósito 2,50 %, operaciones principales 2,65 %, facilidad marginal 2,90 % (mantenidos el 29-oct-2026; vigentes a 13-dic-2026; próxima reunión el 17-dic-2026)",
       "fuente": "Banco Central Europeo, decisión de política monetaria",
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.es.html",
       "consultado": "2026-12"
@@ -619,7 +619,7 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Subasta Letras 1-dic-2026: 12 meses tipo medio 3,071 % (marginal 3,096 %); 6 meses 2,892 %; reunión BCE el 17-dic",
+      "dato": "Subasta Letras 1-dic-2026: 12 meses tipo medio 3,071 % (marginal 3,096 %); 6 meses 2,892 %; reunión BCE el 17-dic (resultado oficial aún no publicado en BOE a 13-dic; cifras coherentes con el anuncio del Banco de España)",
       "fuente": "Raisin, noticia del 2-dic-2026",
       "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/",
       "consultado": "2026-12"
@@ -628,6 +628,12 @@
       "dato": "Letras 6 y 12 meses: emisión 4-dic-2026, vencimiento 12 meses 10-dic-2027 (371 días), mínimo 1.000 €, peticiones no competitivas, comisión 1,5 por mil (mín. 0,9 €, máx. 200 €) en cuentas directas; subasta 3-nov-2026 a 12 meses 3,045 % medio",
       "fuente": "Banco de España, anuncio de subasta de Letras a 6 y 12 meses, diciembre 2026",
       "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/mercadeuda/subastas/LETRAS6y12meses202612.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Subasta de Letras a 3 y 9 meses del 9-dic-2026 (posterior a la usada en la lección): tipo medio 2,723 % y 2,979 % según prensa; pendiente de confirmación oficial",
+      "fuente": "El Folio, 9-dic-2026 (fuente secundaria)",
+      "url": "https://elfolio.es/rentabilidad-letras-del-tesoro-diciembre-2026/",
       "consultado": "2026-12"
     },
     {

@@ -71,7 +71,8 @@ async function iniciar() {
   if (!lec) return sinLeccion();
   L = lec;
   document.title = `${L.titulo} · Academia de Finanzas`;
-  const tiempos = await cargarJSON(`tiempos/${id}.json`);
+  const entrada = (indice?.modulos || []).flatMap(m => m.lecciones || []).find(l => l.id === id);
+  const tiempos = entrada?.audio === false ? null : await cargarJSON(`tiempos/${id}.json`);
   const hayAudio = tiempos ? await existe(`audio/${id}.mp3`) : false;
   LT = lineaTemporal(L, hayAudio ? tiempos : null);
   let audio = null;
@@ -222,7 +223,7 @@ function pintar(t) {
   const fi = fraseEn(t);
   if (fi !== fraseActual) { fraseActual = fi; marcarFrase(fi); }
   const f = LT.frases[fi];
-  $('subs').textContent = f && t <= f.t1 + 0.6 ? f.texto : '';
+  $('subs').textContent = f && t <= f.t1 + 0.6 && t < LT.dur - 0.02 ? f.texto : '';
   $('cinChip').textContent = L.escenas[k].chip || L.escenas[k].tipo;
   $('cinChip').className = 'pildora';
   $('tiempo').textContent = `${mmss(t)} / ${mmss(LT.dur)}`;

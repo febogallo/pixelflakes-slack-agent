@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lo que te venderán en la sucursal · Ficha · Academia de Finanzas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<style>
+  :root { --paper:#F2EFE9; --paper-2:#E7E2D8; --ink:#0F0F0F; --ink-2:#4A4A4A; --grey:#6E6A63; --rule:#D8D2C6;
+    --yellow:#F5C451; --yellow-ink:#8A5E00; --yellow-soft:rgba(245,196,81,.14); --green:#4ADE80; --green-ink:#0E6B3C; --green-soft:rgba(74,222,128,.14); }
+  @page { size: A4 portrait; margin: 11mm 12mm 12mm; }
+  * { box-sizing: border-box; border-radius: 0; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: 'Inter', system-ui, sans-serif; font-size: 9.6pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  @media print { .hoja { padding: 0; } .no-imprimir { display: none !important; } }
+  @media screen { body { padding: 0 12px; } }
+  .titular { font-family: 'Antonio', 'Arial Narrow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: .9; letter-spacing: -0.02em; margin: 0; }
+  .etq { font-weight: 600; font-size: 7.4pt; letter-spacing: .12em; text-transform: uppercase; color: var(--grey); }
+  .cintillo { display: flex; justify-content: space-between; border-bottom: 1px solid var(--ink); padding-bottom: 2.5mm; }
+  .cab { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end; padding: 5mm 0 4mm; border-bottom: 1px solid var(--ink); }
+  .cab h1 { font-size: 31pt; }
+  .idea { margin: 2.5mm 0 0; font-size: 10.5pt; font-weight: 300; max-width: 110mm; }
+  .dato { text-align: right; max-width: 70mm; }
+  .dato .cifra { font-family: 'Six Caps', 'Antonio', sans-serif; font-size: 74pt; line-height: .85; letter-spacing: .05em; white-space: nowrap; }
+  .dato .cifra span { border-bottom: 2.2mm solid var(--yellow); }
+  .dato.resuelto .cifra span { border-bottom-color: var(--green); }
+  .dato .et { font-weight: 600; font-size: 9pt; line-height: 1.25; margin-top: 2mm; }
+  .bloques { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 4mm; padding: 4mm 0; border-bottom: 1px solid var(--rule); }
+  .bloque h2 { font-size: 13pt; border-bottom: 1px solid var(--ink); padding-bottom: 1.2mm; margin-bottom: 1.5mm; }
+  ul { margin: 0; padding-left: 4mm; } li { margin: .8mm 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; padding: 4mm 0; }
+  .col { border: 1px solid var(--ink); padding: 3mm; }
+  .col .tag { display: inline-block; font-weight: 600; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: .4mm 2mm; margin-bottom: 1.5mm; }
+  .col.si { background: var(--green-soft); } .col.si .tag { background: var(--green); }
+  .col.no { background: var(--yellow-soft); } .col.no .tag { background: var(--yellow); }
+  .col.ojo .tag { background: var(--ink); color: var(--paper); }
+  .final { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5mm; padding: 1mm 0 4mm; }
+  .principios, .tarea { break-inside: avoid; }
+  .principios ol { list-style: none; margin: 1.5mm 0 0; padding: 0; }
+  .principios li { display: grid; grid-template-columns: auto 1fr; gap: 2.5mm; padding: 2mm 0; border-top: 1px solid var(--rule); font-weight: 600; font-size: 10pt; margin: 0; }
+  .marca { font-weight: 600; font-size: 7.6pt; border: 1px solid var(--ink); background: var(--green); padding: .3mm 1.2mm; height: fit-content; white-space: pre; }
+  .tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 3.5mm; }
+  .tarea h2 { font-size: 15pt; margin: 1.5mm 0 2mm; }
+  .tarea ol { margin: 0 0 2mm; padding-left: 4.5mm; }
+  .tarea .hecho { border-top: 1px solid var(--ink); padding-top: 1.5mm; }
+  .tarea .hecho b { background: var(--green); padding: 0 1mm; font-weight: 600; }
+  .glosario { border-top: 1px solid var(--ink); padding: 3mm 0; break-inside: avoid; }
+  .glosario dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; margin: 2mm 0 0; }
+  .glosario dt { font-family: 'Antonio', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 10pt; }
+  .glosario dd { margin: .3mm 0 0; font-size: 8.4pt; color: var(--ink-2); line-height: 1.3; }
+  .pie { border-top: 1px solid var(--ink); padding-top: 2.5mm; font-size: 7.2pt; color: var(--ink-2); line-height: 1.35; break-inside: avoid; }
+  .pie .fuentes { margin: 1mm 0 2mm; }
+  .pie .aviso { border: 1px solid var(--ink); background: var(--yellow-soft); padding: 1.8mm 2.5mm; color: var(--ink); }
+  .volver { display: inline-block; margin: 0 0 4mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<a class="volver no-imprimir" href="../leccion.html#2-2">← Volver a la lección 2-2</a>
+<div class="cintillo"><span class="etq">Academia de Finanzas · Ficha</span><span class="etq">Módulo 2 · Lección 2-2</span></div>
+<header class="cab">
+  <div><h1 class="titular">Antes de firmar en la sucursal</h1><p class="idea">Tu banco gana dinero con lo que te vende: aprende a traducir cualquier producto a euros de coste, salida y garantía antes de firmar.</p></div>
+  <div class="dato "><div class="cifra"><span>16.226&nbsp;€</span></div><div class="et">lo que cuesta un 1,6&nbsp;% más al año en 20 años (20.000&nbsp;€, supuesto 6&nbsp;%)</div></div>
+</header>
+<section class="bloques" style="--n:4"><div class="bloque"><h2 class="titular">Quién te atiende</h2><ul><li>Banco: asesoramiento no independiente</li><li>Puede cobrar retrocesiones del producto</li><li>Idoneidad si te recomiendan; conveniencia si no</li></ul></div><div class="bloque"><h2 class="titular">Plan de pensiones</h2><ul><li>Límite deducible: 1.500&nbsp;€/año o 30&nbsp;% de rendimientos</li><li>Comisión máx.: 0,85&nbsp;% RF · 1,30&nbsp;% mixta · 1,50&nbsp;% resto</li><li>Depositaría máx.: 0,20&nbsp;%</li><li>Rescate: rendimiento del trabajo</li></ul></div><div class="bloque"><h2 class="titular">Seguros de ahorro</h2><ul><li>PIAS: 8.000&nbsp;€/año, 240.000&nbsp;€ total</li><li>SIALP: 5.000&nbsp;€/año, garantía mín. 85&nbsp;%</li><li>Unit linked: costes de seguro + fondo</li></ul></div><div class="bloque"><h2 class="titular">Tres preguntas</h2><ul><li>¿Cuánto cuesta al año en euros?</li><li>¿Qué pasa si quiero salir?</li><li>¿Quién garantiza qué?</li></ul></div></section>
+<section class="cols">
+  <div class="col si"><span class="tag">Vale la pena</span><ul><li>Pedir el DFI y leerlo en casa</li><li>Plan de pensiones barato si tu tipo marginal es alto</li><li>Comparar con un indexado de la misma categoría</li></ul></div>
+  <div class="col no"><span class="tag">No vale la pena</span><ul><li>Fondos de la casa con gastos altos sin justificarlo</li><li>Combinados cuyo tipo alto solo cubre una parte</li><li>Productos complejos que no sabrías explicar</li></ul></div>
+  <div class="col ojo"><span class="tag">Ojo</span><ul><li>Preferentes, Bankia y Popular: lo vendido como seguro no lo era</li><li>Un 1 sobre 7 no es riesgo cero</li><li>La campaña de pensiones de diciembre es comercial</li></ul></div>
+</section>
+<section class="final">
+  <div class="principios"><div class="etq">Tres principios</div><ol><li><span class="marca">[ 01 ]</span><span>El empleado de la sucursal vende productos de su entidad; un asesor independiente no cobra del producto.</span></li><li><span class="marca">[ 02 ]</span><span>Las comisiones se pagan cada año, ganes o pierdas: tradúcelas siempre a euros.</span></li><li><span class="marca">[ 03 ]</span><span>Nunca firmes sin saber por escrito cuánto cuesta, cómo se sale y quién garantiza qué.</span></li></ol></div>
+  <div class="tarea"><div class="etq">Tu tarea · menos de 30 minutos</div><h2 class="titular">Radiografía de un producto que ya tienes</h2>
+    <ol><li>Elige un fondo, plan de pensiones o seguro de ahorro que tengas (o el que te hayan ofrecido) y descarga su documento de datos fundamentales en la web de la entidad o pídelo en la oficina.</li><li>Apunta el indicador de riesgo (1-7) y los costes totales anuales en porcentaje y en euros para tu saldo.</li><li>Busca en la web de la CNMV, en la ficha del fondo, la categoría y compara su coste con un fondo indexado de la misma categoría.</li><li>Responde por escrito las tres preguntas: coste anual en euros, qué pasa si sales mañana y quién garantiza qué.</li></ol>
+    <div class="hecho"><b>Hecho cuando:</b> Tienes en una nota el indicador de riesgo, el coste anual en euros de ese producto y la diferencia en euros frente a una alternativa más barata de la misma categoría.</div></div>
+</section>
+<section class="glosario"><div class="etq">Mini-glosario</div><dl><div><dt>Retrocesión</dt><dd>Parte de la comisión de un fondo que la gestora paga al banco que te lo vende. Prohibida en asesoramiento independiente.</dd></div><div><dt>Test de conveniencia</dt><dd>Evaluación de si tienes conocimientos y experiencia para entender un producto, cuando no hay recomendación personalizada.</dd></div><div><dt>Test de idoneidad</dt><dd>Evaluación obligatoria al recomendarte algo: objetivos, situación financiera, tolerancia al riesgo, conocimientos y experiencia.</dd></div><div><dt>Documento de datos fundamentales (DFI/KID)</dt><dd>Documento normalizado de pocas páginas con riesgo de 1 a 7, costes y escenarios. Deben dártelo antes de contratar.</dd></div><div><dt>PIAS</dt><dd>Plan individual de ahorro sistemático: seguro con hasta 8.000&nbsp;€ al año, ganancia exenta si se cobra como renta vitalicia tras cinco años.</dd></div><div><dt>SIALP</dt><dd>Seguro individual de ahorro a largo plazo: hasta 5.000&nbsp;€ al año, garantía mínima del 85&nbsp;%, ganancia exenta tras cinco años.</dd></div><div><dt>Depósito estructurado</dt><dd>Depósito cuya remuneración depende de un índice, una acción u otra referencia; puede no pagar nada.</dd></div><div><dt>Participaciones preferentes</dt><dd>Instrumento de capital perpetuo, sin garantía de depósitos, que absorbe pérdidas del banco. Se vendió a minoristas en 2009-2012.</dd></div></dl></section>
+<footer class="pie">
+  <div class="fuentes"><b>Fuentes</b> (consultadas 2026-12): CNMV, infografía MiFID II (internet.cnmv.es) · CNMV (cnmv.es) · CNMV, documento sobre la Estrategia de Inversión Minorista (cnmv.es) · BOE, Ley 35/2006 del IRPF, texto consolidado (última actualización 25-nov-2026) (boe.es) · BOE, Real Decreto-ley 29/2026, de 6 de octubre (boe.es) · BOE, Real Decreto 304/2004, Reglamento de planes y fondos de pensiones, texto consolidado (boe.es) · OCU, 3-mar-2026 (ocu.org) · Banco de España, Portal del Cliente Bancario (clientebancario.bde.es) · HelpMyCash, depósitos combinados (helpmycash.com) · Legal Today / Europa Press, informe de la Comisión de Seguimiento de Instrumentos Híbridos (legaltoday.com) · Vozpópuli (vozpopuli.com) · Yale Program on Financial Stability, BFA-Bankia restructuring 2012 (newbagehot.yale.edu) · Poder Judicial (CGPJ) (poderjudicial.es) · Junta Única de Resolución (SRB) (srb.europa.eu) · FROB, nota de prensa del 7-jun-2017 (eba.europa.eu) · Público (publico.es) · CNMV, portal del inversor (cnmv.es) · BOE, Ley 5/2019 de contratos de crédito inmobiliario (boe.es). Lista completa con enlaces en la lección.</div>
+  <div class="aviso"><b>Contenido educativo, no asesoramiento financiero personalizado.</b> Las cifras cambian (tipos, impuestos, límites): comprueba los datos vigentes antes de decidir. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
+</footer>
+</div>
+</body>
+</html>

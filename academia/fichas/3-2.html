@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acciones, bonos y cómo armar una cartera · Ficha · Academia de Finanzas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<style>
+  :root { --paper:#F2EFE9; --paper-2:#E7E2D8; --ink:#0F0F0F; --ink-2:#4A4A4A; --grey:#6E6A63; --rule:#D8D2C6;
+    --yellow:#F5C451; --yellow-ink:#8A5E00; --yellow-soft:rgba(245,196,81,.14); --green:#4ADE80; --green-ink:#0E6B3C; --green-soft:rgba(74,222,128,.14); }
+  @page { size: A4 portrait; margin: 11mm 12mm 12mm; }
+  * { box-sizing: border-box; border-radius: 0; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: 'Inter', system-ui, sans-serif; font-size: 9.6pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .hoja { width: 186mm; margin: 0 auto; padding: 8mm 0; }
+  @media print { .hoja { padding: 0; } .no-imprimir { display: none !important; } }
+  @media screen { body { padding: 0 12px; } }
+  .titular { font-family: 'Antonio', 'Arial Narrow', sans-serif; font-weight: 700; text-transform: uppercase; line-height: .9; letter-spacing: -0.02em; margin: 0; }
+  .etq { font-weight: 600; font-size: 7.4pt; letter-spacing: .12em; text-transform: uppercase; color: var(--grey); }
+  .cintillo { display: flex; justify-content: space-between; border-bottom: 1px solid var(--ink); padding-bottom: 2.5mm; }
+  .cab { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: end; padding: 5mm 0 4mm; border-bottom: 1px solid var(--ink); }
+  .cab h1 { font-size: 31pt; }
+  .idea { margin: 2.5mm 0 0; font-size: 10.5pt; font-weight: 300; max-width: 110mm; }
+  .dato { text-align: right; max-width: 70mm; }
+  .dato .cifra { font-family: 'Six Caps', 'Antonio', sans-serif; font-size: 74pt; line-height: .85; letter-spacing: .05em; white-space: nowrap; }
+  .dato .cifra span { border-bottom: 2.2mm solid var(--yellow); }
+  .dato.resuelto .cifra span { border-bottom-color: var(--green); }
+  .dato .et { font-weight: 600; font-size: 9pt; line-height: 1.25; margin-top: 2mm; }
+  .bloques { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 4mm; padding: 4mm 0; border-bottom: 1px solid var(--rule); }
+  .bloque h2 { font-size: 13pt; border-bottom: 1px solid var(--ink); padding-bottom: 1.2mm; margin-bottom: 1.5mm; }
+  ul { margin: 0; padding-left: 4mm; } li { margin: .8mm 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; padding: 4mm 0; }
+  .col { border: 1px solid var(--ink); padding: 3mm; }
+  .col .tag { display: inline-block; font-weight: 600; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: .4mm 2mm; margin-bottom: 1.5mm; }
+  .col.si { background: var(--green-soft); } .col.si .tag { background: var(--green); }
+  .col.no { background: var(--yellow-soft); } .col.no .tag { background: var(--yellow); }
+  .col.ojo .tag { background: var(--ink); color: var(--paper); }
+  .final { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5mm; padding: 1mm 0 4mm; }
+  .principios, .tarea { break-inside: avoid; }
+  .principios ol { list-style: none; margin: 1.5mm 0 0; padding: 0; }
+  .principios li { display: grid; grid-template-columns: auto 1fr; gap: 2.5mm; padding: 2mm 0; border-top: 1px solid var(--rule); font-weight: 600; font-size: 10pt; margin: 0; }
+  .marca { font-weight: 600; font-size: 7.6pt; border: 1px solid var(--ink); background: var(--green); padding: .3mm 1.2mm; height: fit-content; white-space: pre; }
+  .tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 3.5mm; }
+  .tarea h2 { font-size: 15pt; margin: 1.5mm 0 2mm; }
+  .tarea ol { margin: 0 0 2mm; padding-left: 4.5mm; }
+  .tarea .hecho { border-top: 1px solid var(--ink); padding-top: 1.5mm; }
+  .tarea .hecho b { background: var(--green); padding: 0 1mm; font-weight: 600; }
+  .glosario { border-top: 1px solid var(--ink); padding: 3mm 0; break-inside: avoid; }
+  .glosario dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 6mm; margin: 2mm 0 0; }
+  .glosario dt { font-family: 'Antonio', sans-serif; font-weight: 700; text-transform: uppercase; font-size: 10pt; }
+  .glosario dd { margin: .3mm 0 0; font-size: 8.4pt; color: var(--ink-2); line-height: 1.3; }
+  .pie { border-top: 1px solid var(--ink); padding-top: 2.5mm; font-size: 7.2pt; color: var(--ink-2); line-height: 1.35; break-inside: avoid; }
+  .pie .fuentes { margin: 1mm 0 2mm; }
+  .pie .aviso { border: 1px solid var(--ink); background: var(--yellow-soft); padding: 1.8mm 2.5mm; color: var(--ink); }
+  .volver { display: inline-block; margin: 0 0 4mm; font-size: 9pt; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<a class="volver no-imprimir" href="../leccion.html#3-2">← Volver a la lección 3-2</a>
+<div class="cintillo"><span class="etq">Academia de Finanzas · Ficha</span><span class="etq">Módulo 3 · Lección 3-2</span></div>
+<header class="cab">
+  <div><h1 class="titular">Reparte según tu horizonte y la caída que aguantas</h1><p class="idea">Qué son acciones y bonos, por qué no elegir valores sueltos y cómo repartir tu dinero según tu horizonte y las caídas que puedes aguantar.</p></div>
+  <div class="dato "><div class="cifra"><span>−26,9&nbsp;%</span></div><div class="et">peor año natural de una cartera 60/40 de EE. UU. en dólares (Vanguard, 1928-2025)</div></div>
+</header>
+<section class="bloques" style="--n:3"><div class="bloque"><h2 class="titular">Acción y bono</h2><ul><li>Acción: dividendo + revalorización; puede ir a 0</li><li>Bono: cupón + devolución al vencimiento</li><li>Tipos suben → precio del bono baja (2022: bonos de Estados zona euro −18,4&nbsp;%)</li></ul></div><div class="bloque"><h2 class="titular">Peor año natural (EE. UU., USD, 1928-2025)</h2><ul><li>100&nbsp;% bolsa: −43,3&nbsp;%</li><li>80/20: −35,1&nbsp;%</li><li>60/40: −26,9&nbsp;%</li><li>40/60: −18,7&nbsp;%</li></ul></div><div class="bloque"><h2 class="titular">Reglas de mantenimiento</h2><ul><li>Fondo de emergencia (3-6 meses) fuera de la cartera</li><li>Rebalanceo anual o si se desvía &gt; 5 puntos</li><li>Con fondos: rebalancea por traspaso, sin tributar</li></ul></div></section>
+<section class="cols">
+  <div class="col si"><span class="tag">Vale la pena</span><ul><li>2-3 fondos indexados que cubran bolsa mundial y renta fija</li><li>Aportaciones automáticas y rebalanceo anual</li><li>Invertir de golpe si soportas el riesgo; poco a poco si te ayuda a empezar</li></ul></div>
+  <div class="col no"><span class="tag">No vale la pena</span><ul><li>Concentrarte en pocas acciones sueltas</li><li>Salir y entrar del mercado según las noticias</li><li>Invertir en bolsa dinero que necesitarás en menos de 5 años</li></ul></div>
+  <div class="col ojo"><span class="tag">Ojo</span><ul><li>Las caídas dentro de un año pueden ser mayores que las del cierre del año</li><li>Datos históricos de EE. UU. e internacionales: orientativos, no garantizados</li><li>La cartera 60/10/30 es un ejemplo didáctico, no una recomendación personal</li></ul></div>
+</section>
+<section class="final">
+  <div class="principios"><div class="etq">Tres principios</div><ol><li><span class="marca">[ 01 ]</span><span>No intentes encontrar las pocas acciones ganadoras: compra el mercado entero con fondos indexados.</span></li><li><span class="marca">[ 02 ]</span><span>Tu reparto entre bolsa y renta fija depende de cuándo necesitarás el dinero y de cuánto puedes ver caer sin vender.</span></li><li><span class="marca">[ 03 ]</span><span>Rebalancea una vez al año y no intentes adivinar el mercado: perderte los mejores días sale carísimo.</span></li></ol></div>
+  <div class="tarea"><div class="etq">Tu tarea · menos de 30 minutos</div><h2 class="titular">Tu reparto, por escrito</h2>
+    <ol><li>Suma tus gastos mensuales y multiplica por 3 a 6: ese es tu fondo de emergencia, que no se invierte.</li><li>Escribe para qué y para cuándo es el dinero que sí puedes invertir (horizonte en años).</li><li>Elige un reparto orientativo (80/20, 60/40 o 40/60) y calcula en euros cuánto habría caído en su peor año histórico (−35,1&nbsp;%, −26,9&nbsp;% o −18,7&nbsp;%).</li><li>Pregúntate si verías esa cifra sin vender. Si no, baja un escalón de bolsa.</li></ol>
+    <div class="hecho"><b>Hecho cuando:</b> Tienes en una nota tu fondo de emergencia en euros, tu horizonte, tu reparto elegido y la pérdida en euros de su peor año que aceptas.</div></div>
+</section>
+<section class="glosario"><div class="etq">Mini-glosario</div><dl><div><dt>Acción</dt><dd>Parte del capital de una empresa. Da derecho a dividendos y a la revalorización, y puede perder todo su valor.</dd></div><div><dt>Bono</dt><dd>Préstamo a un Estado o empresa que paga un interés fijo (cupón) y devuelve el capital en una fecha (vencimiento).</dd></div><div><dt>Cupón</dt><dd>Interés periódico que paga un bono, normalmente un porcentaje fijo sobre su valor nominal.</dd></div><div><dt>Renta fija</dt><dd>Inversión en bonos y similares, con pagos pactados de antemano, aunque su precio de mercado varía.</dd></div><div><dt>Reparto de activos</dt><dd>Proporción de tu cartera en bolsa, renta fija y liquidez; por ejemplo, 60/40.</dd></div><div><dt>Rebalanceo</dt><dd>Volver periódicamente al reparto elegido moviendo dinero entre partes de la cartera.</dd></div><div><dt>Horizonte</dt><dd>Tiempo que falta hasta que necesites el dinero invertido.</dd></div><div><dt>Tolerancia al riesgo</dt><dd>Caída que puedes soportar sin vender ni perder el sueño, en euros y no solo en porcentaje.</dd></div></dl></section>
+<footer class="pie">
+  <div class="fuentes"><b>Fuentes</b> (consultadas 2026-12): Cambridge Associates, Decades of Data: Europe ex UK 1900-2022 (publishedresearch.cambridgeassociates.com) · MSCI, ficha del índice MSCI Eurozone Government Bond Index (msci.com) · MSCI, ficha del índice (msci.com) · MSCI, ficha del índice MSCI EMU (EUR) (msci.com) · Trackinsight, A terrible year for bonds (trackinsight.com) · Bessembinder, H. (2018), Do stocks outperform Treasury bills?, Journal of Financial Economics 129(3) (econpapers.repec.org) · W. P. Carey School of Business, Arizona State University (news.wpcarey.asu.edu) · Vanguard, Model portfolio allocation (tabla reproducida por Walnut Invest) (walnutinvest.com) · Vanguard, Investor education (investor.vanguard.com) · Vanguard Research, Cost averaging: Invest now or temporarily hold your cash? (2023) (corporate.vanguard.com) · J.P. Morgan Asset Management, nota de prensa del Guide to Retirement 2025 (am.jpmorgan.com) · J.P. Morgan Asset Management, Guide to Retirement (am.jpmorgan.com) · Chase / J.P. Morgan, Reasons to stay invested (chase.com). Lista completa con enlaces en la lección.</div>
+  <div class="aviso"><b>Contenido educativo, no asesoramiento financiero personalizado.</b> Las cifras cambian (tipos, impuestos, límites): comprueba los datos vigentes antes de decidir. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
+</footer>
+</div>
+</body>
+</html>

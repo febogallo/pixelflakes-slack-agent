@@ -161,7 +161,7 @@
       "narracion": [
         "Ahora como inversor: doce mil setecientos veinte euros sobre trescientos mil son un cuatro coma dos por ciento bruto, en línea con lo que publica idealista para Madrid.",
         "Resta un mes vacío, impuesto de bienes inmuebles, comunidad, seguro de impago y reparaciones, y divide entre todo lo que pusiste: queda un dos coma nueve por ciento.",
-        "Si alquilas como vivienda habitual, Hacienda te deja reducir parte del rendimiento; con una reducción del cincuenta por ciento y un tipo marginal del treinta, quedas en un dos coma seis.",
+        "Si alquilas como vivienda habitual, Hacienda te deja deducir la amortización y reducir parte del rendimiento; con una reducción del cincuenta por ciento y un tipo marginal del treinta, quedas en un dos coma seis.",
         "Y eso sin derramas, sin un inquilino que deje de pagar y sin contar tus horas."
       ],
       "visual": {
@@ -170,7 +170,7 @@
           {"texto": "Bruta 4,2 %", "detalle": "12.720 € / 300.000 €", "tono": "neutro", "en": 0},
           {"texto": "Gastos −3.570 €/año", "detalle": "Vacío, IBI, comunidad, seguro, reparaciones", "tono": "duele", "en": 1},
           {"texto": "Neta 2,9 %", "detalle": "9.150 € / 321.000 € invertidos", "tono": "neutro", "en": 1},
-          {"texto": "Tras IRPF ≈ 2,6 %", "detalle": "Reducción 50 % y marginal 30 %", "tono": "neutro", "en": 2},
+          {"texto": "Tras IRPF ≈ 2,6 %", "detalle": "Amortización, reducción 50 % y marginal 30 %", "tono": "neutro", "en": 2},
           {"texto": "Riesgos aparte", "detalle": "Derramas, impagos, tu tiempo", "tono": "duele", "en": 3}
         ]
       }
@@ -352,7 +352,7 @@
     ],
     "vale_la_pena": ["Comprar si vas a quedarte muchos años y la cuota cabe con holgura", "Mantener el fondo de emergencia intacto tras la entrada", "Diversificar el ladrillo con fondos cotizados de socimis/REIT"],
     "no_vale_la_pena": ["Estirarte al máximo de financiación por miedo a quedarte fuera", "Comprar para alquilar mirando solo la rentabilidad bruta", "Concentrar todo tu patrimonio en un único piso"],
-    "ojo": ["Aval ICO para menores de 35: hasta el 20 % del préstamo, prorrogado hasta 31-12-2027; ayuda con la entrada, no con los impuestos", "Las bonificaciones fiscales y los programas de la Comunidad cambian: compruébalos en comunidad.madrid antes de firmar", "La reducción en IRPF por alquiler de vivienda habitual depende de la fecha del contrato y de sus condiciones (ver lección 3-3)"]
+    "ojo": ["Aval ICO para menores de 35: hasta el 20 % del préstamo, prorrogado hasta 31-12-2027; ayuda con la entrada, no con los impuestos", "Las bonificaciones fiscales y los programas de la Comunidad cambian: compruébalos en comunidad.madrid antes de firmar", "Reducción en IRPF por alquiler de vivienda: en contratos desde el 1-12-2026 (RDL 29/2026) va del 15 % al 100 % según renta, zona y edad del inquilino; 50 % en un primer alquiler a precio de mercado"]
   },
   "glosario": [
     {"termino": "Euríbor", "definicion": "Tipo de interés al que se prestan los bancos europeos a un plazo; el de 12 meses es la referencia de casi todas las hipotecas variables en España."},
@@ -368,9 +368,12 @@
     {"termino": "Apalancamiento", "definicion": "Invertir con dinero prestado: multiplica las ganancias y también las pérdidas sobre tu propio dinero."}
   ],
   "fuentes": [
+    {"dato": "Euríbor a un año, media de noviembre de 2026: 3,314 % (3,239 % en octubre; +1,097 puntos en 12 meses)", "fuente": "Banco de España, nota de prensa del 1-dic-2026", "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-115.pdf", "consultado": "2026-12"},
     {"dato": "Euríbor 12M media de noviembre de 2026: 3,314 %; diciembre provisional 3,317 %", "fuente": "euribor.com.es (con datos del Banco de España)", "url": "https://euribor.com.es/euribor-noviembre-2026/", "consultado": "2026-12"},
     {"dato": "Medias mensuales del euríbor 2021-2026 (−0,504 % ene. 2021; 4,160 % oct. 2023; 2,081 % mayo 2025; 3,247 % sept. 2026)", "fuente": "euribor.com.es, históricos anuales", "url": "https://www.euribor.com.es/valores/historico/2026", "consultado": "2026-12"},
     {"dato": "El BCE subió tipos en 2026 por el repunte de la inflación energética", "fuente": "OCU", "url": "https://www.ocu.org/inversiones/invertir/mercados-y-divisas/articulos/2026/06/subida-tipos-impacto-ahorro-credito-inversiones", "consultado": "2026-12"},
+    {"dato": "ITP 6 % general; bonificación del 10 % de la cuota para vivienda habitual de valor ≤ 250.000 €; 4 % familias numerosas (incompatible con la bonificación); AJD general 0,75 %", "fuente": "Comunidad de Madrid, beneficios fiscales en ITP y AJD", "url": "https://www.comunidad.madrid/node/76222", "consultado": "2026-12"},
+    {"dato": "Rebajas anunciadas en octubre de 2026 para menores de 40 (ITP 4 % hasta 450.000 €, AJD 0,4 %) previstas para los presupuestos de 2027: no vigentes en 2026", "fuente": "Forbes España, 5-oct-2026", "url": "https://forbes.es/?p=1036715", "consultado": "2026-12"},
     {"dato": "ITP general 6 % en Madrid; bonificación del 10 % para vivienda habitual ≤ 250.000 €; AJD 0,75 %; proyecto 2027 aún no vigente", "fuente": "Guía Fiscal (DLeg 1/2010 de la Comunidad de Madrid)", "url": "https://guiafiscal.es/patrimonio/itp/madrid/", "consultado": "2026-12"},
     {"dato": "Precio de oferta en Madrid capital: 6.547 €/m² en julio de 2026 (máximo 6.619 €/m² en abril)", "fuente": "idealista vía Merca2", "url": "https://www.merca2.es/2026/08/05/precio-vivienda-madrid-distritos-julio-2430696/", "consultado": "2026-12"},
     {"dato": "Alquiler en Madrid capital: 23,2 €/m²/mes en julio de 2026 (idealista)", "fuente": "Moncloa.com con datos de idealista", "url": "https://www.moncloa.com/2026/08/04/precio-alquiler-madrid-julio-record-3410180/", "consultado": "2026-12"},
@@ -381,9 +384,10 @@
     {"dato": "Reparto de gastos de la hipoteca: el banco paga notaría, registro y gestoría; la tasación, el cliente", "fuente": "Banco de España, Portal del Cliente Bancario", "url": "https://clientebancario.bde.es/pcb/es/blog/que-gastos-te-toca-pagar-cuando-contratas-una-hipoteca-.html", "consultado": "2026-12"},
     {"dato": "Prórroga de la línea de avales ICO para primera vivienda hasta el 31-12-2027; cubre hasta el 20 % del préstamo para menores de 35", "fuente": "BOE de 2 de julio de 2026 y HelpMyCash", "url": "https://www.helpmycash.com/blog/se-amplian-los-avales-ico-hasta-2027-para-facilitar-el-acceso-a-vivienda-a-jovenes-y-familias/", "consultado": "2026-12"},
     {"dato": "Programa Mi Primera Vivienda de la Comunidad de Madrid: ampliado a 12 entidades para 2026", "fuente": "Qué! / Comunidad de Madrid", "url": "https://www.que.es/2026/10/22/mi-primera-vivienda-12-entidades/", "consultado": "2026-12"},
-    {"dato": "Reducciones del rendimiento por alquiler de vivienda habitual según fecha y condiciones del contrato", "fuente": "Agencia Tributaria", "url": "https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/tributacion-arrendador-viviendas-otros-inmuebles/calculo-rendimiento-alquiler-inmueble/reduccion-rendimiento-aplicable-vivienda-habitual.html", "consultado": "2026-12"},
+    {"dato": "Nueva reducción del rendimiento por alquiler de vivienda (art. 23.2 LIRPF) para contratos celebrados desde el 1-12-2026: 50 % en primer alquiler con renta ≥ índice de referencia, hasta 100 % si es inferior; contratos de 26-5-2023 a 1-12-2026 mantienen el régimen anterior (50 % general, 60/70/90 % en casos tasados). Convalidado el 12-nov-2026", "fuente": "BOE, Real Decreto-ley 29/2026, art. 6", "url": "https://www.boe.es/boe/dias/2026/10/07/pdfs/BOE-A-2026-20823.pdf", "consultado": "2026-12"},
+    {"dato": "Amortización deducible del 3 % del valor de construcción y reducciones del rendimiento por alquiler de vivienda habitual según fecha y condiciones del contrato", "fuente": "Agencia Tributaria", "url": "https://sede.agenciatributaria.gob.es/Sede/vivienda-otros-inmuebles/tributacion-arrendador-viviendas-otros-inmuebles/calculo-rendimiento-alquiler-inmueble/reduccion-rendimiento-aplicable-vivienda-habitual.html", "consultado": "2026-12"},
     {"dato": "Régimen de las SOCIMI: obligación de distribuir el 80 % del beneficio por arrendamiento", "fuente": "Ley 11/2009 (BOE, texto consolidado)", "url": "https://www.boe.es/buscar/pdf/2009/BOE-A-2009-17000-consolidado.pdf", "consultado": "2026-12"},
-    {"dato": "Reglamento europeo de financiación participativa: advertencia a inversores no experimentados por encima de 1.000 € o el 5 % del patrimonio", "fuente": "Reglamento (UE) 2020/1503, EUR-Lex", "url": "https://eur-lex.europa.eu/eli/reg/2020/1503/oj/eng", "consultado": "2026-12"},
+    {"dato": "Reglamento europeo de financiación participativa: advertencia a inversores no experimentados que superen la mayor de estas cifras: 1.000 € o el 5 % de su patrimonio", "fuente": "Reglamento (UE) 2020/1503, EUR-Lex", "url": "https://eur-lex.europa.eu/eli/reg/2020/1503/oj/eng", "consultado": "2026-12"},
     {"dato": "Regla orientativa de cuota hipotecaria entre el 30 y el 35 % de los ingresos netos", "fuente": "Bankinter, blog de finanzas personales", "url": "https://www.bankinter.com/blog/finanzas-personales/parte-salario-espanoles-pagar-hipoteca", "consultado": "2026-12"},
     {"dato": "Ofertas de hipoteca fija en torno al 2,75 % TIN / 3,58 % TAE y variables con diferenciales desde euríbor + 0,49 % (noviembre de 2026)", "fuente": "Rankia vía Demócrata", "url": "https://www.democrata.es/actualidad/hipotecas-mas-baratas-diciembre-2026-comparativa-intereses-cuotas-condiciones-bancos/", "consultado": "2026-12"}
   ]
