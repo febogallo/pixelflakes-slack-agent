@@ -18,6 +18,12 @@ function titulo(capa, v, apar) {
   capa.append(h); apar.push({ en: 0, el: h, modo: 'golpe' });
   return h;
 }
+// Reduce el cuerpo de letra hasta que el texto quepa en su caja (cifras largas, palabras largas)
+function encajar(nodo, ancho, alto) {
+  let fs = parseFloat(getComputedStyle(nodo).fontSize), i = 0;
+  const pasa = () => nodo.scrollWidth > (ancho ?? nodo.clientWidth) + 1 || (alto && nodo.offsetHeight > alto);
+  while (pasa() && fs > 9 && i++ < 40) { fs *= 0.93; nodo.style.fontSize = fs + 'px'; }
+}
 function ancla(el_, pos, al = 'cb', ox = 0, oy = 0, grupo) { return { el: el_, pos, al, ox, oy, grupo }; }
 
 /* ───────────── portada ───────────── */
@@ -28,6 +34,7 @@ function portada(v, ctx) {
     el('h1', { class: 'pt-titular titular' }, v.titular || ''),
     v.sub ? el('p', { class: 'pt-sub' }, v.sub) : null);
   capa.append(caja_);
+  encajar(caja_.querySelector('.pt-titular'), caja_.clientWidth, ctx.escenario.clientHeight * 0.62);
   [...caja_.children].forEach((n, k) => apar.push({ en: 0, el: n, modo: 'wipe', retardo: k * 0.18 }));
 
   e3d.fijarBase([0, 7.5, 22], [0, 0.4, 0]);
@@ -58,6 +65,7 @@ function cifra(v, ctx) {
     el('div', { class: 'cf-etiqueta' }, v.etiqueta || ''),
     v.nota ? el('p', { class: 'cf-nota' }, v.nota) : null);
   capa.append(caja_);
+  encajar(caja_.firstChild, caja_.clientWidth);
   const e0 = en(v);
   [...caja_.children].forEach((n, k) => apar.push({ en: e0, el: n, modo: k ? 'wipe' : 'golpe', retardo: k * 0.25 }));
 
@@ -112,19 +120,20 @@ function barras(v, ctx) {
     const lab = el('div', { class: 'br-etiqueta', style: { width: `${du * 100 * 0.94}%` } }, b.etiqueta || '');
     const val_ = el('div', { class: `br-valor tono-${tono(b.tono)}` }, conUnidad(val, v.unidad));
     capa.append(lab, val_);
+    encajar(lab);
     const yLab = val < 0 ? yCero : yCero;
     anclas.push(ancla(lab, new THREE.Vector3(xs[i], lo < 0 ? e3d.enPlano(0.5, vBot, z0).y : yLab, 0), 'ct', 0, 10));
     const yTop = val >= 0 ? yCero + h : yCero;
-    anclas.push(ancla(val_, new THREE.Vector3(xs[i], yTop, -d / 2), 'cb', 0, -8));
+    anclas.push(ancla(val_, new THREE.Vector3(xs[i], yTop, -d), 'cb', 0, -10));
     apar.push({ en: ei, el: lab, modo: 'golpe' }, { en: ei, el: val_, modo: 'golpe', retardo: 0.6 });
   });
   return { grupo: g, apar, anclas, deriva: 0.9 };
 }
 
 /* ───────────── curvas ───────────── */
-function ticks(lo, hi, n = 4) {
-  const span = hi - lo || 1; const raw = span / n; const mag = Math.pow(10, Math.floor(Math.log10(raw)));
-  const paso = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => span / s <= n) || mag * 10;
+function ticks(lo, hi, n = 4, entero = false) {
+  const span = hi - lo || 1; const raw = span / n; const mag = Math.max(entero ? 1 : 0, Math.pow(10, Math.floor(Math.log10(raw))));
+  const paso = (entero ? [1, 2, 5, 10] : [1, 2, 2.5, 5, 10]).map(m => m * mag).find(s => span / s <= n) || mag * 10;
   const a = Math.floor(lo / paso) * paso, b = Math.ceil(hi / paso) * paso;
   const out = []; for (let x = a; x <= b + paso * 1e-6; x += paso) out.push(+x.toFixed(10));
   return out;
@@ -143,7 +152,8 @@ function curvas(v, ctx) {
   let ymin = Math.min(...ysAll), ymax = Math.max(...ysAll);
   if (ymin >= 0 && ymin < ymax * 0.55) ymin = 0;
   const ty = ticks(ymin, ymax, compacto ? 3 : 4); ymin = ty[0]; ymax = ty[ty.length - 1];
-  const tx = ticks(xmin, xmax, compacto ? 4 : 6).filter(x => x >= xmin - 1e-9 && x <= xmax + 1e-9);
+  const tx = ticks(xmin, xmax, compacto ? 4 : 6, xsAll.every(Number.isInteger)).filter(x => x >= xmin - 1e-9 && x <= xmax + 1e-9);
+  const anios = xmin >= 1800 && xmax <= 2300;
   const U0 = compacto ? 0.13 : 0.11, U1 = 0.78, V0 = 0.80, V1 = 0.27;
   const z0 = e3d.planoZ(0);
   const P = (x, y, z = 0) => { const p = e3d.enPlano(U0 + (U1 - U0) * (x - xmin) / ((xmax - xmin) || 1), V0 + (V1 - V0) * (y - ymin) / ((ymax - ymin) || 1), z0); p.z = z; return p; };
@@ -160,7 +170,7 @@ function curvas(v, ctx) {
     anclas.push(ancla(t_, P(xmin, y, -0.3), 'rc', -8, 0)); apar.push({ en: 0, el: t_, modo: 'golpe' });
   });
   tx.forEach((x, k) => {
-    const t_ = el('div', { class: 'cv-tick num' }, numES(x)); capa.append(t_);
+    const t_ = el('div', { class: 'cv-tick num' }, anios ? String(Math.round(x * 100) / 100).replace('.', ',') : numES(x)); capa.append(t_);
     anclas.push(ancla(t_, P(x, ymin, 0), 'ct', 0, 6)); apar.push({ en: 0, el: t_, modo: 'golpe' });
   });
   if (v.ejeX) {
@@ -175,7 +185,7 @@ function curvas(v, ctx) {
     const tb = tubo(pts, compacto ? 0.075 : 0.06, col); g.add(tb);
     const filete = t === 'duele' || t === 'resuelto';
     let ci = null;
-    if (filete || S.length === 1) { ci = cinta(pts, yb, t ? col : COLOR.ink, t ? 0.22 : 0.07); ci.position.z = -0.05 - i * 0.02; g.add(ci); }
+    if (filete || S.length === 1) { ci = cinta(pts, yb, t ? col : COLOR.ink, t ? 0.22 : 0.045); ci.position.z = -0.05 - i * 0.02; g.add(ci); }
     const ei = en(s), D = 2.2, PAS = Math.min(24, (pts.length - 1) * 2);
     apar.push({ en: ei, dur: D, pasos: PAS, fn: (q) => { avanceTubo(tb, q); if (ci) avanceCinta(ci, q); } });
     const fin = pts[pts.length - 1];
@@ -183,7 +193,7 @@ function curvas(v, ctx) {
     const lab = el('div', { class: `cv-serie tono-${t || 'neutro'}` },
       el('span', { class: 'cv-muestra', style: { background: col } }), el('b', {}, s.nombre || ''), el('span', { class: 'num' }, conUnidad(+ult, v.unidad)));
     capa.append(lab);
-    anclas.push(ancla(lab, fin, 'lc', 10, 0, 'series'));
+    anclas.push(ancla(lab, fin, 'lc', 10, 0, 'curva'));
     apar.push({ en: ei, el: lab, modo: 'golpe', retardo: D });
     const punto = caja(0.22, 0.22, 0.22, t || 'tinta'); punto.position.copy(fin).add(new THREE.Vector3(0, -0.11, 0)); g.add(punto);
     apar.push({ en: ei, obj: punto, modo: 'golpe', retardo: D });
@@ -194,7 +204,7 @@ function curvas(v, ctx) {
     const cub = caja(0.26, 0.26, 0.26, 'tinta'); cub.position.copy(p).add(new THREE.Vector3(0, -0.13, 0));
     g.add(pin, cub);
     const lab = el('div', { class: 'cv-marca' }, m.texto || ''); capa.append(lab);
-    anclas.push(ancla(lab, p.clone().add(new THREE.Vector3(0, 0.9, 0)), 'cb', 0, -4, 'marcas'));
+    anclas.push(ancla(lab, p.clone().add(new THREE.Vector3(0, 0.9, 0)), 'cb', 0, -4, 'curva'));
     const ei = en(m);
     apar.push({ en: ei, obj: pin, modo: 'golpe' }, { en: ei, obj: cub, modo: 'golpe' }, { en: ei, el: lab, modo: 'wipe' });
   });
@@ -244,7 +254,7 @@ function reparto(v, ctx) {
 
 /* ───────────── comparativa ───────────── */
 function comparativa(v, ctx) {
-  const { capa, e3d } = ctx; const apar = []; const anclas = [];
+  const { capa, e3d, compacto } = ctx; const apar = []; const anclas = [];
   titulo(capa, v, apar);
   if (v.titulo) capa.classList.add('con-titulo');
   const g = new THREE.Group();
@@ -260,8 +270,8 @@ function comparativa(v, ctx) {
     apar.push({ en: 0, el: col.firstChild, modo: 'golpe' });
     [...col.querySelectorAll('li')].forEach((li, i) => apar.push({ en: en(L.puntos[i]), el: li, modo: 'wipe' }));
     // pila 3D: un bloque por punto
-    const x = e3d.enPlano(s ? 0.545 : 0.455, 0.88, e3d.planoZ(0)).x;
-    const hB = 0.62, w = 0.95;
+    const x = e3d.enPlano(s ? (compacto ? 0.521 : 0.553) : (compacto ? 0.479 : 0.447), 0.88, e3d.planoZ(0)).x;
+    const hB = compacto ? 0.55 : 0.7, w = compacto ? 0.42 : 1.25;
     (L.puntos || []).slice(0, 4).forEach((p, i) => {
       const b = caja(w, hB, w, t); b.position.set(x, suelo + i * hB, -w / 2);
       g.add(b); apar.push({ en: en(p), obj: b, modo: 'crece', dur: 0.4, pasos: 4 });
@@ -358,8 +368,8 @@ function mapa_riesgo(v, ctx) {
     const x = Math.max(0, Math.min(10, +p.x || 0)), y = Math.max(0, Math.min(10, +p.y || 0));
     const t = tono(p.tono);
     const base = P(x, 0, -0.1), top = P(x, y, -0.1);
-    const pil = caja(0.1, Math.max(0.02, top.y - base.y), 0.1, 'tinta', { filete: null }); pil.position.copy(base); g.add(pil);
-    const cub = caja(0.48, 0.48, 0.48, t === 'neutro' ? 'tinta' : t); cub.position.copy(top).add(new THREE.Vector3(0, -0.24, 0)); g.add(cub);
+    const pil = caja(0.07, Math.max(0.02, top.y - base.y), 0.07, 'gris', { filete: null }); pil.position.copy(base); g.add(pil);
+    const cub = caja(0.5, 0.5, 0.5, t); cub.position.copy(top).add(new THREE.Vector3(0, -0.25, 0)); g.add(cub);
     const ei = en(p);
     apar.push({ en: ei, obj: pil, modo: 'crece', dur: 0.4, pasos: 4 }, { en: ei, obj: cub, modo: 'golpe', retardo: 0.4 });
     const derecha = x > 7.2;
@@ -415,6 +425,7 @@ function pildora(v, ctx) {
     el('div', { class: 'pl-texto titular' }, v.texto || ''),
     v.firma ? el('div', { class: 'pl-firma' }, v.firma) : null);
   capa.append(caja_);
+  encajar(caja_.firstChild, caja_.clientWidth, ctx.escenario.clientHeight * 0.6);
   apar.push({ en: 0, el: caja_.firstChild, modo: 'golpe', retardo: 0.15 });
   if (caja_.children[1]) apar.push({ en: 0, el: caja_.children[1], modo: 'wipe', retardo: 0.6 });
   e3d.fijarBase([0, 3, 21], [0, 0, 0]);

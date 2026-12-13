@@ -28,6 +28,9 @@ export function idDesdeURL() {
   return null;
 }
 
+// Espacio duro entre cifra y unidad (1.500 €, 3,2 %)
+export function nb(s) { return String(s).replace(/(\d) (€|%|años|meses|días)/g, '$1\u00A0$2'); }
+
 // HTML seguro
 export function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -44,7 +47,7 @@ export function el(tag, attrs = {}, ...hijos) {
     else if (k === 'style' && typeof v === 'object') Object.assign(n.style, v);
     else n.setAttribute(k, v === true ? '' : v);
   }
-  for (const h of hijos.flat()) if (h != null && h !== false) n.append(h.nodeType ? h : document.createTextNode(h));
+  for (const h of hijos.flat(Infinity)) if (h != null && h !== false) n.append(h.nodeType ? h : document.createTextNode(nb(h)));
   return n;
 }
 

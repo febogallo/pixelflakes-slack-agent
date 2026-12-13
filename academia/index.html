@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academia de Finanzas · Dinero con criterio</title>
+<meta name="description" content="Finanzas personales e inversión desde cero, para quien vive en España. Lecciones cortas, quiz, caso Madrid y ficha imprimible.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/portada.css">
+</head>
+<body class="pag-portada">
+<div class="cintillo-sitio">
+  <span class="etiqueta">Academia de Finanzas</span>
+  <span class="etiqueta">5 módulos · 13 lecciones</span>
+</div>
+
+<header class="cabecera">
+  <div class="cab-ante antetitulo">Dinero con criterio · España</div>
+  <h1 class="cab-titular titular">Academia de<br>Finanzas</h1>
+  <p class="cab-intro">Finanzas personales e inversión desde cero hasta tener criterio propio. Lecciones de cinco a siete minutos con números reales, un caso en Madrid, un quiz y una ficha para imprimir.</p>
+  <div class="progreso-global" id="progreso">
+    <div class="pg-cifras">
+      <div><span class="pg-num" id="pgVistas">0</span><span class="etiqueta">lecciones vistas de <span id="pgTotal">13</span></span></div>
+      <div><span class="pg-num" id="pgNota">—</span><span class="etiqueta">nota media del quiz</span></div>
+    </div>
+    <div class="pg-barra" id="pgBarra" aria-hidden="true"></div>
+    <a class="boton primario" id="pgSeguir" href="leccion.html#1-1">Empezar por la lección 1-1</a>
+  </div>
+</header>
+
+<p class="aviso aviso-portada"><strong>Contenido educativo, no asesoramiento financiero personalizado.</strong> Las cifras (tipos, impuestos, límites) cambian: cada lección indica sus fuentes y la fecha de consulta. Antes de decidir, comprueba los datos vigentes y tu situación personal.</p>
+
+<main>
+  <section class="modulos" id="modulos" aria-label="Módulos y lecciones"></section>
+
+  <section class="como" aria-labelledby="como-t">
+    <h2 class="sec-tit titular" id="como-t">Cómo se usa</h2>
+    <ol class="como-pasos">
+      <li><span class="marca">[ 01 ]</span><div><b>Mira la lección.</b> Cinco a siete minutos. Funciona con audio o en modo lectura, con subtítulos.</div></li>
+      <li><span class="marca">[ 02 ]</span><div><b>Haz el quiz.</b> Preguntas con números, como las decisiones reales. Se guarda tu mejor nota en este navegador.</div></li>
+      <li><span class="marca">[ 03 ]</span><div><b>Haz la tarea.</b> Menos de treinta minutos y con un criterio claro de «hecho».</div></li>
+      <li><span class="marca">[ 04 ]</span><div><b>Guarda la ficha.</b> Una hoja A4 para imprimir con lo esencial y las fuentes.</div></li>
+    </ol>
+  </section>
+
+  <section class="glosario-global" aria-labelledby="glo-t">
+    <div class="glo-cab">
+      <h2 class="sec-tit titular" id="glo-t">Glosario</h2>
+      <label class="glo-buscar"><span class="visualmente-oculto">Buscar en el glosario</span>
+        <input type="search" id="gloBuscar" placeholder="Buscar término…" autocomplete="off"></label>
+    </div>
+    <p class="glo-cuenta etiqueta" id="gloCuenta"></p>
+    <dl class="glo-lista" id="gloLista"></dl>
+  </section>
+</main>
+
+<footer class="pie-portada">
+  <hr class="filete">
+  <p><strong>Aviso.</strong> Esta academia es material educativo general. No tiene en cuenta tu situación, no recomienda productos concretos y no sustituye a un asesor financiero o fiscal registrado. Rentabilidades pasadas no garantizan rentabilidades futuras.</p>
+  <p class="etiqueta">Academia de Finanzas · Dinero con criterio · España</p>
+</footer>
+
+<script type="module" src="js/portada.js"></script>
+</body>
+</html>

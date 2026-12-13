@@ -71,7 +71,8 @@ async function iniciar() {
   if (!lec) return sinLeccion();
   L = lec;
   document.title = `${L.titulo} · Academia de Finanzas`;
-  const [tiempos, hayAudio] = await Promise.all([cargarJSON(`tiempos/${id}.json`), existe(`audio/${id}.mp3`)]);
+  const tiempos = await cargarJSON(`tiempos/${id}.json`);
+  const hayAudio = tiempos ? await existe(`audio/${id}.mp3`) : false;
   LT = lineaTemporal(L, hayAudio ? tiempos : null);
   let audio = null;
   if (LT.real && hayAudio) {
@@ -514,6 +515,7 @@ function tarjetaFin() {
       el('div', { class: 'fin-principios' }, el('div', { class: 'etiqueta' }, 'Tres principios'),
         el('ol', {}, (L.principios || []).map((p, i) => el('li', {}, el('span', { class: 'marca tono-resuelto' }, `[ 0${i + 1} ]`), el('span', {}, p))))),
       el('div', { class: 'fin-tarea' }, el('div', { class: 'etiqueta' }, 'Tu tarea'), el('div', { class: 'titular fin-tarea-tit' }, t.titulo || ''),
+        (t.pasos || []).length ? el('ol', {}, t.pasos.map(p => el('li', {}, p))) : null,
         t.hecho_cuando ? el('p', {}, el('b', {}, 'Hecho cuando: '), t.hecho_cuando) : null)),
     el('div', { class: 'fin-botones' },
       el('button', { class: 'boton primario', type: 'button', onclick: () => window.__abrirPestana('quiz') }, 'Hacer el quiz'),

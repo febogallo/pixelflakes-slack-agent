@@ -38,7 +38,7 @@
           { "fecha": "2016-2022", "texto": "Tipo del BCE al 0 %", "tono": "duele", "en": 2 },
           { "fecha": "2016", "texto": "Letras con rentabilidad negativa", "tono": "duele", "en": 3 },
           { "fecha": "2023", "texto": "Letras rozan el 4 %", "tono": "neutro", "en": 4 },
-          { "fecha": "Dic. 2026", "texto": "Letra a 12 meses: 3,1 %", "tono": "resuelto", "en": 4 }
+          { "fecha": "Dic. 2026", "texto": "Letra a 12 meses: ≈ 3,1 %", "tono": "resuelto", "en": 4 }
         ]
       }
     },
@@ -335,7 +335,7 @@
   },
   "glosario": [
     { "termino": "Tipo marginal", "definicion": "Porcentaje de impuesto que pagas por el último euro que ganas; determina cuánto ahorras al reducir tu base." },
-    { "termino": "Letra del Tesoro", "definicion": "Deuda del Estado a menos de un año que se compra a descuento y se cobra completa al vencimiento." },
+    { "termino": "Letra del Tesoro", "definicion": "Deuda del Estado a un año o menos que se compra a descuento y se cobra completa al vencimiento." },
     { "termino": "Participaciones preferentes", "definicion": "Deuda perpetua de un banco sin vencimiento, sin fondo de garantía y de riesgo elevado; no apta para ahorradores sin experiencia." },
     { "termino": "Bien tangible", "definicion": "Objeto físico (sellos, arte, vino) vendido como inversión. Su valor depende de que alguien lo compre después." },
     { "termino": "Traspaso entre fondos", "definicion": "Cambiar tu inversión de un fondo a otro sin pagar impuestos en ese momento; el impuesto llega al reembolsar." },
@@ -343,7 +343,7 @@
     { "termino": "Comisión total anual", "definicion": "Suma de gestión, depósito y otros gastos corrientes de un fondo, expresada en porcentaje del dinero invertido." }
   ],
   "fuentes": [
-    { "dato": "Letras del Tesoro: subasta del 1 de diciembre de 2026, 12 meses 3,096 % marginal; tipo de depósito del BCE 2,50 %", "fuente": "Raisin (con datos del Tesoro)", "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/", "consultado": "2026-12" },
+    { "dato": "Letras del Tesoro a 12 meses, subasta del 1 de diciembre de 2026: tipo medio 3,071 %, tipo marginal 3,096 %, precio medio 96,931", "fuente": "Tesoro Público, resultado de las últimas subastas de Letras", "url": "https://www.tesoro.es/deuda-publica/subastas/resultado-ultimas-subastas/letras-del-tesoro", "consultado": "2026-12" },
     { "dato": "Letras a 6 y 12 meses rozando el 4 % en 2023", "fuente": "El Independiente", "url": "https://www.elindependiente.com/economia/2023/10/03/la-rentabilidad-de-las-letras-a-6-y-12-meses-vuelve-a-rozar-el-4/amp/", "consultado": "2026-12" },
     { "dato": "Letras españolas con rendimiento negativo por primera vez", "fuente": "Fundssociety", "url": "https://www.fundssociety.com/es/?p=20674", "consultado": "2026-12" },
     { "dato": "Emisión de Letras a 6 y 12 meses con tipos negativos en marzo de 2016", "fuente": "Bankinter", "url": "https://www.bankinter.com/blog/lo-ultimo/emision-letras-tesoro-espana-marzo-2016", "consultado": "2026-12" },

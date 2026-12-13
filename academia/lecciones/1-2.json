@@ -65,7 +65,7 @@
       "chip": "Cuatro años",
       "narracion": [
         "Encadenados, esos cuatro años suman una subida de precios de algo más del quince por ciento.",
-        "Lo que en diciembre de dos mil veintiuno costaba diez mil euros, hoy cuesta unos once mil quinientos.",
+        "Lo que en diciembre de dos mil veintiuno costaba diez mil euros, en diciembre de dos mil veinticinco costaba unos once mil quinientos.",
         "Dicho al revés: tus diez mil euros quietos compran lo que entonces se compraba con ocho mil seiscientos setenta y cinco."
       ],
       "visual": {
@@ -738,7 +738,7 @@
     {
       "dato": "Inflación anual de diciembre de 2024: 2,8 %",
       "fuente": "INE, nota de prensa IPC diciembre 2024",
-      "url": "https://ine.es/dyngs/Prensa/IPC1224.pdf",
+      "url": "https://ine.es/dyngs/Prensa/IPC1224.htm",
       "consultado": "2026-12"
     },
     {
@@ -763,6 +763,18 @@
       "dato": "Cálculos propios: acumulado 2022-2025 = 1,057 x 1,031 x 1,028 x 1,029 = 1,1528; interés compuesto, regla del 72 y comisiones con fórmulas estándar de anualidad (aportación mensual, tipo anual equivalente convertido a mensual)",
       "fuente": "Elaboración propia a partir de los datos del INE",
       "url": "https://www.ine.es/dyngs/Prensa/IPC1225.htm",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Gastos medios de los fondos españoles de renta variable internacional en 2024: gastos repercutidos de unos 832 M€ sobre un patrimonio medio de unos 57.000 M€, en torno al 1,4-1,5 % anual (cálculo propio; solo comisión de gestión ≈ 1,1 %)",
+      "fuente": "CNMV, Estadísticas de IIC, cuarto trimestre de 2024, cuadros 2.4.9 y de patrimonio",
+      "url": "https://www.cnmv.es/DocPortal/Estadisticas/IIC/Estadisticas_IIC_2024_4T.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Fondos indexados de bolsa mundial comercializados en España con costes totales en torno al 0,1-0,3 % anual",
+      "fuente": "OCU, El fondo de acciones más barato del mundo (noviembre de 2025)",
+      "url": "https://www.ocu.org/inversiones/invertir/fondos/articulos/2025/11/el-fondo-de-acciones-mas-barato-del-mundo",
       "consultado": "2026-12"
     }
   ]

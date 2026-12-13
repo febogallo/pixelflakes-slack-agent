@@ -183,15 +183,15 @@
       "chip": "Caso Nueva Rumasa",
       "narracion": [
         "Otro fracaso que duele al pequeño ahorrador: Nueva Rumasa.",
-        "Entre dos mil ocho y dos mil diez el grupo emitió pagarés a particulares con un interés garantizado que se cita en torno al ocho por ciento anual.",
-        "En dos mil once llegaron los impagos y el concurso, y la acusación habla de más de cuatro mil inversores y más de trescientos millones de euros captados.",
+        "Desde dos mil nueve el grupo emitió pagarés para particulares con intereses de entre el ocho y el diez por ciento anual.",
+        "En dos mil once llegaron los impagos y el concurso. Según la Audiencia Nacional, más de cuatro mil inversores pusieron más de trescientos treinta millones de euros.",
         "Aquellos pagarés no eran un depósito ni los cubría el fondo de garantía.",
         "Una rentabilidad alta sin explicación suele ser el precio de un riesgo que no te han enseñado."
       ],
       "visual": {
         "titulo": "Señales que ya conoces",
         "items": [
-          { "texto": "Rentabilidad alta garantizada", "detalle": "En torno al 8 % anual", "tono": "duele", "en": 1 },
+          { "texto": "Rentabilidad alta garantizada", "detalle": "Del 8 al 10 % anual", "tono": "duele", "en": 1 },
           { "texto": "Sin fondo de garantía", "detalle": "No era un depósito", "tono": "duele", "en": 3 },
           { "texto": "Nadie explica de dónde sale", "detalle": "Esa es la pregunta", "tono": "neutro", "en": 4 }
         ]
@@ -334,14 +334,14 @@
           "Mercadona: 1.729 M€ de beneficio en 2025 sobre 41.858 M€ de ventas; reinvirtió el 80 %",
           "Vanguard: propiedad de sus fondos y costes bajos (0,11 % frente a 0,59 %, EE. UU., 2024)",
           "Berkshire Hathaway: el float de los seguros, unos 176.000 M$ a cierre de 2025",
-          "Costco: las cuotas de socio son cerca de la mitad del beneficio operativo (análisis, 2026)"
+          "Costco: las cuotas de socio equivalen a cerca de la mitad del beneficio operativo (ejercicio 2025: 5.323 de 10.383 M$)"
         ]
       },
       {
         "titulo": "Casos de fracaso",
         "puntos": [
           "Banco Popular (2017): fuga de depósitos y venta por 1 € al Santander",
-          "Nueva Rumasa (2011): pagarés en torno al 8 % que dejaron de pagarse",
+          "Nueva Rumasa (2011): pagarés al 8-10 % que dejaron de pagarse",
           "Abengoa (2015): preconcurso con unos 9.000 M€ de deuda bruta financiera",
           "Pescanova (2013): concurso con deuda de miles de millones de euros",
           "Kodak: inventó la cámara digital en 1975 y entró en concurso (Capítulo 11) en enero de 2012"
@@ -377,20 +377,21 @@
   "fuentes": [
     { "dato": "Inditex 2025: ventas 39.864 M€, beneficio neto 6.220 M€, publicado el 11 de marzo de 2026", "fuente": "Forbes España", "url": "https://forbes.es/economia/887848/inditex-logra-beneficio-record-de-6-220-millones-en-2025-un-6-mas-con-ventas-de-39-864-millones-32/", "consultado": "2026-12" },
     { "dato": "Inditex: posición financiera neta de 10.958 M€ a 31-1-2026", "fuente": "Modaes", "url": "https://www.modaes.com/empresa/inditex-hace-menos-caja-eleva-solo-en-89-millones-su-posicion-financiera-neta-en-2025", "consultado": "2026-12" },
-    { "dato": "Inditex: fondo de maniobra operativo de −6.147 M€ a octubre de 2025", "fuente": "Resultados de Inditex de nueve meses del ejercicio 2025", "url": "https://www.hispanidad.com/uploads/s1/13/93/61/4/resultados-de-inditex-en-los-nueve-primeros-meses-de-su-ejercicio-fiscal-2025.pdf", "consultado": "2026-12" },
+    { "dato": "Inditex: fondo de maniobra operativo de −6.147 M€ a 31 de octubre de 2025 (existencias 4.499, deudores 1.180, acreedores corrientes −11.826) y posición financiera neta de 11.268 M€", "fuente": "Inditex, Resultados 9M2025 (documento oficial, copia en Hispanidad)", "url": "https://www.hispanidad.com/uploads/s1/13/93/61/4/resultados-de-inditex-en-los-nueve-primeros-meses-de-su-ejercicio-fiscal-2025.pdf", "consultado": "2026-12" },
     { "dato": "Inditex entre las compañías del IBEX 35 sin deuda neta", "fuente": "Forbes España", "url": "https://forbes.es/empresas/646007/inditex-logista-e-indra-las-unicas-companias-del-ibex-35-sin-deuda-neta/", "consultado": "2026-12" },
     { "dato": "Mercadona 2025: facturación 41.858 M€, beneficio neto 1.729 M€, reinversión 1.383 M€ y dividendos 346 M€", "fuente": "elDiario.es", "url": "https://www.eldiario.es/comunitat-valenciana/economia/mercadona-gano-1-729-millones-euros-2025-alcanzo-28-5-cuota-mercado-alcanzar-41-500-milloones_1_13054918.html", "consultado": "2026-12" },
     { "dato": "Vanguard: primer fondo indexado a 31-8-1976, ~11 M$ captados frente a 50-150 M$ esperados; costes medios 2024 indexados 0,11 % y activos 0,59 % (Morningstar)", "fuente": "Vanguard", "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html", "consultado": "2026-12" },
     { "dato": "Estructura de propiedad de Vanguard (los fondos son de los inversores y poseen la gestora) y primer fondo accesible a particulares", "fuente": "Money", "url": "https://money.com/money/5505122/jack-bogle-obituary", "consultado": "2026-12" },
     { "dato": "Banco Popular: el BCE lo declaró inviable por estrés de liquidez el 6-6-2017; venta al Santander por 1 € el 7-6-2017; depositantes protegidos", "fuente": "Junta Única de Resolución", "url": "https://www.srb.europa.eu/node/315", "consultado": "2026-12" },
     { "dato": "Banco Popular: salida de 9.331 M€ de depósitos en abril y mayo de 2017", "fuente": "Diari de Tarragona (datos de la AEB)", "url": "https://www.diaridetarragona.com/economia/139815/el-popular-sufrio-una-fuga-de-depositos-de-9300-millones-los-dos-meses-antes-de-su-venta-20170721-0007-bldt201707210007.html", "consultado": "2026-12" },
-    { "dato": "Fondo de garantía de depósitos: hasta 100.000 € por depositante y entidad", "fuente": "Raisin", "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/", "consultado": "2026-12" },
-    { "dato": "Nueva Rumasa: pagarés con interés garantizado del 8 % entre 2008 y 2010", "fuente": "Europa Press / Iustel", "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1050973", "consultado": "2026-12" },
-    { "dato": "Nueva Rumasa: acusación sobre 4.110 inversores y 337,3 M€ captados; 8 de 13 sociedades emisoras nunca pagaron", "fuente": "Europa Press / Iustel", "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1053570", "consultado": "2026-12" },
+    { "dato": "Fondo de garantía de depósitos: hasta 100.000 € por depositante y entidad", "fuente": "Banco de España, Portal del Cliente Bancario", "url": "https://clientebancario.bde.es/pcb/es/blog/cuanto-cubre-el-fgd-.html", "consultado": "2026-12" },
+    { "dato": "Nueva Rumasa: primera emisión de pagarés en 2009 al 8 % anual; emisiones posteriores del 8 al 10 %", "fuente": "Público, cronología de Nueva Rumasa", "url": "https://www.publico.es/actualidad/nueva-rumasa-queda-borde-suspension-pagos.html", "consultado": "2026-12" },
+    { "dato": "Nueva Rumasa: al menos 4.110 inversores y 337.377.450,60 € captados con pagarés entre febrero de 2009 y febrero de 2011 (hechos recogidos por la Audiencia Nacional, mayo de 2025)", "fuente": "Poder Judicial, Audiencia Nacional, nota de 30 de mayo de 2025", "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-siete-anos-y-cuatro-meses-de-carcel-a-seis-hijos-del-empresario-Jose-Maria-Ruiz-Mateos-por-la-estafa-de-Nueva-Rumasa", "consultado": "2026-12" },
+    { "dato": "Berkshire Hathaway: float de seguros de unos 176.000 M$ a cierre de 2025 (5.000 M$ más que en 2024)", "fuente": "Berkshire Hathaway, nota de resultados de 2025 (Business Wire, 28-2-2026)", "url": "https://www.businesswire.com/news/home/20260228505745/en/", "consultado": "2026-12" },
     { "dato": "Berkshire Hathaway: float de seguros de unos 176.000 M$ a cierre de 2025", "fuente": "Insurance Business", "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/berkshire-hathaways-2025-operating-earnings-slip-as-insurance-underwriting-drops-566943.aspx", "consultado": "2026-12" },
     { "dato": "Kodak: primera cámara digital en 1975 (Steve Sasson) y Capítulo 11 el 19-1-2012", "fuente": "CBC", "url": "https://www.cbc.ca/1.1291452", "consultado": "2026-12" },
     { "dato": "Abengoa: preconcurso en 2015 con unos 9.000 M€ de deuda bruta financiera", "fuente": "Público", "url": "https://www.publico.es/economia/abengoa-meses-cerrar-acuerdo-acreedores.html", "consultado": "2026-12" },
     { "dato": "Pescanova: concurso de acreedores en 2013", "fuente": "Público", "url": "https://www.publico.es/actualidad/pescanova-declara-concurso-acreedores-y.html", "consultado": "2026-12" },
-    { "dato": "Costco: cuotas de socio, en torno al 50 % del beneficio operativo en el ejercicio 2026 (cifra aproximada de un análisis)", "fuente": "Mitrade", "url": "https://www.mitrade.com/insights/news/live-news/article-8-2298176-20261206", "consultado": "2026-12" }
+    { "dato": "Costco, ejercicio cerrado el 31-8-2025: cuotas de socio 5.323 M$ y beneficio operativo 10.383 M$ (≈ 51 %)", "fuente": "Costco, resultados del cuarto trimestre y del ejercicio 2025 (nota oficial)", "url": "https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Operating-Results/default.aspx", "consultado": "2026-12" }
   ]
 }

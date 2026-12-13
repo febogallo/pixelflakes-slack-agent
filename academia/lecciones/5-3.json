@@ -161,7 +161,7 @@
         "Y ahora, el plan que cierra el curso, en siete pasos y en este orden.",
         "Uno: conoce tus números, lo que ingresas, lo que gastas y lo que ahorras, como vimos en la primera lección.",
         "Dos: elimina la deuda cara, como la de la tarjeta de crédito, porque pagarla es una rentabilidad segura.",
-        "Tres: monta tu fondo de emergencia, varios meses de gastos en algo líquido y seguro.",
+        "Tres: monta tu fondo de emergencia, de tres a seis meses de gastos esenciales en algo líquido y seguro.",
         "Cuatro: define objetivos con plazo, porque lo que necesitas dentro de cinco años no se invierte como lo de dentro de treinta."
       ],
       "visual": {
@@ -180,7 +180,7 @@
           },
           {
             "texto": "3 · Fondo de emergencia",
-            "detalle": "Líquido y seguro",
+            "detalle": "3 a 6 meses, líquido",
             "en": 3
           },
           {
@@ -460,7 +460,7 @@
         "puntos": [
           "1 · Conoce tus números",
           "2 · Elimina la deuda cara",
-          "3 · Fondo de emergencia",
+          "3 · Fondo de emergencia: 3 a 6 meses de gastos esenciales",
           "4 · Objetivos y plazos",
           "5 · Aportación automática a una cartera diversificada y barata",
           "6 · Optimiza costes e impuestos",
@@ -587,9 +587,9 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Letra a 12 meses en torno al 3,1 % y fondo de garantía de 100.000 € por depositante y entidad",
-      "fuente": "Raisin (con datos del Tesoro)",
-      "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/",
+      "dato": "Fondo de emergencia: entre tres y seis meses de gastos fijos, en una cuenta con liquidez inmediata",
+      "fuente": "Banco de España, guía de gestión de las finanzas personales / verificación de Maldita.es",
+      "url": "https://maldita.es/malditobulo/20231213/banco-de-espana-dinero-efectivo-doce-meses/",
       "consultado": "2026-12"
     }
   ]

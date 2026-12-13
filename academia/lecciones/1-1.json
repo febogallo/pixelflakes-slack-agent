@@ -9,7 +9,7 @@
       "tipo": "portada",
       "chip": "Gancho",
       "narracion": [
-        "Cobras dos mil ciento cincuenta euros al mes y el día veinte ya no sabes dónde están.",
+        "Cobras dos mil cien euros al mes y el día veinte ya no sabes dónde están.",
         "No es falta de cabeza: es que nadie te ha enseñado a mirar tu dinero como un mapa.",
         "Hoy aprendes a leer tu nómina, a repartirla, a pagarte primero y a montar el colchón que te deja dormir tranquilo. Sin eso, invertir es construir sobre arena."
       ],
@@ -25,7 +25,7 @@
       "narracion": [
         "Empezamos por la nómina. Tu contrato dice treinta y tres mil euros brutos al año, pero eso no es lo que cobras.",
         "Al bruto le quitan tu parte de la Seguridad Social, alrededor del seis y medio por ciento, y la retención a cuenta del impuesto sobre la renta.",
-        "Para Lucía, una madrileña de veintinueve años sin hijos, quedan unos dos mil ciento cincuenta euros netos al mes, en doce pagas. Es una cifra aproximada: tu retención depende de tu situación.",
+        "Para Lucía, una madrileña de veintinueve años sin hijos, quedan unos dos mil cien euros netos al mes, en doce pagas. Es una cifra aproximada: tu retención depende de tu situación.",
         "Haz siempre las cuentas con el neto. Es lo único que puedes gastar."
       ],
       "visual": {
@@ -53,7 +53,7 @@
           "tono": "resuelto",
           "puntos": [
             {
-              "texto": "≈ 2.150 € al mes",
+              "texto": "≈ 2.100 € al mes",
               "en": 2
             },
             {
@@ -74,28 +74,28 @@
       "narracion": [
         "Ahora, a dónde va ese dinero. Una regla orientativa muy conocida es la de cincuenta, treinta, veinte.",
         "Cincuenta por ciento para necesidades: casa, comida, transporte, suministros. Treinta para deseos: ocio, viajes, caprichos. Veinte para ahorrar y pagar deudas.",
-        "Sobre dos mil ciento cincuenta euros, son mil setenta y cinco, seiscientos cuarenta y cinco y cuatrocientos treinta.",
+        "Sobre dos mil cien euros, son mil cincuenta, seiscientos treinta y cuatrocientos veinte.",
         "Piénsala como una brújula, no como una ley."
       ],
       "visual": {
-        "titulo": "Regla 50 / 30 / 20 sobre 2.150 €",
-        "centro": "2.150 €",
+        "titulo": "Regla 50 / 30 / 20 sobre 2.100 €",
+        "centro": "2.100 €",
         "partes": [
           {
-            "etiqueta": "Necesidades 1.075 €",
-            "valor": 1075,
+            "etiqueta": "Necesidades 1.050 €",
+            "valor": 1050,
             "tono": "neutro",
             "en": 1
           },
           {
-            "etiqueta": "Deseos 645 €",
-            "valor": 645,
+            "etiqueta": "Deseos 630 €",
+            "valor": 630,
             "tono": "neutro",
             "en": 1
           },
           {
-            "etiqueta": "Ahorro y deuda 430 €",
-            "valor": 430,
+            "etiqueta": "Ahorro y deuda 420 €",
+            "valor": 420,
             "tono": "resuelto",
             "en": 2
           }
@@ -107,9 +107,9 @@
       "chip": "El alquiler",
       "narracion": [
         "En Madrid esa brújula se desvía, casi siempre por el mismo sitio: el alquiler.",
-        "Según los portales inmobiliarios, un piso en la capital ronda los dos mil euros al mes o más. Lucía paga mil ciento cincuenta por uno pequeño.",
-        "Con comida, transporte y suministros, sus necesidades suman mil ochocientos euros, casi el ochenta y cuatro por ciento de lo que cobra.",
-        "Le quedan doscientos cincuenta para ocio y apenas cien para ahorrar.",
+        "En idealista, en octubre de dos mil veintiséis, alquilar en la capital costaba unos veintitrés euros por metro cuadrado: ochenta metros, unos mil ochocientos setenta al mes. Lucía paga mil ciento cincuenta por uno pequeño.",
+        "Con comida, transporte y suministros, sus necesidades suman mil ochocientos euros, casi el ochenta y seis por ciento de lo que cobra.",
+        "Le quedan doscientos para ocio y apenas cien para ahorrar.",
         "No gasta mal: la regla no conoce los precios de aquí. Adáptala, pero con una condición: el ahorro no puede ser lo que sobra."
       ],
       "visual": {
@@ -118,7 +118,7 @@
         "barras": [
           {
             "etiqueta": "Necesidades · regla",
-            "valor": 1075,
+            "valor": 1050,
             "tono": "neutro",
             "en": 0
           },
@@ -130,19 +130,19 @@
           },
           {
             "etiqueta": "Deseos · regla",
-            "valor": 645,
+            "valor": 630,
             "tono": "neutro",
             "en": 0
           },
           {
             "etiqueta": "Deseos · real",
-            "valor": 250,
+            "valor": 200,
             "tono": "neutro",
             "en": 3
           },
           {
             "etiqueta": "Ahorro · regla",
-            "valor": 430,
+            "valor": 420,
             "tono": "neutro",
             "en": 0
           },
@@ -161,13 +161,13 @@
       "chip": "Tasa de ahorro",
       "narracion": [
         "Esa fotografía tiene un nombre: tasa de ahorro. Es lo que apartas, dividido entre lo que cobras.",
-        "Lucía aparta cien euros de dos mil ciento cincuenta: menos del cinco por ciento.",
-        "Un primer objetivo realista es el diez por ciento, doscientos quince euros al mes. Y si el alquiler se come más de la mitad del sueldo, recortar cafés no basta: toca atacar ese gasto grande o subir ingresos."
+        "Lucía aparta cien euros de dos mil cien: menos del cinco por ciento.",
+        "Un primer objetivo realista es el diez por ciento, doscientos diez euros al mes. Y si el alquiler se come más de la mitad del sueldo, recortar cafés no basta: toca atacar ese gasto grande o subir ingresos."
       ],
       "visual": {
-        "valor": "4,7 %",
+        "valor": "4,8 %",
         "etiqueta": "Tasa de ahorro de Lucía",
-        "nota": "Objetivo inicial: 10 % = 215 € al mes",
+        "nota": "Objetivo inicial: 10 % = 210 € al mes",
         "tono": "duele",
         "en": 1
       }
@@ -236,7 +236,7 @@
         "Segunda prioridad: el colchón, o fondo de emergencia. Es dinero para que un despido, una avería o una factura grande no te obliguen a endeudarte.",
         "La referencia habitual es entre tres y seis meses de gastos esenciales, no de sueldo. Los esenciales de Lucía son mil ochocientos euros.",
         "Tres meses son cinco mil cuatrocientos euros, y seis meses, diez mil ochocientos.",
-        "Con doscientos quince euros al mes, el primer tramo le llevaría algo más de dos años. Es lento, y está bien: cada mes cuenta.",
+        "Con doscientos diez euros al mes, el primer tramo le llevaría algo más de dos años. Es lento, y está bien: cada mes cuenta.",
         "Si eres autónomo o tu sector es inestable, apunta al extremo alto."
       ],
       "visual": {
@@ -371,19 +371,19 @@
   },
   "caso_madrid": {
     "titulo": "Lucía, 29 años, en un piso pequeño de Madrid",
-    "texto": "Lucía es analista en una empresa de Madrid. Su contrato dice treinta y tres mil euros brutos al año; tras cotizar a la Seguridad Social, alrededor del seis y medio por ciento, y con la retención del impuesto sobre la renta, le quedan unos dos mil ciento cincuenta euros netos al mes en doce pagas (cifra aproximada para una soltera sin hijos). Paga mil ciento cincuenta euros de alquiler por un piso pequeño y otros seiscientos cincuenta en comida, transporte y suministros. Le quedan doscientos cincuenta para ocio y cien para ahorrar: una tasa de ahorro del cuatro coma siete por ciento. Además arrastra tres mil euros en una tarjeta revolving, a una TAE de ejemplo del veinticuatro por ciento. Su plan: bajar el ocio a cien euros y destinar doscientos cincuenta al mes a la tarjeta, los cien que aparta más los ciento cincuenta que libera, hasta cancelarla en unos catorce meses. Después subirá el ahorro a doscientos quince euros al mes, hasta reunir cinco mil cuatrocientos euros de colchón. Es un caso ilustrativo, no un consejo personalizado.",
+    "texto": "Lucía es analista en una empresa de Madrid. Su contrato dice treinta y tres mil euros brutos al año; tras cotizar a la Seguridad Social, alrededor del seis y medio por ciento, y con la retención del impuesto sobre la renta, le quedan unos dos mil cien euros netos al mes en doce pagas (cifra aproximada para una soltera sin hijos). Paga mil ciento cincuenta euros de alquiler por un piso pequeño y otros seiscientos cincuenta en comida, transporte y suministros. Le quedan doscientos para ocio y cien para ahorrar: una tasa de ahorro del cuatro coma ocho por ciento. Además arrastra tres mil euros en una tarjeta revolving, a una TAE de ejemplo del veinticuatro por ciento. Su plan: bajar el ocio a cien euros y destinar doscientos al mes a la tarjeta, los cien que aparta más los cien que libera, hasta cancelarla en unos dieciocho meses. Después subirá el ahorro a doscientos diez euros al mes, hasta reunir cinco mil cuatrocientos euros de colchón. Es un caso ilustrativo, no un consejo personalizado.",
     "numeros": [
       {
         "etiqueta": "Neto mensual (aprox.)",
-        "valor": "2.150 €"
+        "valor": "2.100 €"
       },
       {
         "etiqueta": "Necesidades reales",
-        "valor": "1.800 € (84 %)"
+        "valor": "1.800 € (86 %)"
       },
       {
         "etiqueta": "Tasa de ahorro actual",
-        "valor": "4,7 %"
+        "valor": "4,8 %"
       },
       {
         "etiqueta": "Colchón de 3 meses",
@@ -462,8 +462,8 @@
   "ficha": {
     "titular": "Tu mapa del dinero",
     "dato_gigante": {
-      "valor": "4,7 %",
-      "etiqueta": "Tasa de ahorro de Lucía: aparta 100 € de 2.150 € netos"
+      "valor": "4,8 %",
+      "etiqueta": "Tasa de ahorro de Lucía: aparta 100 € de 2.100 € netos"
     },
     "bloques": [
       {
@@ -553,15 +553,15 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Alquiler en Madrid capital en 2026: entre unos 2.000 y 2.300 € al mes según la fuente y metodología",
-      "fuente": "Spotahome (índice primer trimestre de 2026) y Madrid Informa / eldiario.es",
-      "url": "https://www.spotahome.com/l/es-indice-precios-q1-2026-madrid",
+      "dato": "Alquiler en Madrid capital en octubre de 2026: 23,4 €/m² al mes (precio de oferta); 80 m² ≈ 1.870 €",
+      "fuente": "idealista, informe de precios del alquiler de octubre de 2026 (3 de noviembre de 2026)",
+      "url": "https://www.idealista.com/news/inmobiliario/vivienda/2026/11/03/921672-el-precio-del-alquiler-en-espana-sube-un-5-6-anual-en-octubre",
       "consultado": "2026-12"
     },
     {
-      "dato": "Alquilar un piso en Madrid cuesta 2.288 € al mes de media (análisis de anuncios)",
-      "fuente": "Madrid Informa / eldiario.es",
-      "url": "https://madridinforma.eldiario.es/?p=50597",
+      "dato": "Neto mensual estimado para 33.000 € brutos en Madrid, soltera sin hijos, 12 pagas: ≈ 2.090-2.120 € (cálculo propio con escala de retenciones, escalas estatal y de Madrid 2026 y 6,5 % de cotización; contraste con calculadora: 2.110 €)",
+      "fuente": "Elaboración propia; Talent.com, calculadora de IRPF Comunidad de Madrid 2026",
+      "url": "https://es.talent.com/tax-calculator/Comunidad+de+Madrid-2750",
       "consultado": "2026-12"
     },
     {

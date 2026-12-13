@@ -86,7 +86,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .cf-nota { font-size: var(--fs-peq); color: var(--ink-2); margin: .6em 0 0; max-width: 90%; line-height: 1.35; }
 
 /* barras */
-.br-etiqueta { font-weight: 600; font-size: var(--fs-peq); line-height: 1.2; text-align: center; }
+.br-etiqueta { font-weight: 600; font-size: var(--fs-peq); line-height: 1.2; text-align: center; overflow-wrap: normal; }
 .br-valor { font-family: var(--f-titular); font-weight: 700; font-size: clamp(14px, 2.7cqw, 38px); line-height: 1; white-space: nowrap; letter-spacing: -0.01em; }
 .br-valor.tono-duele { color: var(--yellow-ink); }
 .br-valor.tono-resuelto { color: var(--green-ink); }
@@ -110,7 +110,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .rp-pct { font-family: var(--f-titular); font-weight: 700; font-size: 1.45em; min-width: 2.6em; }
 .rp-et { font-weight: 400; }
 .rp-val { display: block; color: var(--grey); font-size: .8em; }
-.rp-centro { font-family: var(--f-titular); font-weight: 700; text-transform: uppercase; font-size: clamp(12px, 2.2cqw, 30px); line-height: .95; text-align: center; max-width: 15cqw; }
+.rp-centro { font-family: var(--f-titular); font-weight: 700; text-transform: uppercase; font-size: clamp(11px, 1.9cqw, 26px); line-height: .95; text-align: center; max-width: 10.5cqw; }
 
 /* comparativa */
 .cmp-col { position: absolute; top: 8%; width: 37%; }
@@ -140,7 +140,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 
 /* mapa de riesgo */
 .mr-eje { font-size: var(--fs-lab); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; }
-.mr-punto { font-size: var(--fs-peq); font-weight: 600; line-height: 1.15; background: var(--paper); padding: .1em .3em; max-width: 22cqw; }
+.mr-punto { font-size: var(--fs-peq); font-weight: 600; line-height: 1.15; background: var(--paper); padding: .1em .3em; max-width: 26cqw; }
 .mr-punto.tono-duele { box-shadow: none; border-left: 3px solid var(--yellow); }
 .mr-punto.tono-resuelto { border-left: 3px solid var(--green); }
 
@@ -158,14 +158,15 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .pl-firma { margin-top: 1.1em; font-size: var(--fs-lab); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
 
 /* cierre */
-.ci-principios { position: absolute; left: var(--pad); top: 8%; width: 47%; }
+.ci-principios { position: absolute; left: var(--pad); top: 50%; transform: translateY(-50%); width: 47%; }
 .ci-principios .etiqueta, .ci-tarea .etiqueta { font-size: var(--fs-lab); margin-bottom: .6em; }
 .ci-principios ol { list-style: none; margin: 0; padding: 0; }
-.ci-principios li { display: grid; grid-template-columns: auto auto 1fr; gap: .7em; align-items: start; padding: .6em 0; border-top: 1px solid var(--rule); font-size: var(--fs-cuerpo); line-height: 1.25; font-weight: 600; }
-.ci-hueco { width: max(12px, 2.1cqw); height: max(12px, 2.1cqw); margin-top: .05em; }
-.ci-num { font-family: var(--f-cuerpo); font-size: var(--fs-lab); font-weight: 600; color: var(--grey); padding-top: .2em; }
-.ci-tarea { position: absolute; right: var(--pad); top: 8%; width: 38%; background: var(--paper-2); border: 1px solid var(--ink); padding: 2.2cqw; }
-.ci-tarea-tit { font-size: clamp(15px, 2.6cqw, 34px); margin-bottom: .45em; }
+.ci-principios li { display: grid; grid-template-columns: auto auto 1fr; gap: .7em; align-items: start; padding: .75em 0; border-top: 1px solid var(--rule); font-size: clamp(11px, 2.05cqw, 27px); line-height: 1.2; font-weight: 600; }
+.ci-principios li:last-child { border-bottom: 1px solid var(--rule); }
+.ci-hueco { width: max(12px, 2.3cqw); height: max(12px, 2.3cqw); margin-top: .05em; }
+.ci-num { font-family: var(--f-cuerpo); font-size: var(--fs-lab); font-weight: 600; color: var(--grey); padding-top: .25em; }
+.ci-tarea { position: absolute; right: var(--pad); top: 50%; transform: translateY(-50%); width: 39%; background: var(--paper-2); border: 1px solid var(--ink); padding: 2.4cqw; }
+.ci-tarea-tit { font-size: clamp(15px, 3.1cqw, 42px); line-height: .95; margin-bottom: .45em; }
 .ci-pasos { margin: 0 0 .6em; padding-left: 1.3em; font-size: var(--fs-peq); line-height: 1.3; }
 .ci-pasos li { margin: .2em 0; }
 .ci-hecho { font-size: var(--fs-peq); line-height: 1.3; border-top: 1px solid var(--ink); padding-top: .5em; }
@@ -181,12 +182,19 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .compacto .fl-detalle { display: none; }
 .compacto .pt-texto { width: 60%; }
 .compacto .cf-texto { width: 64%; }
-.compacto .cmp-puntos li { padding: .3em 0; gap: .4em; }
-.compacto .cmp-col { width: 39%; }
+.compacto .cmp-puntos li { padding: .22em 0; gap: .4em; line-height: 1.18; }
+.compacto .cmp-col { top: 6%; }
+.compacto.con-titulo .cmp-col, .compacto .con-titulo .cmp-col { top: 17%; }
+.compacto .cmp-rotulo { margin-bottom: .35em; }
 .compacto .ci-principios li { padding: .35em 0; gap: .45em; }
 .compacto .ci-tarea { padding: 8px; }
 .compacto .ci-hecho { display: none; }
-.compacto .rp-leyenda li { padding: .25em 0; }
+.compacto .rp-leyenda { top: 56%; left: 54%; }
+.compacto .rp-leyenda li { padding: .12em 0; font-size: 10.5px; }
+.compacto .rp-pct { font-size: 1.3em; min-width: 2.4em; }
+.compacto .rp-val { display: none; }
+.compacto .cmp-vs { display: none; }
+.compacto .cmp-col { width: 40.5%; }
 .compacto .cv-serie { max-width: 22cqw; }
 
 /* Sin 3D / sin WebGL */
@@ -232,7 +240,9 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .fin-cuerpo { display: grid; grid-template-columns: 1.15fr 1fr; gap: 4cqw; flex: 1; }
 .fin-principios ol { list-style: none; margin: 8px 0 0; padding: 0; }
 .fin-principios li { display: grid; grid-template-columns: auto 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid var(--rule); font-weight: 600; font-size: clamp(14px, 1.8cqw, 20px); line-height: 1.3; }
-.fin-tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 16px; }
+.fin-tarea { background: var(--paper-2); border: 1px solid var(--ink); padding: 16px; align-self: start; }
+.fin-tarea ol { margin: 0 0 10px; padding-left: 20px; font-size: 15px; line-height: 1.4; }
+.fin-tarea li { margin: 4px 0; }
 .fin-tarea-tit { font-size: clamp(20px, 3cqw, 36px); margin: 8px 0 10px; }
 .fin-tarea p { margin: 0; font-size: 15px; }
 .fin-botones { display: flex; gap: 8px; flex-wrap: wrap; }

@@ -9,6 +9,7 @@
   --paso: steps(3, end);
 }
 *, *::before, *::after { box-sizing: border-box; border-radius: 0; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--paper); color: var(--ink);

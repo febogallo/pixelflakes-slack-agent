@@ -316,7 +316,7 @@
           },
           {
             "etiqueta": "S&P 500 · 2007",
-            "valor": 5.4,
+            "valor": 5.5,
             "tono": "neutro",
             "en": 1
           },
@@ -497,7 +497,7 @@
         "En criptomonedas, por si se disparan"
       ],
       "correcta": 2,
-      "explicacion": "Con horizonte de 2 años no hay tiempo para recuperarse de una caída: dos de los ejemplos de la lección tardaron más de 5 años. Histórico no es garantizado, y una sola empresa o una cripto añaden aún más riesgo."
+      "explicacion": "Con horizonte de 2 años no hay tiempo para recuperarse de una caída: tres de los cuatro ejemplos de la lección tardaron más de 5 años en recuperar el máximo. Histórico no es garantizado, y una sola empresa o una cripto añaden aún más riesgo."
     },
     {
       "pregunta": "Tienes 40.000 € ahorrados y 30.000 € están en acciones de la empresa donde trabajas. ¿Cuál es el principal problema?",

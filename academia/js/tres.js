@@ -30,7 +30,7 @@ export class Escena3D {
     this.ponerCamara(this.base);
     this.escena = new THREE.Scene();
     this.escena.background = new THREE.Color(COLOR.paper);
-    this.escena.fog = new THREE.Fog(COLOR.paper, 30, 70);
+    this.escena.fog = new THREE.Fog(COLOR.paper, 22, 46);
     this.grupo = null;
     this.w = 16; this.h = 9;
     try {
@@ -105,7 +105,7 @@ export class Escena3D {
 /* ───────── Primitivas ───────── */
 
 const matCache = () => new Map();
-function basico(color, extra = {}) { return new THREE.MeshBasicMaterial({ color: new THREE.Color(color), ...extra }); }
+function basico(color, extra = {}) { return new THREE.MeshBasicMaterial({ color: new THREE.Color(color), polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1, ...extra }); }
 export function lineaMat(color = COLOR.ink, opacity = 1) {
   return new THREE.LineBasicMaterial({ color: new THREE.Color(color), transparent: opacity < 1, opacity });
 }
@@ -138,10 +138,11 @@ export function cilindro(r, h, tono = 'neutro', seg = 40) {
 }
 
 // Retícula de suelo en y, con filetes finos
-export function reticula(y, tam = 60, div = 60, color = COLOR.rule) {
+export function reticula(y, tam = 48, div = 24, color = COLOR.rule) {
+  tam = 48; div = 24;
   const g = new THREE.GridHelper(tam, div, new THREE.Color(color), new THREE.Color(color));
   g.position.y = y;
-  g.material.transparent = true; g.material.opacity = 0.9;
+  g.material.transparent = true; g.material.opacity = 0.75;
   return g;
 }
 
