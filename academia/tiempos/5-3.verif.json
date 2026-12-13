@@ -1,0 +1,352 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Hay un dato incómodo: el inversor medio gana menos que los propios fondos en los que invierte.",
+  "oido": "Hay un dato incómodo. El inversor medio gana menos que los propios fondos en los que invierte."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "No porque los fondos sean malos, sino porque entra tarde y sale pronto.",
+  "oido": "No porque los fondos sean malos, sino porque entra tarde y sale pronto."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Hoy veremos los sesgos que nos pasan factura y, para cerrar el curso, el plan completo en siete pasos.",
+  "oido": "Hoy veremos los sesgos que nos pasan factura y para cerrar el curso, el plan completo en 7 pasos."
+ },
+ {
+  "e": 0,
+  "i": 3,
+  "parecido": 0.824,
+  "texto": "Sin grandilocuencia: un plan sencillo que puedas mantener.",
+  "oido": "Sin gran diluencia, un plan sencillo que puedas mantener."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 0.9,
+  "texto": "El informe de Morningstar llamado Mind the Gap compara lo que ganan los fondos con lo que ganan de verdad quienes los compran, según cuándo meten y sacan su dinero.",
+  "oido": "El informe de Morningstar llamado Mint Tech App compara lo que ganan los fondos con lo que ganan de verdad quienes los compran, según cuando meten y sacan su dinero."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 0.971,
+  "texto": "En los diez años hasta diciembre de dos mil veinticinco, en fondos de Estados Unidos, los fondos rindieron un nueve coma nueve por ciento anual y el inversor medio, un ocho coma siete.",
+  "oido": "En los 10 años, hasta diciembre de 2025, en fondos de Estados Unidos, los fondos rindieron un 9,9% anual y el inversor medio, un 8,7%."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Son uno coma dos puntos al año perdidos por entrar y salir a destiempo.",
+  "oido": "Son 1,2 puntos al año perdidos por entrar y salir a destiempo."
+ },
+ {
+  "e": 1,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Con diez mil euros, a ese ritmo y en diez años, serían unos veinticinco mil setecientos frente a unos veintitrés mil: más de dos mil seiscientos euros de diferencia.",
+  "oido": "Con 10.000 euros, a ese ritmo y en 10 años, serían unos 25.700 frente a unos 23.000, más de 2.600 euros de diferencia."
+ },
+ {
+  "e": 1,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Es un ejemplo, no una promesa, y es un dato de Estados Unidos, pero la psicología es la misma aquí.",
+  "oido": "Es un ejemplo, no una promesa, y es un dato de Estados Unidos, pero la psicología es la misma aquí."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 0.889,
+  "texto": "El primer sesgo es la aversión a la pérdida.",
+  "oido": "El primer sesgo es la versión a la pérdida."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 0.957,
+  "texto": "Los estudios clásicos de Kahneman y Tversky sitúan el dolor de perder en torno al doble de lo que alegra ganar lo mismo.",
+  "oido": "Los estudios clásicos de Kahneman y Tebersky situan el dolor de perder en torno al doble de lo que alegra ganar lo mismo."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Por eso vendes en la caída para que deje de doler, y justo ahí conviertes una pérdida sobre el papel en una pérdida real.",
+  "oido": "Por eso vendes en la caída para que deje de doler y justo ahí conviertes una pérdida sobre el papel en una pérdida real."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Si el plan sigue siendo el mismo, la caída por sí sola no es motivo para cambiarlo.",
+  "oido": "Si el plan sigue siendo el mismo, la caída por sí sola no es motivo para cambiarlo."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Hay más sesgos, y casi todos van de la mano.",
+  "oido": "Hay más sesgos y casi todos van de la mano."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "El exceso de confianza: en un estudio clásico de Barber y Odean, de mil novecientos noventa y uno a mil novecientos noventa y seis, los hogares que más operaban ganaron un once coma cuatro por ciento anual.",
+  "oido": "El exceso de confianza, en un estudio clásico de Barber y Odean, de 1990 y 1 a 1996, los hogares que más operaban ganaron un 11,4% anual."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "El mercado, en cambio, rindió un diecisiete coma nueve.",
+  "oido": "El mercado, en cambio, rindió un 17,9."
+ },
+ {
+  "e": 3,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "El rebaño y el miedo a quedarte fuera: comprar porque todos compran, cuando el precio ya ha subido.",
+  "oido": "el rebaño y el miedo a quedarte fuera, comprar porque todos compran cuando el precio ya ha subido."
+ },
+ {
+  "e": 3,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "El anclaje y la actualidad: aferrarte al precio que pagaste o creer que lo de esta semana seguirá igual.",
+  "oido": "El anclaje y la actualidad, aferrarte al precio que pagaste o creer que lo de esta semana seguirá igual."
+ },
+ {
+  "e": 3,
+  "i": 5,
+  "parecido": 1.0,
+  "texto": "Y la contabilidad mental y la confirmación: tratar distinto el dinero del finiquito que el del sueldo, y leer solo lo que te da la razón.",
+  "oido": "Y la contabilidad mental y la confirmación, tratar distinto el dinero del finiquito que el del sueldo y leer solo lo que te da la razón."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Tu cerebro no va a cambiar, así que cambia el entorno.",
+  "oido": "Tu cerebro no va a cambiar, así que cambia el entorno."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Automatiza: una aportación mensual que se ejecuta sola, el día que cobras, no deja sitio a la emoción.",
+  "oido": "Automatiza, una aportación mensual que se ejecuta sola el día que cobras no deja sitio a la emoción."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Escribe tus reglas cuando estés tranquilo: cuánto aportas, cuándo reequilibras y qué harás si la bolsa cae un treinta por ciento.",
+  "oido": "Escribe tus reglas cuando estés tranquilo, cuánto aportas, cuando reequilibras y que harás si la bolsa cae un 30%."
+ },
+ {
+  "e": 4,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y no mires la cartera a diario: cuantas más veces la mires, más tentaciones tendrás de tocarla.",
+  "oido": "Y no mires la cartera a diario. Cuantas más veces la mires, más tentaciones tendrás de tocarla."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Y ahora, el plan que cierra el curso, en siete pasos y en este orden.",
+  "oido": "Y ahora el plan que cierra el curso en 7 pasos y en este orden."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Uno: conoce tus números, lo que ingresas, lo que gastas y lo que ahorras, como vimos en la primera lección.",
+  "oido": "Uno, conoce tus números, lo que ingresas, lo que gastas y lo que ahorras, como vimos en la primera lección."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Dos: elimina la deuda cara, como la de la tarjeta de crédito, porque pagarla es una rentabilidad segura.",
+  "oido": "Dos, elimina la deuda cara como la de la tarjeta de crédito porque pagarla es una rentabilidad segura."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Tres: monta tu fondo de emergencia, de tres a seis meses de gastos esenciales en algo líquido y seguro.",
+  "oido": "Tres monta tu fondo de emergencia de tres a seis meses de gastos esenciales en algo líquido y seguro."
+ },
+ {
+  "e": 5,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Cuatro: define objetivos con plazo, porque lo que necesitas dentro de cinco años no se invierte como lo de dentro de treinta.",
+  "oido": "4. Define Objetivos con plazo, porque lo que necesitas dentro de 5 años no se invierte como lo de dentro de 30."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Cinco: automatiza una aportación mensual a una cartera diversificada y barata, como los indexados del módulo tres.",
+  "oido": "5. Automatiza una aportación mensual a una cartera diversificada y barata, como los indexados del módulo 3."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Seis: optimiza costes e impuestos, con comisiones bajas y la fiscalidad que ya conoces de su lección.",
+  "oido": "6. Optimiza costes e impuestos, con comisiones bajas y la fiscalidad que ya conoces de su lección."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Siete: revisa una vez al año y no toques el resto del tiempo.",
+  "oido": "7. Revisa una vez al año y no toques el resto del tiempo."
+ },
+ {
+  "e": 6,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Ese es todo el plan: lo difícil no es entenderlo, es no abandonarlo.",
+  "oido": "Ese es todo el plan, lo difícil no es entenderlo es no abandonarlo."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Una vez al año, por ejemplo en diciembre, repasa cinco cosas.",
+  "oido": "Una vez al año, por ejemplo en diciembre, repasa cinco cosas."
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Primera, tu tasa de ahorro y tus gastos fijos.",
+  "oido": "Primera, tu tasa de ahorro y tus gastos fijos."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Segunda, tu fondo de emergencia: ¿cubre todavía los meses que quieres?",
+  "oido": "Segunda, tu Fondo de Emergencia cubre todavía los meses que quieres."
+ },
+ {
+  "e": 7,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Tercera, tu cartera: si se ha desviado mucho de tu reparto original, reequilíbrala, mejor con tus nuevas aportaciones.",
+  "oido": "Tercera, tu cartera. Si se ha desviado mucho de tu reparto original, reequilíbrala mejor con tus nuevas aportaciones."
+ },
+ {
+  "e": 7,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Cuarta, costes y reglas: comisiones, topes fiscales y tipos.",
+  "oido": "Cuarta costes y reglas, comisiones, topes fiscales y tipos."
+ },
+ {
+  "e": 7,
+  "i": 5,
+  "parecido": 1.0,
+  "texto": "Quinta, tus objetivos: ¿han cambiado tu vida o tus plazos?",
+  "oido": "Quinta, tus objetivos han cambiado tu vida o tus plazos."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Por último, las alarmas de los chiringuitos financieros, según la Comisión Nacional del Mercado de Valores.",
+  "oido": "Por último, las alarmas de los chiringuitos financieros, según la Comisión Nacional del Mercado de Valores."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Llamadas o mensajes que nadie ha pedido, y prisa por decidir ya.",
+  "oido": "llamadas o mensajes que nadie ha pedido y prisa por decidir ya."
+ },
+ {
+  "e": 8,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Promesas de rentabilidades altas sin riesgo, bonificaciones por entrar y esquemas piramidales.",
+  "oido": "Promesas de rentabilidades altas sin riesgo, bonificaciones por entrar y esquemas piramidales."
+ },
+ {
+  "e": 8,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Webs muy pulidas y redes llenas de seguidores, que no prueban nada.",
+  "oido": "webs muy pulidas y redes llenas de seguidores que no prueban nada."
+ },
+ {
+  "e": 8,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Nadie te pregunta por tu perfil, algo que sí deben hacer los intermediarios autorizados.",
+  "oido": "Nadie te pregunta por tu perfil algo que sí deben hacer los intermediarios autorizados."
+ },
+ {
+  "e": 8,
+  "i": 5,
+  "parecido": 0.944,
+  "texto": "Antes de dar un euro, comprueba la entidad en los registros de la comisión y busca sus advertencias.",
+  "oido": "Antes de dar un euro, compruéva la entidad en los registros de la comisión y busca sus advertencias."
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Para cerrar el curso, una sola idea.",
+  "oido": "Para cerrar el curso, una sola idea."
+ },
+ {
+  "e": 9,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Un plan aburrido que cumples gana a uno brillante que abandonas.",
+  "oido": "Un plan aburrido que cumples gana a uno brillante que abandonas."
+ },
+ {
+  "e": 10,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Has recorrido el curso desde tu presupuesto hasta tu plan, y ahora tienes criterio, no certezas.",
+  "oido": "Has recorrido el curso desde tu presupuesto hasta tu plan y ahora tienes criterio no certezas."
+ },
+ {
+  "e": 10,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Ninguna rentabilidad está garantizada, y esto es educación, no asesoramiento personalizado.",
+  "oido": "Ninguna rentabilidad está garantizada y esto es educación no asesoramiento personalizado."
+ },
+ {
+  "e": 10,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Tu tarea final: escribe tu plan de siete pasos en una sola página, con tus cifras, la fecha de tu revisión anual y las reglas que seguirás si la bolsa cae.",
+  "oido": "Tu tarea final. Escribe tu plan de 7 pasos en una sola página con tus cifras, la fecha de tu revisión anual y las reglas que seguirás si la bolsa cae."
+ },
+ {
+  "e": 10,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Ponla donde la veas y vuelve a ella dentro de un año.",
+  "oido": "Ponla donde la veas y vuelve a ella dentro de un año."
+ }
+]

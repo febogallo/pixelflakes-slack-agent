@@ -1,0 +1,331 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Imagina que facturas seis mil euros por un trabajo de diseño, pero tu cliente te paga a noventa días.",
+  "oido": "Imagina que facturas 6.000 euros por un trabajo de diseño, pero tu cliente te paga a 90 días."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "En tu hoja de cálculo ganas dinero, y en tu cuenta del banco no tienes para el alquiler.",
+  "oido": "En tu hoja de cálculo ganas dinero y en tu cuenta del banco no tienes para el alquiler."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Hoy verás los conceptos que explican por qué se hunden empresas que ganan dinero, y por qué otras prosperan sin hacer ruido.",
+  "oido": "Hoy verás los conceptos que explican por qué se hunden empresas que ganan dinero y por qué otras prosperan sin hacer ruido."
+ },
+ {
+  "e": 0,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Sirven para analizar cualquier negocio, y también tu propio bolsillo.",
+  "oido": "sirven para analizar cualquier negocio y también tu propio bolsillo."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Sigamos con tu factura de seis mil euros.",
+  "oido": "Sigamos con tu factura de 6.000 euros."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Este mes tienes cuatro mil euros de gastos: el estudio, las licencias y tu propio sueldo.",
+  "oido": "Este mes tienes 4.000 euros de gastos, el estudio, las licencias y tu propio sueldo."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Sobre el papel ganas dos mil euros; en la cuenta, te faltan cuatro mil hasta que el cliente pague.",
+  "oido": "Sobre el papel ganas 2.000 euros, en la cuenta te faltan 4.000 hasta que el cliente pague."
+ },
+ {
+  "e": 1,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Con frecuencia las empresas no quiebran por perder dinero, sino por quedarse sin caja el día que toca pagar.",
+  "oido": "Con frecuencia las empresas no quiebran por perder dinero, sino por quedarse sin caja el día que toca pagar."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Cuatro ideas más te acompañarán toda la vida.",
+  "oido": "Cuatro ideas más te acompañarán toda la vida."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "El margen es lo que te queda de cada euro vendido; con un margen pequeño necesitas mucho volumen.",
+  "oido": "El margen es lo que te queda de cada euro vendido, con un margen pequeño necesitas mucho volumen."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "El apalancamiento es usar deuda para crecer: multiplica las ganancias y también las pérdidas.",
+  "oido": "El apalancamiento es usar deuda para crecer, multiplica las ganancias y también las pérdidas."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "El coste de oportunidad es lo que dejas de ganar por elegir una cosa en lugar de otra.",
+  "oido": "El coste de oportunidad es lo que dejas de ganar por elegir una cosa en lugar de otra."
+ },
+ {
+  "e": 2,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Y el margen de seguridad es comprar con colchón, pagando bastante menos de lo que crees que vale.",
+  "oido": "Y el margen de seguridad es comprar con colchón, pagando bastante menos de lo que crees que vale."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 0.917,
+  "texto": "Veamos quién lo hace bien, empezando por Inditex, la empresa de Zara.",
+  "oido": "Veamos quién lo hace bien, empezando por Inditex, la empresa de Sara."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Vende en tienda y cobra en el acto; a sus proveedores les paga más tarde.",
+  "oido": "Vende en tienda y cobra en el acto, a sus proveedores les paga más tarde."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Por eso tiene un fondo de maniobra negativo: a octubre de dos mil veinticinco, unos seis mil ciento cuarenta y siete millones de euros que en la práctica son dinero de terceros trabajando para ella.",
+  "oido": "Por eso tiene un fondo de maniobra negativo. A octubre de 2025, unos 6.140 y 7 millones de euros que en la práctica son dinero de terceros trabajando para ella."
+ },
+ {
+  "e": 3,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y no debe dinero neto: ronda los once mil millones de euros de caja neta.",
+  "oido": "Y no debe dinero neto, ronda los 11.000 millones de euros de caja neta."
+ },
+ {
+  "e": 3,
+  "i": 4,
+  "parecido": 0.96,
+  "texto": "Para ti, la lección es el orden: si cobras antes de pagar trabajas con dinero ajeno, y si pagas antes de cobrar eres tú quien financia, así que haz que tu nómina entre antes que los recibos.",
+  "oido": "Para ti, la lección es el orden. Si cobras antes de pagar, trabajas con dinero a geno. Y si pagas antes de cobrar, eres tú quien financia. Así que haz que tú nómina entre antes que los recibos."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Otro ejemplo de casa: Mercadona.",
+  "oido": "Otro ejemplo de casa mercadona."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 0.984,
+  "texto": "En dos mil veinticinco facturó unos cuarenta y un mil ochocientos cincuenta y ocho millones de euros y ganó mil setecientos veintinueve, algo más del cuatro por ciento: un margen pequeño.",
+  "oido": "En 2025 facturó unos 40 y 1.850 y 8 millones de euros y ganó 1.729, algo más del 4%, un margen pequeño."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "De ese beneficio reinvirtió mil trescientos ochenta y tres millones, el ochenta por ciento, y repartió el resto en dividendos.",
+  "oido": "De ese beneficio reinvirtió 1.383 millones, el 80% y repartió el resto en dividendos."
+ },
+ {
+  "e": 4,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Margen pequeño, mucho volumen y reinversión: es el interés compuesto aplicado a un negocio.",
+  "oido": "Margen pequeño, mucho volumen y reinversión, es el interés compuesto aplicado a un negocio."
+ },
+ {
+  "e": 4,
+  "i": 4,
+  "parecido": 0.857,
+  "texto": "Para ti, una aportación constante que reinviertes pesa más que un golpe de suerte.",
+  "oido": "Para ti, una aportación constante que reinvierte espesa más que un golpe de suerte."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Ahora, los incentivos: quién gana cuando tú inviertes.",
+  "oido": "Ahora los incentivos, quien gana cuando tú inviertes."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 0.939,
+  "texto": "En mil novecientos setenta y seis John Bogle lanzó el primer fondo indexado abierto al público general; esperaba captar entre cincuenta y ciento cincuenta millones de dólares y reunió poco más de once.",
+  "oido": "En 1976, HOM, Bogle lanzó el primer fondo indexado abierto al público general. Esperaba captar entre 50 y 100, 50 millones de dólares y reunió poco más de 11."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Su gestora, Vanguard, pertenece a sus propios fondos, que son de los inversores, así que cuanto menos cobra, más te queda a ti.",
+  "oido": "Su gestora Vanguard pertenece a sus propios fondos, que son de los inversores, así que cuanto menos cobra, más te queda a ti."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 0.97,
+  "texto": "A finales de dos mil veinticuatro, en Estados Unidos, los fondos indexados costaban de media cero coma once por ciento al año y los de gestión activa, cero coma cincuenta y nueve.",
+  "oido": "A finales de 2024, en Estados Unidos, los fondos indexados costaban de media 0,11% al año y los de gestión activa, 0,59%."
+ },
+ {
+  "e": 5,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Antes de hablar de rentabilidad, pregunta siempre quién cobra y cuánto.",
+  "oido": "Antes de hablar de rentabilidad, pregunta siempre quién cobra y cuánto."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Pasemos a los fracasos, con una diferencia que casi nadie explica.",
+  "oido": "Pasemos a los fracasos con una diferencia que casi nadie explica."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Solvencia es valer más de lo que debes; liquidez es tener dinero disponible hoy para pagar lo que vence hoy.",
+  "oido": "Solvencia es valer más de lo que debes. Liquidez es tener dinero disponible hoy para pagar lo que vence hoy."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Tu piso puede valer mucho y aun así no puedes pagar el recibo de la luz con ladrillos.",
+  "oido": "Tu piso puede valer mucho y aún así no puedes pagar el recibo de la luz con ladrillos."
+ },
+ {
+  "e": 6,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Un banco o una empresa pueden parecer sólidos y caer por falta de liquidez.",
+  "oido": "Un banco o una empresa pueden parecer sólidos y caer por falta de liquidez."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Eso le pasó al Banco Popular en dos mil diecisiete.",
+  "oido": "Eso le pasó al Banco Popular en 2017."
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Según la patronal bancaria, entre abril y mayo perdió más de nueve mil millones de euros de depósitos.",
+  "oido": "Según la patronal bancaria, entre abril y mayo perdió más de 9.000 millones de euros de depósitos."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "El seis de junio el Banco Central Europeo lo declaró inviable por su situación de liquidez, y el siete de junio se vendió al Santander por un euro.",
+  "oido": "El 6 de junio, el Banco Central Europeo lo declaró inviable por su situación de liquidez y el 7 de junio se vendió al Santander por un euro."
+ },
+ {
+  "e": 7,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Los depositantes quedaron protegidos; los accionistas y los tenedores de deuda subordinada perdieron su inversión.",
+  "oido": "Los depositantes quedaron protegidos. Los accionistas y los tenedores de deuda subordinada perdieron su inversión."
+ },
+ {
+  "e": 7,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Para ti: ten liquidez en tu fondo de emergencia, y recuerda que el fondo de garantía cubre hasta cien mil euros por titular y por entidad.",
+  "oido": "Para ti, ten liquidez en tu fondo de emergencia y recuerda que el Fondo de Garantía cubre hasta 100 mil euros por titular y por entidad."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Otro fracaso que duele al pequeño ahorrador: Nueva Rumasa.",
+  "oido": "Otro fracaso que duele al pequeño ahorrador, Nueva Rumasa."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Desde dos mil nueve el grupo emitió pagarés para particulares con intereses de entre el ocho y el diez por ciento anual.",
+  "oido": "Desde 2009 el grupo emitió pagares para particulares con intereses de entre el 8 y el 10% anual."
+ },
+ {
+  "e": 8,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En dos mil once llegaron los impagos y el concurso. Según la Audiencia Nacional, más de cuatro mil inversores pusieron más de trescientos treinta millones de euros.",
+  "oido": "En 2011 llegaron los impagos y el concurso. Según la Audiencia Nacional, más de 4.000 inversores pusieron más de 330 millones de euros."
+ },
+ {
+  "e": 8,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Aquellos pagarés no eran un depósito ni los cubría el fondo de garantía.",
+  "oido": "Aquellos pagarés no eran un depósito ni los cubría el fondo de garantía."
+ },
+ {
+  "e": 8,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Una rentabilidad alta sin explicación suele ser el precio de un riesgo que no te han enseñado.",
+  "oido": "Una rentabilidad alta sin explicación suele ser el precio de un riesgo que no te han enseñado."
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Si te quedas con una sola frase, que sea esta.",
+  "oido": "Si te quedas con una sola frase que sea esta."
+ },
+ {
+  "e": 9,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Si no entiendes de dónde sale la rentabilidad, probablemente sales tú.",
+  "oido": "Si no entiendes de dónde sale la rentabilidad, probablemente sales tú."
+ },
+ {
+  "e": 10,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Tus tres ideas: mira la caja y no solo el beneficio, pregunta quién cobra y de dónde sale la rentabilidad, y reinvierte sin perder liquidez.",
+  "oido": "Tus tres ideas. Mira la caja y no solo el beneficio. Pregunta quién cobra y de dónde sale la rentabilidad y reinvierte sin perder liquidez."
+ },
+ {
+  "e": 10,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Tu tarea de media hora: haz un calendario de cobros y pagos de tus próximos noventa días y localiza la semana más ajustada.",
+  "oido": "Tu tarea de media hora. Haz un calendario de cobros y pagos de tus próximos 90 días y localiza la semana más ajustada."
+ },
+ {
+  "e": 10,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Después elige una empresa que conozcas y apunta, del último informe anual, sus ventas, su beneficio, su deuda neta y su caja.",
+  "oido": "Después elige una empresa que conozcas y apunta, del último informe anual, sus ventas, su beneficio, su deuda neta y su caja."
+ }
+]
