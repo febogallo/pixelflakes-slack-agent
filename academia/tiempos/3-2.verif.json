@@ -1,0 +1,282 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "En dos mil veintidós, los bonos de la zona euro, la parte supuestamente tranquila de una cartera, vivieron su peor año registrado.",
+  "oido": "En 2022, los bonos de la zona euro, la parte supuestamente tranquila de una cartera, vivieron su peor año registrado."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Quien creía tener su dinero a salvo vio caer la bolsa y los bonos a la vez.",
+  "oido": "Quien creía tener su dinero a salvo vio caer la bolsa y los bonos a la vez."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Hoy vas a entender por qué pasó, y cómo se arma una cartera que puedas aguantar cuando todo se tuerce.",
+  "oido": "Hoy vas a entender por qué pasó y cómo se arma una cartera que puedas aguantar cuando todo se tuerce."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 0.913,
+  "texto": "Una acción es un trozo de una empresa: ganas si reparte dividendos o si sube su precio, y puedes perderlo todo si quiebra.",
+  "oido": "Una acción es un trozo de una empresa, ganas y reparte dividendos o si subes su precio y puedes perderlo todo si quiebra."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Un bono es un préstamo que haces a un Estado o a una empresa: te paga un interés fijo, el cupón, y te devuelve el dinero en una fecha, el vencimiento.",
+  "oido": "Un bono es un préstamo que haces a un estado o a una empresa. Te paga un interés fijo, el cupón y te devuelve el dinero en una fecha, el vencimiento."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Las acciones suelen dar más a largo plazo, con caídas fuertes por el camino; los bonos, menos, con caídas normalmente más suaves.",
+  "oido": "Las acciones suelen dar más a largo plazo, con caídas fuertes por el camino, los bonos menos con caídas normalmente más suaves."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Los bonos tienen una regla de balancín: cuando los tipos de interés suben, el precio de los bonos que ya existen baja.",
+  "oido": "Los bonos tienen una regla de Balancín, cuando los tipos de interés suben, el precio de los bonos que ya existen baja."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Si tienes un bono de mil euros que paga un uno por ciento a diez años y los nuevos bonos pasan a pagar un tres, nadie te dará mil euros por el tuyo: valdría unos ochocientos treinta.",
+  "oido": "Si tienes un bono de 1.000 euros, que paga un 1% a 10 años y los nuevos bonos pasan a pagar un 3, nadie te dará 1.000 euros por el tuyo, valdría unos 830."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Eso pasó en dos mil veintidós: los tipos subieron de golpe y los bonos de los Estados de la zona euro cayeron cerca de un dieciocho por ciento, más que la bolsa de la zona euro.",
+  "oido": "Eso pasó en 2022. Los tipos subieron de golpe y los bonos de los estados de la zona euro cayeron cerca de un 18%, más que la bolsa de la zona euro."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Si aguantas hasta el vencimiento y el emisor paga, recuperas tu dinero; pero si necesitas vender antes, encajas la pérdida.",
+  "oido": "Si aguantas hasta el vencimiento y el emisor paga, recuperas tu dinero, pero si necesitas vender antes encajas la pérdida."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 0.955,
+  "texto": "¿Y si eliges tú las acciones ganadoras? El profesor Hendrik Bessembinder estudió todas las acciones de Estados Unidos desde mil novecientos veintiséis.",
+  "oido": "Y si eliges tú las acciones ganadoras, el profesor Hendrik Besenbinder estudió todas las acciones de Estados Unidos desde 1926."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Descubrió que cuatro de cada siete rindieron menos, en toda su vida en bolsa, que las letras del Tesoro americano.",
+  "oido": "descubrió que cuatro de cada siete rindieron menos en toda su vida en bolsa que las letras del tesoro americano."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Y que apenas el cuatro por ciento de las empresas explica toda la riqueza neta que creó la bolsa en noventa años.",
+  "oido": "y que apenas el 4% de las empresas explica toda la riqueza neta que creó la bolsa en 90 años."
+ },
+ {
+  "e": 3,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Si tu cartera de diez acciones no incluye a esas pocas estrellas, lo normal es quedarte por detrás del mercado. Con un fondo indexado, las llevas seguro.",
+  "oido": "Si tu cartera de 10 acciones no incluye a esas pocas estrellas, lo normal es quedarte por detrás del mercado. Con un fondo indexado las llevas seguro."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "La decisión que más pesa en tu resultado no es qué fondo, sino qué parte va a bolsa y qué parte a renta fija.",
+  "oido": "La decisión que más pesa en tu resultado no es que fondo, sino que parte va a bolsa y que parte a renta fija."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Más bolsa significa más rentabilidad esperada, pero también caídas más profundas; más renta fija, al revés.",
+  "oido": "Más bolsa significa más rentabilidad esperada, pero también caídas más profundas, más renta fija al revés."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 0.957,
+  "texto": "Depende de dos cosas: tu horizonte, es decir, cuándo necesitarás el dinero, y tu tolerancia, cuánto puedes ver caer sin vender por miedo.",
+  "oido": "Depende de dos cosas. Tu horizonte es decir cuando necesitarás el dinero y tu tolerancia cuando puedes ver caer sin vender por miedo."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Pon números a tu estómago con el peor año natural de cada mezcla, según Vanguard, con bolsa y bonos de Estados Unidos en dólares desde mil novecientos veintiocho.",
+  "oido": "Pon números a tu estómago con el peor año natural de cada mezcla, según Vanguard, con bolsa y bonos de Estados Unidos en dólares desde 1928."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Una cartera de ochenta por ciento en bolsa y veinte en bonos llegó a perder un treinta y cinco por ciento en un año; una sesenta cuarenta, casi un veintisiete; una cuarenta sesenta, cerca de un diecinueve.",
+  "oido": "Una cartera de 80% en bolsa y 20 en bonos llegó a perder un 35% en un año, una 60-40, casi un 27, una 40-60, cerca de un 19."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Y dentro de un año la caída puede ser aún mayor que la del cierre. Si con cien mil euros no podrías ver sesenta y cinco mil sin vender, el ochenta veinte no es para ti.",
+  "oido": "Y dentro de un año la caída puede ser aún mayor que la del cierre. Si con 100 mil euros no podrías ver 65 mil sin vender, el 80-20 no es para ti."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Como regla orientativa, el dinero que necesitarás en menos de cinco años no debería estar en bolsa.",
+  "oido": "Como regla orientativa, el dinero que necesitarás en menos de 5 años no debería estar en bolsa."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Con el tiempo, el reparto se descoloca. Si empiezas con seis mil euros en bolsa y cuatro mil en bonos y la bolsa sube un treinta por ciento, ya tienes un sesenta y seis por ciento en bolsa.",
+  "oido": "Con el tiempo, el reparto se descoloca. Si empiezas con 6.000 euros en bolsa y 4.000 en bonos y la bolsa sube un 30%, ya tienes un 66% en bolsa."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 0.947,
+  "texto": "Rebalancear es volver al plan: mueves unos setecientos veinte euros de bolsa a bonos y recuperas el sesenta cuarenta.",
+  "oido": "Prebalancear es volver al plan. Mueves unos 720 euros de bolsa a bonos y recuperas el 60-40."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Con fondos lo haces mediante traspaso, sin pagar impuestos, o simplemente dirigiendo tus nuevas aportaciones a la parte que se ha quedado corta.",
+  "oido": "Con fondos lo haces mediante traspaso, sin pagar impuestos o simplemente dirigiendo tus nuevas aportaciones a la parte que se ha quedado corta."
+ },
+ {
+  "e": 6,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Basta con revisarlo una vez al año, o cuando una parte se desvíe más de cinco puntos.",
+  "oido": "Basta con revisarlo una vez al año o cuando una parte se desvíe más de 5 puntos."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "¿Y si tienes un dinero ahorrado: lo inviertes de golpe o poco a poco?",
+  "oido": "Y si tienes un dinero ahorrado, lo inviertes de golpe o poco a poco."
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Un estudio de Vanguard con datos de mil novecientos setenta y seis a dos mil veintidós encontró que invertir de golpe salió mejor en torno a dos de cada tres veces, porque el mercado sube más a menudo de lo que baja.",
+  "oido": "Un estudio de Vanguard, con datos de 1970 y 6 a 2022, encontró que invertir de golpe salió mejor en torno a 2 de cada 3 veces, porque el mercado sube más a menudo de lo que baja."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Pero repartir la entrada en unos meses reduce el disgusto si llega una caída justo después. Si eso te ayuda a empezar, es una opción razonable.",
+  "oido": "Pero repartir la entrada en unos meses reduce el disgusto si llega una caída justo después. Si eso te ayuda a empezar, es una opción razonable."
+ },
+ {
+  "e": 7,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y si inviertes de tu nómina cada mes, ya estás haciendo aportaciones periódicas sin pensarlo.",
+  "oido": "Y si inviertes de tu nómina cada mes, ya estás haciendo aportaciones periódicas sin pensarlo."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "La tentación de salir antes de una caída y volver antes de la subida es enorme. Casi nadie lo consigue.",
+  "oido": "La tentación de salir antes de una caída y volver antes de la subida es enorme. Casi nadie lo consigue."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 0.949,
+  "texto": "Según la gestora Jota Pe Morgan, quien se perdió solo los diez mejores días de la bolsa estadounidense en veinte años vio su rentabilidad anual reducida casi a la mitad.",
+  "oido": "Según la gestora JP Morgan, quien se perdió solo los 10 mejores días de la Bolsa estadounidense en 20 años, vio su rentabilidad anual reducida casi a la mitad."
+ },
+ {
+  "e": 8,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Y muchos de esos mejores días llegan muy cerca de los peores, justo cuando el miedo te empuja a vender.",
+  "oido": "Y muchos de esos mejores días llegan muy cerca de los peores, justo cuando el miedo te empuja a vender."
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Antes de invertir un euro, aparta tu fondo de emergencia, de tres a seis meses de gastos, en una cuenta o en Letras, fuera de la cartera. Lo viste en la lección uno del módulo uno.",
+  "oido": "Antes de invertir un euro, aparta tu fondo de emergencia de 3 a 6 meses de gastos en una cuenta o en letras fuera de la cartera. Lo viste en la lección 1 del módulo 1."
+ },
+ {
+  "e": 9,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Con el resto, un ejemplo didáctico, no una recomendación para ti: un sesenta por ciento en un indexado de bolsa de países desarrollados, un diez en uno de emergentes y un treinta en uno de renta fija en euros.",
+  "oido": "Con el resto, un ejemplo didáctico, no una recomendación para ti. Un 60% en un indexado de bolsa de países desarrollados, un 10 en uno de emergentes y un 30 en uno de renta fija en euros."
+ },
+ {
+  "e": 9,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Tres fondos, todos traspasables entre sí, con unos costes totales en torno al cero coma dos por ciento.",
+  "oido": "Tres fondos, todos traspasables entre sí, con unos costes totales en torno al 0,2%."
+ },
+ {
+  "e": 9,
+  "i": 3,
+  "parecido": 0.964,
+  "texto": "Piensa en Marta y Diego, de Alcalá de Henares: con su hijo pequeño y veinte años por delante, eligieron esta mezcla setenta treinta y la revisan cada enero.",
+  "oido": "Piensa en Marta y Diego de Alcalá de Nares. Con su hijo pequeño y veinte años por delante eligieron esta mezcla setenta treinta y la revisan cada enero."
+ },
+ {
+  "e": 10,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "La mejor cartera no es la que más sube, sino la que no vendes cuando todo cae.",
+  "oido": "La mejor cartera no es la que más sube, sino la que no vendes cuando todo cae."
+ },
+ {
+  "e": 11,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Tres principios: no apuestes a acciones sueltas, compra el mercado; elige tu reparto entre bolsa y renta fija por horizonte y por la caída que soportas; y rebalancea, sin intentar adivinar el mercado.",
+  "oido": "Tres principios. No apuestes a acciones sueltas, compra el mercado, elige tu reparto entre bolsa y renta fija por horizonte y por la caída que soportas y rebalancea sin intentar adivinar el mercado."
+ },
+ {
+  "e": 11,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Tu tarea: calcula tu fondo de emergencia, elige un reparto y escribe cuántos euros podrías perder en su peor año sin vender.",
+  "oido": "Tu tarea calcula tu fondo de emergencia, elige un reparto y escribe cuántos euros podrías perder en su peor año sin vender."
+ },
+ {
+  "e": 11,
+  "i": 2,
+  "parecido": 0.889,
+  "texto": "En la próxima lección vemos cuánto se queda Hacienda y cómo pagar lo justo.",
+  "oido": "En la próxima lección vemos cuánto se queda hacienda y cómo pagarlo justo."
+ }
+]

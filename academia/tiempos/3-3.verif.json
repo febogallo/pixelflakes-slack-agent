@@ -1,0 +1,268 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Vendes tu fondo con diez mil euros de ganancia y Hacienda se queda casi dos mil.",
+  "oido": "Vendes tu fondo con 10.000 euros de ganancia y hacienda se queda casi 2.000."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "No puedes elegir si pagas, pero sí cuándo pagas y, a veces, cuánto.",
+  "oido": "No puedes elegir si pagas, pero sí cuando pagas y a veces cuanto."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Esta lección es el manual de instrucciones fiscal de todo lo que has aprendido en el módulo.",
+  "oido": "Esta lección es el manual de instrucciones fiscal de todo lo que has aprendido en el módulo."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Las ganancias de tus inversiones, los dividendos y los intereses van a una cesta aparte del impuesto sobre la renta, la base del ahorro, que no se mezcla con tu sueldo.",
+  "oido": "Las ganancias de tus inversiones, los dividendos y los intereses van a una cesta aparte del impuesto sobre la renta, la base del ahorro, que no se mezcla con tu sueldo."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 0.895,
+  "texto": "En dos mil veintiséis tributa así: un diecinueve por ciento hasta seis mil euros, un veintiuno hasta cincuenta mil, un veintitrés hasta doscientos mil, un veintisiete hasta trescientos mil y un treinta por encima.",
+  "oido": "En 2026 tributa así, un 19% hasta 6.000 euros, un 21% hasta 50.000, un 23% hasta 200.000, un 27% hasta 300.000 y un 30% por encima."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Funciona por escalones: cada tramo paga solo su porcentaje. En Madrid es la misma escala que en el resto del régimen común; País Vasco y Navarra tienen la suya.",
+  "oido": "Funciona por escalones. Cada tramo paga solo su porcentaje. En Madrid es la misma escala que en el resto del régimen común. País Vasco y Navarra tienen la suya."
+ },
+ {
+  "e": 1,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "A finales de dos mil veintiséis no hay aprobado ningún cambio de esta escala para el año que viene, pero con presupuestos prorrogados conviene revisarlo cada enero en la web de la Agencia Tributaria.",
+  "oido": "A finales de 2026 no hay aprobado ningún cambio de esta escala para el año que viene, pero con presupuestos prorrogados conviene revisarlo cada enero en la web de la agencia tributaria."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Ejemplo: compraste un fondo por veinte mil euros y lo vendes por treinta mil. Tu ganancia son diez mil.",
+  "oido": "Ejemplo, compraste un fondo por 20.000 euros y lo vendes por 30.000. Tu ganancia son 10.000."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Al vender, la entidad te retiene el diecinueve por ciento, mil novecientos euros, a cuenta.",
+  "oido": "Al vender, la entidad te retiene el 19% 1900 euros a cuenta."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En la declaración se calcula de verdad: seis mil al diecinueve son mil ciento cuarenta, y cuatro mil al veintiuno, ochocientos cuarenta. Total, mil novecientos ochenta.",
+  "oido": "En la declaración se calcula de verdad, 6.000 al 19 son 1140 y 4.000 al 21 840, total 1980."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Como ya te retuvieron mil novecientos, en la renta pagas los ochenta que faltan. Tu tipo medio real ha sido un diecinueve coma ocho por ciento.",
+  "oido": "Como ya te retuvieron 1.900, en la renta pagas los 80 que faltan, tu tipo medio real ha sido un 19,8%."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 0.971,
+  "texto": "La clave: solo tributas cuando vendes. Mientras no vendes, el dinero de Hacienda sigue trabajando para ti.",
+  "oido": "La clave es solo tributas cuando vendes. Mientras no vendes, el dinero de Hacienda sigue trabajando para ti."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Diez mil euros al seis por ciento anual hipotético durante veinticinco años: si pagas impuestos solo al final, te quedan unos treinta y seis mil cien netos.",
+  "oido": "10.000 euros al 6% anual hipotético durante 25 años. Si pagas impuestos solo al final, te quedan unos 30 y 6.100 netos."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Si vendieras y pagaras cada año por lo ganado, acabarías con unos treinta y dos mil ochocientos. Más de tres mil trescientos euros de diferencia solo por esperar.",
+  "oido": "Si vendieras y pagaras cada año por lo ganado, acabarías con unos 30 y 2.800, más de 3.300 euros de diferencia solo por esperar."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 0.967,
+  "texto": "Por eso el traspaso entre fondos es tan valioso: cambias de fondo sin pagar ni sufrir retención, y el nuevo hereda la fecha y el precio de compra del antiguo.",
+  "oido": "Por eso el traspaso entre fondos es tan valioso, cambias de fondos sin pagar ni sufrir retención y el nuevo hereda la fecha y el precio de compra del antiguo."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 0.905,
+  "texto": "Vale para fondos españoles y extranjeros registrados en la Comisión Nacional del Mercado de Valores, pero no para los e te efe.",
+  "oido": "Vale para fondos españoles y extranjeros registrados en la Comisión Nacional del Mercado de Valores, pero no para los ETF."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Y si vendes solo una parte, Hacienda entiende que vendes primero lo que compraste antes, que suele ser lo que más ha ganado.",
+  "oido": "Y si vendes solo una parte, Hacienda entiende que vendes primero lo que compraste antes, que suele ser lo que más ha ganado."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Las pérdidas también cuentan. Una venta con pérdidas se resta de tus ganancias del mismo año, sin límite.",
+  "oido": "Las pérdidas también cuentan. Una venta con pérdidas se resta de tus ganancias del mismo año, sin límite."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Si no tienes ganancias, puedes restarla de tus dividendos e intereses, pero solo hasta el veinticinco por ciento de ellos; y al revés igual.",
+  "oido": "Si no tienes ganancias puedes restarla de tus dividendos e intereses, pero sólo hasta el 25% de ellos y al revés igual."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 0.842,
+  "texto": "Lo que sobre lo arrastras durante los cuatro años siguientes.",
+  "oido": "lo que sobrelo arrastras durante los cuatro años siguientes."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Ojo a la regla de los dos meses: si recompras lo mismo dos meses antes o después de vender con pérdidas, no puedes aplicarla hasta que vendas lo recomprado; en valores que no cotizan, el plazo es de un año.",
+  "oido": "Ojo a la regla de los dos meses. Si recompras lo mismo dos meses antes o después de vender con pérdidas, no puedes aplicarla hasta que vendas lo recomprado, en valores que no cotizan, el plazo es de un año."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Los dividendos tributan el año en que los cobras, con una retención del diecinueve por ciento en España.",
+  "oido": "Los dividendos tributan el año en que los cobras, con una retención del 19% en España."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Si la empresa es extranjera, su país suele retener antes; Estados Unidos, por convenio, normalmente un quince por ciento.",
+  "oido": "Si la empresa es extranjera, su país suele retener antes, Estados Unidos por convenio normalmente un 15%."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En tu declaración puedes deducir lo pagado fuera, con el límite del convenio, para no pagar dos veces. Lo que se retenga de más tendrías que reclamarlo al otro país.",
+  "oido": "En tu declaración puedes deducir lo pagado fuera, con el límite del convenio, para no pagar dos veces, lo que se retenga de más tendrías que reclamarlo al otro país."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Los intereses de depósitos y Letras del Tesoro también van a la base del ahorro; los depósitos sufren retención y las Letras no, como viste en la lección uno del módulo dos.",
+  "oido": "Los intereses de depósitos y letras del tesoro también van a la base del ahorro. Los depósitos sufren retención y las letras no, como viste en la lección 1 del módulo 2."
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Los planes de pensiones funcionan al revés: lo que aportas, hasta mil quinientos euros al año, reduce tu base general, y al rescatar tributas como si fuera sueldo. Lo tienes en la lección dos del módulo dos.",
+  "oido": "Los planes de pensiones funcionan al revés, lo que aportas hasta 1500 euros al año, reduce tu base general y al rescatar tributas como si fuera sueldo. Lo tienes en la lección 2 del módulo 2."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Y las criptomonedas tributan como ganancia patrimonial al venderlas, incluso al cambiar una por otra.",
+  "oido": "Y las criptomonedas tributan como ganancia patrimonial al venderlas, incluso al cambiar una por otra."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Si tienes cuentas, valores o inmuebles en el extranjero por más de cincuenta mil euros en algún bloque, a treinta y uno de diciembre, debes presentar un modelo informativo, el setecientos veinte.",
+  "oido": "Si tienes cuentas, valores o inmuebles en el extranjero por más de 50.000 euros en algún bloque, a 31 de diciembre, debes presentar un modelo informativo, el 720."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Para criptomonedas guardadas en plataformas extranjeras existe otro, el setecientos veintiuno, con el mismo umbral de cincuenta mil. Ambos se presentan hasta el treinta y uno de marzo.",
+  "oido": "Para criptomonedas guardadas en plataformas extranjeras existe otro, el 721, con el mismo umbral de 50.000. Ambos se presentan hasta el 30 y 1 de marzo."
+ },
+ {
+  "e": 8,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Después llega la declaración de la renta, de abril a junio.",
+  "oido": "Después llega la declaración de la renta de abril a junio."
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 0.952,
+  "texto": "Vivir en Madrid tiene ventajas fiscales claras. El impuesto sobre el patrimonio está bonificado al cien por cien para casi todos.",
+  "oido": "Vivir en Madrid tiene ventajas fiscales claras. El impuesto sobre el patrimonio está bonificado al 100% para casi todos."
+ },
+ {
+  "e": 9,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "La excepción es el impuesto estatal de solidaridad de las grandes fortunas, para patrimonios netos de más de tres millones tras el mínimo exento: en Madrid, quien lo supera paga lo equivalente a la Comunidad.",
+  "oido": "La excepción es el impuesto estatal de solidaridad de las grandes fortunas para patrimonios netos de más de 3 millones tras el mínimo exento. En Madrid, quien lo supera paga lo equivalente a la comunidad."
+ },
+ {
+  "e": 9,
+  "i": 2,
+  "parecido": 0.957,
+  "texto": "Y en herencias y donaciones entre padres, hijos, abuelos, nietos y cónyuges, Madrid bonifica el noventa y nueve por ciento. Si donas dinero, hazlo ante notario y justificando su origen, o puedes perder la bonificación.",
+  "oido": "Y en herencias y donaciones entre padres, hijos, abuelos, nietos y cónyuges, Madrid bonifica el noventa y nueve por ciento. Si donas dinero, hazlo antenotario y justificando su origen, o puedes perder la bonificación."
+ },
+ {
+  "e": 10,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Vale la pena usar fondos para poder traspasar, vender pérdidas el mismo año que realizas ganancias y conservar los justificantes de cada compra.",
+  "oido": "Vale la pena usar fondos para poder traspasar, vender pérdidas el mismo año que realizas ganancias y conservar los justificantes de cada compra."
+ },
+ {
+  "e": 10,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "No vale la pena vender solo para ahorrar impuestos sin sentido inversor, recomprar en dos meses esperando compensar, ni olvidarte de los modelos informativos.",
+  "oido": "No vale la pena vender solo para ahorrar impuestos sin sentido inversor. Recomprar en dos meses esperando compensar ni olvidarte de los modelos informativos."
+ },
+ {
+  "e": 11,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "No decides si pagas a Hacienda, pero sí decides cuándo, y el tiempo también cotiza.",
+  "oido": "No decides si pagas a hacienda, pero si decides cuándo y el tiempo también cotiza."
+ },
+ {
+  "e": 12,
+  "i": 0,
+  "parecido": 0.952,
+  "texto": "Tres principios: las ganancias tributan entre el diecinueve y el treinta por ciento, solo al vender; traspasar entre fondos aplaza el impuesto; y las pérdidas se compensan con reglas y plazos.",
+  "oido": "Tres principios. Las ganancias tributan entre el 19 y el 30% solo al vender, traspasar entre fondos a plaza el impuesto y las pérdidas se compensan con reglas y plazos."
+ },
+ {
+  "e": 12,
+  "i": 1,
+  "parecido": 0.986,
+  "texto": "Tu tarea: entra en la web de la Agencia Tributaria, abre tus datos fiscales del último año y localiza tus dividendos, intereses y ganancias. Este es un contenido educativo; ante un caso complejo, consulta a un asesor.",
+  "oido": "Tu tarea entra en la web de la agencia tributaria, abre tus datos fiscales del último año y localiza tus dividendos, intereses y ganancias. Este es un contenido educativo. Ante un caso complejo, consulta un asesor."
+ }
+]

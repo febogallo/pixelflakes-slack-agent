@@ -1,0 +1,310 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 0.915,
+  "texto": "Si metes diez mil euros en un fondo que cobra un uno y medio por ciento al año, en treinta años puedes dejarte por el camino casi diecisiete mil euros.",
+  "oido": "Si metes 10.000 euros en un fondo que cobra un 1.5% al año, en 30 años puedes dejarte por el camino casi 17.000 euros."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Y lo más incómodo: la gran mayoría de esos fondos caros ni siquiera consigue batir al mercado.",
+  "oido": "Y lo más incómodo, la gran mayoría de esos fondos caros ni siquiera consigue batir al mercado."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En esta lección aprendes a comprar el mercado entero, barato, y a hacerlo bien desde España.",
+  "oido": "En esta lección aprendes a comprar el mercado entero, barato y a hacerlo bien desde España."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Un índice es una lista de empresas con una regla fija, como la cesta de la compra que se usa para medir los precios.",
+  "oido": "Un índice es una lista de empresas con una regla fija, como la cesta de la compra que se usa para medir los precios."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "El Ibex treinta y cinco recoge las treinta y cinco empresas más negociadas de la bolsa española.",
+  "oido": "El Ibex 35 recoge las 35 empresas más negociadas de la Bolsa Española."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 0.72,
+  "texto": "El ese y pe quinientos sigue a quinientas grandes empresas de Estados Unidos.",
+  "oido": "El S&P 500 sigue a 500 grandes empresas de Estados Unidos."
+ },
+ {
+  "e": 1,
+  "i": 3,
+  "parecido": 0.938,
+  "texto": "Y el índice mundial de países desarrollados reúne unas mil doscientas cincuenta empresas de veintitrés países.",
+  "oido": "Y el Índice Mundial de Países Desarrollados reúne unas 1.250 empresas de 23 países."
+ },
+ {
+  "e": 1,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Un fondo indexado no elige nada: compra todo el índice, en su proporción, y punto.",
+  "oido": "Un fondo indexado no elige nada, compra todo el índice en su proporción y punto."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "¿Y no es mejor que un gestor experto elija las mejores empresas? Los datos dicen que casi nunca.",
+  "oido": "Y no es mejor que un gestor experto elija las mejores empresas, los datos dicen que casi nunca."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 0.971,
+  "texto": "Según el informe spiva de cierre de dos mil veinticinco, a diez años, en torno al noventa y siete por ciento de los fondos activos de bolsa europea quedó por detrás de su índice.",
+  "oido": "Según el informe Spiva de Sierra de 2025, a 10 años, en torno al 90 y 7% de los fondos activos de Bolsa Europea quedó por detrás de su índice."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En bolsa global y en bolsa estadounidense, vendidos en euros, la cifra ronda el noventa y ocho por ciento.",
+  "oido": "En bolsa global y en bolsa estadounidense, vendidos en euros, la cifra ronda el 98%."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y solo en dos mil veinticinco, el noventa y seis por ciento de los fondos activos de bolsa española perdió contra su índice.",
+  "oido": "Y sólo en 2025, el 96% de los fondos activos de Bolsa Española perdió contra su índice."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "La razón principal son los costes, que se cobran cada año pase lo que pase.",
+  "oido": "La razón principal son los costes que se cobran cada año pase lo que pase."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 0.868,
+  "texto": "Un fondo indexado global puede costar en torno al cero coma dos por ciento anual; un fondo activo de sucursal puede cobrar un uno y medio.",
+  "oido": "Un fondo indexado global puede costar en torno al 0,2% anual. Un fondo activo de su cursal puede cobrar un 1,5."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Imagina diez mil euros durante treinta años, con una rentabilidad bruta hipotética del seis por ciento anual, que no está garantizada.",
+  "oido": "Imagina 10.000 euros durante 30 años con una rentabilidad bruta hipotética del 6% anual que no está garantizada."
+ },
+ {
+  "e": 3,
+  "i": 3,
+  "parecido": 0.93,
+  "texto": "Con el fondo barato acabarías con unos cincuenta y cuatro mil euros; con el caro, con unos treinta y siete mil.",
+  "oido": "con el fondo barato a cabarías con unos 54 mil euros, con el caro con unos 37 mil."
+ },
+ {
+  "e": 3,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Casi diecisiete mil euros de diferencia solo por la comisión, y sin ninguna garantía de que el caro lo haga mejor.",
+  "oido": "Casi 17 mil euros de diferencia solo por la comisión y sin ninguna garantía de que el caro lo haga mejor."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 0.833,
+  "texto": "Aquí llega la gran particularidad española: fondo indexado frente a e te efe.",
+  "oido": "Aquí llega la gran particularidad española, fondo indexado frente a ETF."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 0.9,
+  "texto": "Un e te efe es un fondo que cotiza en bolsa como una acción, y a menudo es todavía más barato.",
+  "oido": "Un ETF es un fondo que cotiza en bolsa como una acción y a menudo es todavía más barato."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 0.963,
+  "texto": "Pero en España los fondos tienen una ventaja fiscal enorme: puedes traspasar tu dinero de un fondo a otro sin pagar impuestos hasta que vendas de verdad.",
+  "oido": "Pero en España los fondos tienen una ventaja fiscal enorme. Puedes traspasar tu dinero de un fondo a otros sin pagar impuestos hasta que vendas de verdad."
+ },
+ {
+  "e": 4,
+  "i": 3,
+  "parecido": 0.909,
+  "texto": "Los e te efe, por norma general, no tienen esa ventaja: cambiar de uno a otro es vender, y tributas por la ganancia.",
+  "oido": "Los ETF por norma general no tienen esa ventaja, cambiar de uno a otro es vender y tributas por la ganancia."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Muchos fondos tienen dos versiones del mismo producto.",
+  "oido": "Muchos fondos tienen dos versiones del mismo producto."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "La de acumulación reinvierte los dividendos dentro del fondo, y no pagas nada hasta que vendes.",
+  "oido": "La de acumulación reinvierte los dividendos dentro del fondo y no pagas nada hasta que vendes."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 0.905,
+  "texto": "La de distribución te ingresa los dividendos en la cuenta, con una retención del diecinueve por ciento, aunque no los necesites.",
+  "oido": "La redistribución te ingresa a los dividendos en la cuenta, con una retención del 19% aunque no los necesites."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Si estás construyendo patrimonio a largo plazo, la versión de acumulación suele ser la más eficiente. Los detalles fiscales los vemos en la lección tres del módulo.",
+  "oido": "Si estás construyendo patrimonio a largo plazo, la versión de acumulación suele ser la más eficiente. Los detalles fiscales los vemos en la lección 3 del módulo."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 0.903,
+  "texto": "¿Dónde se contratan? En bancos y plataformas online, como MyInvestor entre otras, que venden fondos indexados de gestoras como Vanguard, iShares o Amundi, a veces con importes mínimos muy bajos.",
+  "oido": "Donde se contratan, en bancos y plataformas online, como Mi Investor, entre otras, que venden fondos indexados de gestoras como Vanguard y Shares o Amundi, a veces con importes mínimos muy bajos."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "También existen los gestores automatizados, llamados roboadvisors, como Indexa Capital, que te montan y equilibran una cartera de indexados a cambio de una comisión extra; Indexa pide mil euros para empezar.",
+  "oido": "También existen los gestores automatizados, llamados Roboadvisors como Indexa Capital, que te montan y equilibran una cartera de indexados a cambio de una comisión extra. Indexa pide 1.000 euros para empezar."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Mira la comisión de custodia: según la entidad va de cero a unas pocas décimas al año, y suma.",
+  "oido": "Mira la comisión de custodia, según la entidad, va de cero a unas pocas décimas al año y suma."
+ },
+ {
+  "e": 6,
+  "i": 3,
+  "parecido": 0.952,
+  "texto": "Y programa una aportación automática, por ejemplo cien euros cada mes el día después de cobrar: inviertes sin pensarlo ni dudar.",
+  "oido": "y programa una aportación automática, por ejemplo 100 euros, cada mes el día después de cobrar. Invierte sin pensarlo ni dudar."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Antes de comprar, abre la ficha del fondo y mira cuatro cosas.",
+  "oido": "Antes de comprar, abre la ficha del fondo y mira cuatro cosas."
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 0.944,
+  "texto": "El código isin: doce caracteres que identifican ese fondo y esa clase concreta, para no confundirte de producto.",
+  "oido": "El código eSIN, 12 caracteres que identifican ese fondo y esa clase concreta para no confundirte de producto."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "El documento de datos fundamentales, de unas tres páginas, con el nivel de riesgo y los gastos corrientes.",
+  "oido": "El documento de datos fundamentales de unas tres páginas con el nivel de riesgo y los gastos corrientes."
+ },
+ {
+  "e": 7,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "La divisa, y si el fondo cubre o no el riesgo de cambio.",
+  "oido": "la divisa y si el fondo cubre o no el riesgo de cambio."
+ },
+ {
+  "e": 7,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Y la réplica: física si compra las acciones del índice, sintética si lo imita con derivados.",
+  "oido": "Y la réplica, física si compra las acciones del índice, sintética si lo imita con derivados."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Ojo: indexarse es barato, pero no es seguro.",
+  "oido": "Ojo, indexarse es barato, pero no es seguro."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Entre finales de dos mil siete y marzo de dos mil nueve, el índice mundial de países desarrollados perdió más de la mitad de su valor, y un fondo indexado cae exactamente igual.",
+  "oido": "Entre finales de 2007 y marzo de 2009, el índice mundial de países desarrollados perdió más de la mitad de su valor y un fondo indexado cae exactamente igual."
+ },
+ {
+  "e": 8,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Solo deberías poner en bolsa dinero que no vayas a necesitar en muchos años, y con un fondo de emergencia aparte. Rentabilidad pasada no es rentabilidad garantizada.",
+  "oido": "Solo deberías poner en bolsa dinero que no vayas a necesitar en muchos años y con un fondo de emergencia aparte. Rentabilidad pasada no es rentabilidad garantizada."
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 0.957,
+  "texto": "Piensa en Laura, enfermera en Carabanchel, que aporta doscientos euros al mes: con un indexado en lugar de un fondo de sucursal caro podría acabar, en veinticinco años, con unos veinticuatro mil euros más.",
+  "oido": "Piensa en Laura, enfermera en Carabanchel, que aporta 200 euros al mes, con un indexado en lugar de un fondo de su cursal caro podría acabar en 25 años, con unos 24.000 euros más."
+ },
+ {
+  "e": 9,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Vale la pena un fondo indexado global de bajo coste, aportar cada mes en automático y traspasar en lugar de vender.",
+  "oido": "Vale la pena un fondo indexado global de bajo coste aportar cada mes en automático y traspasar en lugar de vender."
+ },
+ {
+  "e": 9,
+  "i": 2,
+  "parecido": 0.929,
+  "texto": "No vale la pena pagar comisiones altas sin motivo, comprar y vender por las noticias, ni usar un e te efe si vas a cambiar de producto a menudo.",
+  "oido": "No vale la pena pagar comisiones altas sin motivo, comprar y vender por las noticias. Ni usar un ETF si vas a cambiar de producto a menudo."
+ },
+ {
+  "e": 10,
+  "i": 0,
+  "parecido": 0.936,
+  "texto": "Quédate con esta idea, que popularizó John Bogle, el fundador de Vanguard: no busques la aguja, compra el pajar entero, y que sea barato.",
+  "oido": "Quédate con esta idea que popularizó homebogle el fundador de Vanguard. No busques la aguja, compra el pajar entero y que sea barato."
+ },
+ {
+  "e": 11,
+  "i": 0,
+  "parecido": 0.964,
+  "texto": "Tres principios: el coste es lo único que controlas seguro; en España, el fondo indexado te permite traspasar sin tributar; y la bolsa puede caer a la mitad.",
+  "oido": "Tres principios. El coste es lo único que controla seguro. En España el fondo indexado te permite traspasar sin tributar y la bolsa puede caer a la mitad."
+ },
+ {
+  "e": 11,
+  "i": 1,
+  "parecido": 0.957,
+  "texto": "Tu tarea de hoy: busca la ficha de un fondo indexado global, apunta su código isin, sus gastos corrientes y su réplica, y compáralo con un fondo que te hayan ofrecido en tu banco.",
+  "oido": "Tu tarea de hoy, busca la ficha de un fondo indexado global, apunta a su código eSIN, sus gastos corrientes y su réplica y compáralo con un fondo que te hayan ofrecido en tu banco."
+ },
+ {
+  "e": 11,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En la siguiente lección montamos con esto una cartera completa.",
+  "oido": "En la siguiente lección montamos con esto una cartera completa."
+ }
+]

@@ -1,0 +1,331 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Veinte mil euros en un fondo que cobra un uno coma ocho por ciento al año son trescientos sesenta euros cada año, gane o pierda el fondo.",
+  "oido": "20.000 euros en un fondo que cobra un 1,8% al año son 360 euros cada año, gane o pierda el fondo."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Y es muy probable que te lo ofrezcan con una sonrisa, en tu sucursal, como algo para ti.",
+  "oido": "Y es muy probable que te lo ofrezcan con una sonrisa en tu sucursal como algo para ti."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En esta lección vas a aprender a ver lo que hay detrás de cada producto antes de firmar.",
+  "oido": "En esta lección vas a aprender a ver lo que hay detrás de cada producto antes de firmar."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Primera idea: la persona que te atiende en la oficina es un comercial, no un asesor independiente.",
+  "oido": "Primera idea, la persona que te atiende en la oficina es un comercial, no un asesor independiente."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "La norma europea de mercados financieros obliga a la entidad a decirte si su asesoramiento es independiente o no.",
+  "oido": "La norma europea de mercados financieros obliga a la entidad a decirte si su asesoramiento es independiente o no."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "El independiente no puede quedarse comisiones de los productos que te recomienda; el no independiente sí, siempre que te lo informe.",
+  "oido": "El independiente no puede quedarse comisiones de los productos que te recomienda. El no independiente sí, siempre que te lo informe."
+ },
+ {
+  "e": 1,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Esas comisiones que el fondo devuelve al que lo vende se llaman retrocesiones, y salen de tu bolsillo cada año.",
+  "oido": "Esas comisiones que el fondo devuelve al que lo vende se llaman retrocesiones y salen de tu bolsillo cada año."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Antes de venderte un producto de inversión, lo normal es que el banco te haga un test.",
+  "oido": "Antes de venderte un producto de inversión, lo normal es que el banco te haga un test."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "El de conveniencia comprueba si tienes conocimientos y experiencia para entender el producto.",
+  "oido": "El de conveniencia comprueba si tienes conocimientos y experiencia para entender el producto."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "El de idoneidad, obligatorio cuando te recomiendan algo, mira además tus objetivos y tu situación económica.",
+  "oido": "El de idoneidad, obligatorio cuando te recomiendan algo, mira además tus objetivos y tu situación económica."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Contesta con la verdad, nunca dejes que te lo rellenen, y si el resultado dice que no es para ti, créetelo.",
+  "oido": "Contesta con la verdad, nunca dejes que te lo rellenen y si el resultado dice que no es para ti, créetelo."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "El producto estrella suele ser un fondo de la propia gestora del banco.",
+  "oido": "El producto estrella suele ser un fondo de la propia gestora del banco."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Pongamos veinte mil euros, veinte años y, como supuesto, un seis por ciento bruto al año, que nadie garantiza.",
+  "oido": "Pongamos 20.000 euros, 20 años y como supuesto, un 6% bruto al año que nadie garantiza."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 0.954,
+  "texto": "Con gastos del uno coma ocho por ciento acabarías con unos cuarenta y cinco mil quinientos euros; con un fondo indexado del cero coma dos, con unos sesenta y un mil setecientos.",
+  "oido": "Con gastos del 1,8% acabarías con unos 45.500 euros, con un fondo indexado del 0,2% con unos 60 y 1.700."
+ },
+ {
+  "e": 3,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Más de dieciséis mil euros de diferencia, solo por comisiones. Los fondos indexados los verás en el módulo tres.",
+  "oido": "Más de 16.000 euros de diferencia, solo por comisiones, los fondos indexados los verás en el módulo 3."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "En diciembre llega la campaña del plan de pensiones.",
+  "oido": "En diciembre llega la campaña del Plan de Pensiones."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Lo que aportas, hasta mil quinientos euros al año o el treinta por ciento de tus rendimientos del trabajo si es menos, se resta de tu base imponible.",
+  "oido": "Lo que aportas hasta 1.500 euros al año o el 30% de tus rendimientos del trabajo si es menos se resta de tu base imponible."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Si tu tipo marginal fuera del treinta por ciento, aportar mil quinientos euros te ahorraría cuatrocientos cincuenta euros este año.",
+  "oido": "Si tu tipo marginal fuera del 30%, aportar 1500 euros te ahorraría 450 euros este año."
+ },
+ {
+  "e": 4,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Pero no es un regalo: al rescatarlo, todo, lo aportado y lo ganado, tributa como rendimiento del trabajo.",
+  "oido": "Pero no es un regalo. Al rescatarlo, todo lo aportado y lo ganado tributa como rendimiento del trabajo."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Entonces, ¿cuándo compensa?",
+  "oido": "Entonces cuando compensa."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Cuando hoy pagas un tipo alto, esperas pagar menos al jubilarte y rescatarás poco a poco.",
+  "oido": "Cuando hoy pagas un tipo alto, esperas pagar menos al jubilarte y rescatarás poco a poco."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 0.923,
+  "texto": "No compensa si ganas poco, si lo sacarás todo de golpe o si el plan cobra mucho: la ley permite hasta un uno coma cinco por ciento de gestión más un cero coma dos de depósito al año.",
+  "oido": "No compensas y ganas poco si lo sacarás todo de golpe o si el plan cobra mucho. La ley permite hasta un 1,5% de gestión, más un 0,2% de depósito al año."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y recuerda que el dinero queda atado: solo puedes sacar antes, salvo casos tasados, lo aportado hace más de diez años.",
+  "oido": "Y recuerda que el dinero queda atado. Solo puedes sacar antes, salvo casos tasados, lo aportado hace más de 10 años."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Luego están los seguros de ahorro.",
+  "oido": "Luego están los seguros de ahorro."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 0.963,
+  "texto": "El plan individual de ahorro sistemático admite hasta ocho mil euros al año, y la ganancia queda exenta si, tras cinco años, lo cobras como renta vitalicia.",
+  "oido": "El plan individual de ahorro sistemático admite hasta 8000 euros al año y la ganancia queda exenta así, tras 5 años, lo cobras como renta vitalicia."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "El plan de ahorro a largo plazo admite cinco mil euros al año, garantiza al menos el ochenta y cinco por ciento y deja exenta la ganancia si no tocas nada en cinco años.",
+  "oido": "El plan de ahorro a largo plazo admite 5.000 euros al año, garantiza al menos el 85% y deja exenta la ganancia si no tocas nada en 5 años."
+ },
+ {
+  "e": 6,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "El unit linked es un seguro que invierte en fondos: puede sumar costes del seguro a los del fondo.",
+  "oido": "El Unit Linked es un seguro que invierte en fondos. Puede sumar costes del seguro a los del fondo."
+ },
+ {
+  "e": 6,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Y en los depósitos combinados, el tipo alto solo se aplica a la parte del depósito si metes el resto en un fondo; en los estructurados, cobrar depende de una bolsa o un índice.",
+  "oido": "Y en los depósitos combinados, el tipo alto solo se aplica a la parte del depósito si metes el resto en un fondo. En los estructurados, cobrar depende de una bolsa o un índice."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Si todo esto te parece exagerado, mira la historia reciente.",
+  "oido": "Si todo esto te parece exagerado, mira la historia reciente."
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Entre dos mil nueve y dos mil doce se vendieron participaciones preferentes y deuda subordinada a ahorradores que creían tener algo parecido a un depósito.",
+  "oido": "Entre 2009 y 2012 se vendieron participaciones preferentes y deuda subordinada a ahorradores que creían tener algo parecido a un depósito."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 0.92,
+  "texto": "Solo en Bankia y Catalunya Caixa, más de cuatrocientos diecisiete mil clientes minoristas y casi ocho mil millones de euros; muchos recuperaron parte por arbitraje.",
+  "oido": "Sólo en Banquia y Cataluña, Caixa, más de 417.000 clientes minoristas y casi 8.000 millones de euros. Muchos recuperaron parte por arbitraje."
+ },
+ {
+  "e": 7,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "En dos mil once, Bankia salió a bolsa y captó tres mil noventa y dos millones; un año después fue nacionalizada, y en dos mil dieciséis el Supremo anuló las compras de pequeños inversores por un folleto con graves inexactitudes.",
+  "oido": "En 2011, Bankia salió a Bolsa y captó 3.092 millones. Un año después fue nacionalizada y en 2016 el Supremo anuló las compras de pequeños inversores por un folleto con graves inexactitudes."
+ },
+ {
+  "e": 7,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "En dos mil diecisiete, el Banco Popular fue resuelto y vendido por un euro: sus accionistas y bonistas subordinados lo perdieron todo, pero los depositantes no perdieron nada.",
+  "oido": "En 2017 el Banco Popular fue resuelto y vendido por un euro. Sus accionistas y bonistas subordinados lo perdieron todo, pero los depositantes no perdieron nada."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "La lección es sencilla: antes de firmar nada, haz tres preguntas y exige las respuestas por escrito.",
+  "oido": "La lección es sencilla. Antes de firmar nada, haz tres preguntas y exige las respuestas por escrito."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Una: ¿cuánto me cuesta al año, en euros, sumándolo todo?",
+  "oido": "Una, ¿cuánto me cuesta al año? En euros sumándolo todo."
+ },
+ {
+  "e": 8,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Dos: ¿qué pasa si quiero salir antes, cuánto me cuesta y cuánto tardo?",
+  "oido": "2. ¿Qué pasa si quiero salir antes? ¿Cuánto me cuesta y cuánto tardo?"
+ },
+ {
+  "e": 8,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Tres: ¿quién garantiza qué, el fondo de garantía de depósitos, una aseguradora o nadie?",
+  "oido": "Tres, ¿quién garantiza que el Fondo de Garantía de Depósitos, una aseguradora o nadie?"
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Casi todas las respuestas están en un papel que el banco debe darte antes de contratar: el documento de datos fundamentales.",
+  "oido": "Casi todas las respuestas están en un papel que el banco debe darte antes de contratar, el documento de datos fundamentales."
+ },
+ {
+  "e": 9,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Tiene un indicador de riesgo del uno al siete, y un uno no significa que no puedas perder.",
+  "oido": "Tiene un indicador de riesgo del 1 al 7 y un 1 no significa que no puedas perder."
+ },
+ {
+  "e": 9,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "También muestra los costes en euros y escenarios de qué podría pasar con tu dinero.",
+  "oido": "También muestra los costes en euros y escenarios de que podría pasar con tu dinero."
+ },
+ {
+  "e": 9,
+  "i": 3,
+  "parecido": 0.926,
+  "texto": "Pídelo, llévatelo a casa y léelo con calma; y en la hipoteca, calcula si las bonificaciones compensan lo que pagas, que lo verás en el módulo cuatro.",
+  "oido": "pídelo, llévatelo a casa y leelo con calma. Y en la hipoteca, calculas y las bonificaciones compensan lo que pagas, que lo verás en el módulo 4."
+ },
+ {
+  "e": 10,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Quédate con esta frase.",
+  "oido": "Quédate con esta frase."
+ },
+ {
+  "e": 10,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Si no sabes cuánto te cuesta en euros, no lo firmes hoy.",
+  "oido": "Si no sabes cuánto te cuesta en euros, no lo firmes hoy."
+ },
+ {
+  "e": 11,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Tres principios. Uno: en la sucursal te atiende un vendedor, no tu asesor.",
+  "oido": "Tres principios, uno en la sucursal te atiende un vendedor no tu asesor."
+ },
+ {
+  "e": 11,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Dos: un punto de comisión al año se convierte en miles de euros con el tiempo.",
+  "oido": "2. Un punto de comisión al año se convierte en miles de euros con el tiempo."
+ },
+ {
+  "e": 11,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Tres: nadie firma hoy; primero, coste, salida y garantía por escrito.",
+  "oido": "3. Nadie firma hoy. Primero coste, salida y garantía por escrito."
+ },
+ {
+  "e": 11,
+  "i": 3,
+  "parecido": 0.95,
+  "texto": "Tu tarea: busca el documento de datos fundamentales de un producto que tengas y anota cuánto te cuesta al año.",
+  "oido": "Tu tarea busca el documento de datos fundamentales de un producto que tengas y anota cuánto te cuesta el año."
+ }
+]

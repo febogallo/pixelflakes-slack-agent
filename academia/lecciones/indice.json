@@ -1,28 +1,152 @@
 {
   "titulo": "Academia de Finanzas",
   "modulos": [
-    { "numero": 1, "titulo": "Fundamentos", "lecciones": [
-      { "id": "1-1", "modulo": 1, "titulo": "Tu mapa del dinero", "idea": "Presupuesto, tasa de ahorro y fondo de emergencia.", "duracion": null },
-      { "id": "1-2", "modulo": 1, "titulo": "Inflación e interés compuesto", "idea": "Por qué el dinero quieto pierde valor y cómo el tiempo multiplica lo invertido.", "duracion": null },
-      { "id": "1-3", "modulo": 1, "titulo": "Riesgo, rentabilidad y diversificación", "idea": "Qué riesgo asumes a cambio de qué rentabilidad esperada, y cómo repartirlo.", "duracion": null }
-    ]},
-    { "numero": 2, "titulo": "El banco en España", "lecciones": [
-      { "id": "2-1", "modulo": 2, "titulo": "Cuentas, depósitos, Letras y Fondo de Garantía", "idea": "Dónde aparcar el dinero sin riesgo y qué te protege si el banco cae.", "duracion": null },
-      { "id": "2-2", "modulo": 2, "titulo": "Lo que te venderán en la sucursal", "idea": "Fondos caros, planes de pensiones, seguros de ahorro y estructurados.", "duracion": null }
-    ]},
-    { "numero": 3, "titulo": "Invertir de verdad", "lecciones": [
-      { "id": "3-1", "modulo": 3, "titulo": "Fondos indexados y ETF", "idea": "Comprar el mercado entero con costes bajos.", "duracion": null },
-      { "id": "3-2", "modulo": 3, "titulo": "Acciones, bonos y cómo armar una cartera", "idea": "Piezas de una cartera y cómo combinarlas según tu horizonte.", "duracion": null },
-      { "id": "3-3", "modulo": 3, "titulo": "Fiscalidad del inversor en España y Madrid", "idea": "Qué impuestos pagas al invertir y cómo no pagar de más legalmente.", "duracion": null }
-    ]},
-    { "numero": 4, "titulo": "Más allá del banco", "lecciones": [
-      { "id": "4-1", "modulo": 4, "titulo": "Vivienda en Madrid: comprar o alquilar", "idea": "Hipoteca, alquiler e inmobiliario como inversión, con números.", "duracion": null },
-      { "id": "4-2", "modulo": 4, "titulo": "Alternativos: arte, coches, relojes, oro, cripto", "idea": "Qué hay detrás de las inversiones alternativas y el crowdfunding.", "duracion": null }
-    ]},
-    { "numero": 5, "titulo": "Criterio", "lecciones": [
-      { "id": "5-1", "modulo": 5, "titulo": "Lo que valía la pena y ya no", "idea": "Lo que funcionaba antes, lo que ya no y lo que ahora sí.", "duracion": null },
-      { "id": "5-2", "modulo": 5, "titulo": "Conceptos transversales, éxitos y fracasos", "idea": "Ideas que atraviesan todo el curso, con casos reales.", "duracion": null },
-      { "id": "5-3", "modulo": 5, "titulo": "Sesgos y tu plan en siete pasos", "idea": "Los errores de tu cabeza y un plan escrito para evitarlos.", "duracion": null }
-    ]}
+    {
+      "numero": 1,
+      "titulo": "Fundamentos",
+      "lecciones": [
+        {
+          "id": "1-1",
+          "modulo": 1,
+          "titulo": "Tu mapa del dinero",
+          "idea": "Aprende a leer tu nómina, repartirla y pagarte primero, para decidir qué hacer antes de invertir un solo euro.",
+          "duracion": 299,
+          "disponible": true,
+          "audio": true
+        },
+        {
+          "id": "1-2",
+          "modulo": 1,
+          "titulo": "Inflación e interés compuesto",
+          "idea": "Entiende cómo la inflación se come el dinero parado y cómo el tiempo y las comisiones deciden cuánto crece el que invierte.",
+          "duracion": 288,
+          "disponible": true,
+          "audio": true
+        },
+        {
+          "id": "1-3",
+          "modulo": 1,
+          "titulo": "Riesgo, rentabilidad y diversificación",
+          "idea": "Distingue el riesgo que se aguanta del que se evita y decide cuánto riesgo te corresponde según tu horizonte y tu estómago.",
+          "duracion": 302,
+          "disponible": true,
+          "audio": true
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "El banco en España",
+      "lecciones": [
+        {
+          "id": "2-1",
+          "modulo": 2,
+          "titulo": "Cuentas, depósitos, Letras del Tesoro y Fondo de Garantía",
+          "idea": "Dónde aparcar el dinero que no puedes arriesgar: sin pagar comisiones, comparando por TAE, dentro de la garantía de 100.000 € y sabiendo comprar Letras sin intermediarios.",
+          "duracion": 355,
+          "disponible": true,
+          "audio": true
+        },
+        {
+          "id": "2-2",
+          "modulo": 2,
+          "titulo": "Lo que te venderán en la sucursal",
+          "idea": "Tu banco gana dinero con lo que te vende: aprende a traducir cualquier producto a euros de coste, salida y garantía antes de firmar.",
+          "duracion": 316,
+          "disponible": true,
+          "audio": true
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Invertir de verdad",
+      "lecciones": [
+        {
+          "id": "3-1",
+          "modulo": 3,
+          "titulo": "Fondos indexados y ETF",
+          "idea": "Comprar el mercado entero con costes mínimos suele ganar a casi todos los gestores; aprende a elegir fondo, plataforma y formato en España.",
+          "duracion": 326,
+          "disponible": true,
+          "audio": true
+        },
+        {
+          "id": "3-2",
+          "modulo": 3,
+          "titulo": "Acciones, bonos y cómo armar una cartera",
+          "idea": "Qué son acciones y bonos, por qué no elegir valores sueltos y cómo repartir tu dinero según tu horizonte y las caídas que puedes aguantar.",
+          "duracion": 332,
+          "disponible": true,
+          "audio": true
+        },
+        {
+          "id": "3-3",
+          "modulo": 3,
+          "titulo": "Fiscalidad del inversor en España (y Madrid)",
+          "idea": "Cuánto y cuándo tributan tus inversiones en 2026, y cómo decidir entre vender, traspasar o compensar pérdidas para pagar lo justo.",
+          "duracion": 338,
+          "disponible": true,
+          "audio": true
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titulo": "Más allá del banco",
+      "lecciones": [
+        {
+          "id": "4-1",
+          "modulo": 4,
+          "titulo": "Vivienda en Madrid: comprar, alquilar o invertir",
+          "idea": "Tu casa es consumo antes que inversión: calcula la entrada real, la cuota prudente y el coste que no recuperas antes de decidir si compras, alquilas o metes dinero en ladrillo.",
+          "duracion": 364,
+          "disponible": true,
+          "audio": true
+        },
+        {
+          "id": "4-2",
+          "modulo": 4,
+          "titulo": "Alternativos: coleccionables, oro, cripto y crowdfunding",
+          "idea": "Los alternativos pueden ser una pasión, pero no dan renta y cuestan mucho entrar y salir: trátalos como un satélite pequeño de dinero que puedas perder y pásalos por cinco preguntas antes de comprar.",
+          "duracion": 375,
+          "disponible": true,
+          "audio": true
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titulo": "Criterio",
+      "lecciones": [
+        {
+          "id": "5-1",
+          "modulo": 5,
+          "titulo": "Lo que valía la pena y ya no (y lo que ahora sí)",
+          "idea": "Las reglas del dinero cambian cada pocos años; si sabes cuáles caducan y cuáles no, revisas tu plan una vez al año en lugar de heredar el de tus padres.",
+          "duracion": 305,
+          "disponible": true,
+          "audio": true
+        },
+        {
+          "id": "5-2",
+          "modulo": 5,
+          "titulo": "Conceptos transversales y casos de éxito y fracaso",
+          "idea": "Un puñado de ideas (caja, margen, deuda, liquidez, incentivos) explican por qué prosperan unos negocios y se hunden otros, y te sirven para decidir en tu propio bolsillo.",
+          "duracion": 300,
+          "disponible": true,
+          "audio": true
+        },
+        {
+          "id": "5-3",
+          "modulo": 5,
+          "titulo": "Sesgos y tu plan en siete pasos",
+          "idea": "Tu mayor riesgo como inversor es tu propia cabeza; un plan escrito, automático y revisado una vez al año te protege de ella.",
+          "duracion": 294,
+          "disponible": true,
+          "audio": true
+        }
+      ]
+    }
   ]
 }
