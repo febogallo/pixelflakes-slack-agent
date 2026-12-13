@@ -1,0 +1,596 @@
+{
+  "id": "5-3",
+  "modulo": 5,
+  "orden": 3,
+  "titulo": "Sesgos y tu plan en siete pasos",
+  "idea": "Tu mayor riesgo como inversor es tu propia cabeza; un plan escrito, automático y revisado una vez al año te protege de ella.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Hay un dato incómodo: el inversor medio gana menos que los propios fondos en los que invierte.",
+        "No porque los fondos sean malos, sino porque entra tarde y sale pronto.",
+        "Hoy veremos los sesgos que nos pasan factura y, para cerrar el curso, el plan completo en siete pasos.",
+        "Sin grandilocuencia: un plan sencillo que puedas mantener."
+      ],
+      "visual": {
+        "antetitulo": "Módulo 5 · Criterio",
+        "titular": "Tu cabeza es tu mayor riesgo",
+        "sub": "Sesgos y plan en siete pasos"
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "La brecha",
+      "narracion": [
+        "El informe de Morningstar llamado Mind the Gap compara lo que ganan los fondos con lo que ganan de verdad quienes los compran, según cuándo meten y sacan su dinero.",
+        "En los diez años hasta diciembre de dos mil veinticinco, en fondos de Estados Unidos, los fondos rindieron un nueve coma nueve por ciento anual y el inversor medio, un ocho coma siete.",
+        "Son uno coma dos puntos al año perdidos por entrar y salir a destiempo.",
+        "Con diez mil euros, a ese ritmo y en diez años, serían unos veinticinco mil setecientos frente a unos veintitrés mil: más de dos mil seiscientos euros de diferencia.",
+        "Es un ejemplo, no una promesa, y es un dato de Estados Unidos, pero la psicología es la misma aquí."
+      ],
+      "visual": {
+        "titulo": "Rentabilidad anual a 10 años",
+        "unidad": "%",
+        "barras": [
+          {
+            "etiqueta": "Los fondos",
+            "valor": 9.9,
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "etiqueta": "El inversor medio",
+            "valor": 8.7,
+            "tono": "duele",
+            "en": 1
+          }
+        ],
+        "nota": "A dic. 2025 · fondos de EE. UU. · Morningstar"
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "Pérdida",
+      "narracion": [
+        "El primer sesgo es la aversión a la pérdida.",
+        "Los estudios clásicos de Kahneman y Tversky sitúan el dolor de perder en torno al doble de lo que alegra ganar lo mismo.",
+        "Por eso vendes en la caída para que deje de doler, y justo ahí conviertes una pérdida sobre el papel en una pérdida real.",
+        "Si el plan sigue siendo el mismo, la caída por sí sola no es motivo para cambiarlo."
+      ],
+      "visual": {
+        "valor": "≈ 2×",
+        "etiqueta": "Lo que duele perder frente a lo que alegra ganar",
+        "nota": "Kahneman y Tversky · estimación orientativa",
+        "tono": "duele",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Más sesgos",
+      "narracion": [
+        "Hay más sesgos, y casi todos van de la mano.",
+        "El exceso de confianza: en un estudio clásico de Barber y Odean, de mil novecientos noventa y uno a mil novecientos noventa y seis, los hogares que más operaban ganaron un once coma cuatro por ciento anual.",
+        "El mercado, en cambio, rindió un diecisiete coma nueve.",
+        "El rebaño y el miedo a quedarte fuera: comprar porque todos compran, cuando el precio ya ha subido.",
+        "El anclaje y la actualidad: aferrarte al precio que pagaste o creer que lo de esta semana seguirá igual.",
+        "Y la contabilidad mental y la confirmación: tratar distinto el dinero del finiquito que el del sueldo, y leer solo lo que te da la razón."
+      ],
+      "visual": {
+        "titulo": "Cuatro trampas habituales",
+        "items": [
+          {
+            "texto": "Exceso de confianza",
+            "detalle": "Operaban más: 11,4 % frente a 17,9 %",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "texto": "Rebaño y miedo a quedarte fuera",
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "texto": "Anclaje y sesgo de actualidad",
+            "tono": "duele",
+            "en": 4
+          },
+          {
+            "texto": "Contabilidad mental y confirmación",
+            "tono": "duele",
+            "en": 5
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Protégete",
+      "narracion": [
+        "Tu cerebro no va a cambiar, así que cambia el entorno.",
+        "Automatiza: una aportación mensual que se ejecuta sola, el día que cobras, no deja sitio a la emoción.",
+        "Escribe tus reglas cuando estés tranquilo: cuánto aportas, cuándo reequilibras y qué harás si la bolsa cae un treinta por ciento.",
+        "Y no mires la cartera a diario: cuantas más veces la mires, más tentaciones tendrás de tocarla."
+      ],
+      "visual": {
+        "titulo": "Impulso frente a sistema",
+        "a": {
+          "rotulo": "Tu impulso",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Mirar la cartera a diario",
+              "en": 3
+            },
+            {
+              "texto": "Vender en pánico",
+              "en": 1
+            },
+            {
+              "texto": "Comprar lo que sube",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "Tu sistema",
+          "tono": "resuelto",
+          "puntos": [
+            {
+              "texto": "Aportación automática",
+              "en": 1
+            },
+            {
+              "texto": "Reglas escritas",
+              "en": 2
+            },
+            {
+              "texto": "Una revisión al año",
+              "en": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Plan 1 a 4",
+      "narracion": [
+        "Y ahora, el plan que cierra el curso, en siete pasos y en este orden.",
+        "Uno: conoce tus números, lo que ingresas, lo que gastas y lo que ahorras, como vimos en la primera lección.",
+        "Dos: elimina la deuda cara, como la de la tarjeta de crédito, porque pagarla es una rentabilidad segura.",
+        "Tres: monta tu fondo de emergencia, varios meses de gastos en algo líquido y seguro.",
+        "Cuatro: define objetivos con plazo, porque lo que necesitas dentro de cinco años no se invierte como lo de dentro de treinta."
+      ],
+      "visual": {
+        "titulo": "La base del plan",
+        "pasos": [
+          {
+            "texto": "1 · Conoce tus números",
+            "detalle": "Ingresos, gastos, ahorro",
+            "en": 1
+          },
+          {
+            "texto": "2 · Elimina la deuda cara",
+            "detalle": "Tarjetas y préstamos caros",
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "texto": "3 · Fondo de emergencia",
+            "detalle": "Líquido y seguro",
+            "en": 3
+          },
+          {
+            "texto": "4 · Objetivos y plazos",
+            "detalle": "Cada meta, su fecha",
+            "en": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Plan 5 a 7",
+      "narracion": [
+        "Cinco: automatiza una aportación mensual a una cartera diversificada y barata, como los indexados del módulo tres.",
+        "Seis: optimiza costes e impuestos, con comisiones bajas y la fiscalidad que ya conoces de su lección.",
+        "Siete: revisa una vez al año y no toques el resto del tiempo.",
+        "Ese es todo el plan: lo difícil no es entenderlo, es no abandonarlo."
+      ],
+      "visual": {
+        "titulo": "El motor del plan",
+        "pasos": [
+          {
+            "texto": "5 · Aporta de forma automática",
+            "detalle": "Cartera diversificada y barata",
+            "tono": "resuelto",
+            "en": 0
+          },
+          {
+            "texto": "6 · Optimiza costes e impuestos",
+            "detalle": "Comisiones y fiscalidad",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "7 · Revisa una vez al año",
+            "detalle": "Y no toques",
+            "tono": "resuelto",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Revisión anual",
+      "narracion": [
+        "Una vez al año, por ejemplo en diciembre, repasa cinco cosas.",
+        "Primera, tu tasa de ahorro y tus gastos fijos.",
+        "Segunda, tu fondo de emergencia: ¿cubre todavía los meses que quieres?",
+        "Tercera, tu cartera: si se ha desviado mucho de tu reparto original, reequilíbrala, mejor con tus nuevas aportaciones.",
+        "Cuarta, costes y reglas: comisiones, topes fiscales y tipos.",
+        "Quinta, tus objetivos: ¿han cambiado tu vida o tus plazos?"
+      ],
+      "visual": {
+        "titulo": "Checklist de diciembre",
+        "items": [
+          {
+            "texto": "Ahorro y gastos fijos",
+            "en": 1
+          },
+          {
+            "texto": "Fondo de emergencia",
+            "en": 2
+          },
+          {
+            "texto": "Reparto de la cartera",
+            "en": 3
+          },
+          {
+            "texto": "Costes, topes y tipos",
+            "en": 4
+          },
+          {
+            "texto": "Objetivos y plazos",
+            "en": 5
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Alarmas",
+      "narracion": [
+        "Por último, las alarmas de los chiringuitos financieros, según la Comisión Nacional del Mercado de Valores.",
+        "Llamadas o mensajes que nadie ha pedido, y prisa por decidir ya.",
+        "Promesas de rentabilidades altas sin riesgo, bonificaciones por entrar y esquemas piramidales.",
+        "Webs muy pulidas y redes llenas de seguidores, que no prueban nada.",
+        "Nadie te pregunta por tu perfil, algo que sí deben hacer los intermediarios autorizados.",
+        "Antes de dar un euro, comprueba la entidad en los registros de la comisión y busca sus advertencias."
+      ],
+      "visual": {
+        "titulo": "Señales de chiringuito",
+        "items": [
+          {
+            "texto": "Contacto no pedido y urgencia",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "texto": "Alta rentabilidad sin riesgo",
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "texto": "Web pulida, redes llenas",
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "texto": "Nadie pregunta por tu perfil",
+            "tono": "duele",
+            "en": 4
+          },
+          {
+            "texto": "Compruébalo en la CNMV",
+            "tono": "resuelto",
+            "en": 5
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Para cerrar el curso, una sola idea.",
+        "Un plan aburrido que cumples gana a uno brillante que abandonas."
+      ],
+      "visual": {
+        "texto": "Un plan aburrido que cumples gana a uno brillante que abandonas.",
+        "firma": "Módulo 5 · Criterio"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Tu tarea",
+      "narracion": [
+        "Has recorrido el curso desde tu presupuesto hasta tu plan, y ahora tienes criterio, no certezas.",
+        "Ninguna rentabilidad está garantizada, y esto es educación, no asesoramiento personalizado.",
+        "Tu tarea final: escribe tu plan de siete pasos en una sola página, con tus cifras, la fecha de tu revisión anual y las reglas que seguirás si la bolsa cae.",
+        "Ponla donde la veas y vuelve a ella dentro de un año."
+      ],
+      "visual": {
+        "principios": [
+          {
+            "texto": "Automatiza y no mires cada día",
+            "en": 0
+          },
+          {
+            "texto": "Escribe tus reglas antes de la tormenta",
+            "en": 2
+          },
+          {
+            "texto": "Revisa una vez al año",
+            "en": 2
+          }
+        ],
+        "tarea": "Tu plan de siete pasos en una página"
+      }
+    }
+  ],
+  "principios": [
+    "Automatiza tu aportación y no mires la cartera cada día.",
+    "Escribe tus reglas antes de la tormenta, no durante.",
+    "Sigue los siete pasos en orden y revisa el plan una vez al año."
+  ],
+  "tarea": {
+    "titulo": "Tu plan de siete pasos en una página (30 minutos)",
+    "pasos": [
+      "En una hoja, escribe los siete pasos y rellénalos con tus cifras: ingresos, gastos y ahorro, deuda cara, meses de fondo de emergencia, objetivos con plazo y aportación mensual.",
+      "Anota el producto concreto donde irá tu aportación automática y su comisión total anual.",
+      "Escribe tres reglas por si la bolsa cae, por ejemplo: no vendo en una caída del 20 %, solo reequilibro en diciembre y no miro la cartera más de una vez al mes.",
+      "Programa la aportación automática y pon en el calendario una cita anual de revisión, con el checklist de esta lección."
+    ],
+    "hecho_cuando": "Tienes una página con los siete pasos y tus cifras, tres reglas escritas, la aportación programada y la revisión anual en el calendario."
+  },
+  "caso_madrid": {
+    "titulo": "Daniel y la caída del veinte por ciento",
+    "texto": "Daniel, director de arte de 31 años que vive en Chamberí, tiene 12.000 € en un fondo indexado global y aporta 400 € al mes de forma automática. Un otoño, una mala racha hace caer su fondo un 20 %: de 12.000 € a 9.600 €. El impulso le pide vender. Pero tiene sus reglas escritas en una hoja: no vender en caídas, reequilibrar solo en diciembre y mirar la cartera una vez al mes. Pasan unos meses y el fondo sube un 25 %: 9.600 € × 1,25 = 12.000 €. Si hubiera vendido, se habría quedado en 9.600 € y sin la recuperación; sus aportaciones, además, compraron participaciones más baratas durante la caída. Es un ejemplo hipotético: no hay garantía de que las caídas se recuperen ni de cuándo. Lo que Daniel sí controla es qué hace él.",
+    "numeros": [
+      {
+        "etiqueta": "Valor inicial de la cartera",
+        "valor": "12.000 €"
+      },
+      {
+        "etiqueta": "Tras caer un 20 %",
+        "valor": "9.600 €"
+      },
+      {
+        "etiqueta": "Subida necesaria para recuperarse",
+        "valor": "25 %"
+      },
+      {
+        "etiqueta": "Aportación mensual automática",
+        "valor": "400 €"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Tu cartera de 12.000 € cae un 20 %. ¿Cuánto vale ahora y cuánto debe subir para volver a los 12.000 €?",
+      "opciones": [
+        "9.600 € y subir un 20 %",
+        "9.600 € y subir un 25 %",
+        "10.000 € y subir un 20 %",
+        "9.600 € y subir un 30 %"
+      ],
+      "correcta": 1,
+      "explicacion": "12.000 × 0,80 = 9.600 €. Para volver a 12.000 € hay que multiplicar por 1,25, es decir, subir un 25 %, porque la subida se aplica a una base menor. Por eso las caídas grandes cuestan más de recuperar de lo que parece."
+    },
+    {
+      "pregunta": "Según Morningstar, un inversor ha obtenido el 8,7 % anual y los fondos el 9,9 % durante 10 años. Con 10.000 € iniciales y sin aportaciones, ¿cuál es la diferencia final aproximada?",
+      "opciones": [
+        "Unos 120 €",
+        "Unos 1.200 €",
+        "Unos 12.000 €",
+        "Unos 2.700 €"
+      ],
+      "correcta": 3,
+      "explicacion": "10.000 × 1,099^10 ≈ 25.703 € y 10.000 × 1,087^10 ≈ 23.030 €: unos 2.700 € de diferencia. Es un ejemplo con datos de EE. UU. y no garantiza nada, pero muestra que 1,2 puntos al año pesan mucho al acumularse."
+    },
+    {
+      "pregunta": "Un compañero de trabajo cuenta que ha ganado mucho con un activo de moda y te escribe cada día que «si no entras ahora, te quedas fuera». ¿Qué sesgo te empuja a comprar?",
+      "opciones": [
+        "El efecto rebaño y el miedo a quedarse fuera",
+        "La aversión a la pérdida",
+        "El sesgo de confirmación",
+        "El anclaje en el precio de compra"
+      ],
+      "correcta": 0,
+      "explicacion": "Comprar porque otros compran y por miedo a perderte la subida es el efecto rebaño y el miedo a quedarte fuera. Suele aparecer cuando el precio ya ha subido mucho. Las otras opciones describen sesgos distintos."
+    },
+    {
+      "pregunta": "Tienes 3.000 € ahorrados y una deuda de tarjeta de 2.000 € con un interés alto. Según el orden del plan, ¿qué haces primero?",
+      "opciones": [
+        "Invertir los 3.000 € en un fondo diversificado",
+        "Dejar la deuda y aumentar el fondo de emergencia",
+        "Eliminar la deuda cara antes de invertir o ampliar el fondo, conservando un pequeño colchón",
+        "Pagar solo el mínimo de la tarjeta e invertir el resto"
+      ],
+      "correcta": 2,
+      "explicacion": "El paso dos es eliminar la deuda cara: pagarla equivale a una rentabilidad segura que ninguna inversión te garantiza. Invertir con deuda cara pendiente o pagar solo el mínimo hace que los intereses te coman lo que ganes."
+    },
+    {
+      "pregunta": "Una persona que dice llamar de un «servicio de inversión» te insiste en que firmes hoy para obtener un 15 % garantizado. ¿Qué haces?",
+      "opciones": [
+        "Pido unos días y firmo si tiene buena web",
+        "Cuelgo, pido todo por escrito y compruebo la entidad y sus advertencias en los registros de la CNMV",
+        "Firmo, porque la garantía lo hace seguro",
+        "Le doy mis datos para que me envíe más información"
+      ],
+      "correcta": 1,
+      "explicacion": "Contacto no pedido, urgencia y una rentabilidad alta garantizada son señales de alarma de la CNMV. Una web bonita no prueba nada. Nunca des tus datos antes de comprobar que la entidad está autorizada."
+    },
+    {
+      "pregunta": "Miras tu cartera todos los días y cada caída te da ganas de vender. ¿Qué cambio te protege mejor?",
+      "opciones": [
+        "Mirarla dos veces al día para reaccionar antes",
+        "Cambiar de fondo cada vez que cae",
+        "Automatizar la aportación, escribir tus reglas y revisar una vez al año",
+        "Esperar a que suba para volver a entrar"
+      ],
+      "correcta": 2,
+      "explicacion": "La brecha de comportamiento nace de decidir con emoción y a destiempo. Automatizar, fijar reglas por escrito y revisar solo una vez al año reduce las ocasiones de equivocarte. Mirar más o cambiar de fondo las aumenta."
+    }
+  ],
+  "ficha": {
+    "titular": "Tu plan en siete pasos",
+    "dato_gigante": {
+      "valor": "1,2 pts",
+      "etiqueta": "al año: lo que perdió el inversor medio frente a sus fondos (EE. UU., 10 años a dic. 2025)"
+    },
+    "bloques": [
+      {
+        "titulo": "Los siete pasos, en orden",
+        "puntos": [
+          "1 · Conoce tus números",
+          "2 · Elimina la deuda cara",
+          "3 · Fondo de emergencia",
+          "4 · Objetivos y plazos",
+          "5 · Aportación automática a una cartera diversificada y barata",
+          "6 · Optimiza costes e impuestos",
+          "7 · Revisa una vez al año y no toques"
+        ]
+      },
+      {
+        "titulo": "Sesgos y antídotos",
+        "puntos": [
+          "Aversión a la pérdida: duele ~2× → reglas escritas",
+          "Exceso de confianza → operar menos",
+          "Rebaño y miedo a quedarte fuera → aportación automática",
+          "Anclaje y actualidad → mirar el plan, no el precio de compra",
+          "Contabilidad mental y confirmación → un solo plan, fuentes contrarias"
+        ]
+      },
+      {
+        "titulo": "Checklist de diciembre",
+        "puntos": [
+          "Tasa de ahorro y gastos fijos",
+          "Fondo de emergencia",
+          "Reparto de la cartera",
+          "Costes, topes fiscales y tipos",
+          "Objetivos y plazos"
+        ]
+      },
+      {
+        "titulo": "Alarmas de chiringuito (CNMV)",
+        "puntos": [
+          "Llamadas o correos no solicitados",
+          "Urgencia para decidir",
+          "Rentabilidad alta sin riesgo",
+          "Bonificaciones de entrada y esquemas piramidales",
+          "Nadie te pregunta por tu perfil",
+          "Compruébalo en los registros y advertencias de la CNMV"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Automatizar la aportación y revisar una vez al año",
+      "Escribir tus reglas antes de que llegue la caída",
+      "Comprobar toda entidad en los registros de la CNMV"
+    ],
+    "no_vale_la_pena": [
+      "Mirar la cartera a diario",
+      "Comprar por miedo a quedarte fuera",
+      "Invertir con deuda cara pendiente"
+    ],
+    "ojo": [
+      "El dato de Morningstar es de fondos de EE. UU.; la brecha varía por periodo y categoría",
+      "La estimación del doble en aversión a la pérdida es orientativa",
+      "Educativo, no asesoramiento personalizado; ninguna rentabilidad está garantizada"
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Aversión a la pérdida",
+      "definicion": "Tendencia a sentir una pérdida con más intensidad que una ganancia del mismo importe, estimada en torno al doble."
+    },
+    {
+      "termino": "Brecha de comportamiento",
+      "definicion": "Diferencia entre lo que rinde un fondo y lo que gana el inversor medio por comprar y vender a destiempo."
+    },
+    {
+      "termino": "Efecto rebaño",
+      "definicion": "Imitar lo que hace la mayoría, por ejemplo comprar porque todos compran, sin análisis propio."
+    },
+    {
+      "termino": "Anclaje",
+      "definicion": "Dar demasiado peso a una cifra de referencia, como el precio al que compraste."
+    },
+    {
+      "termino": "Sesgo de confirmación",
+      "definicion": "Buscar solo información que respalda lo que ya piensas e ignorar la contraria."
+    },
+    {
+      "termino": "Contabilidad mental",
+      "definicion": "Tratar el dinero de forma distinta según su origen o destino, aunque un euro sea un euro."
+    },
+    {
+      "termino": "Reequilibrar",
+      "definicion": "Devolver tu cartera a su reparto original, vendiendo lo que más ha subido o dirigiendo aportaciones a lo que menos pesa."
+    },
+    {
+      "termino": "Chiringuito financiero",
+      "definicion": "Entidad o persona que ofrece servicios de inversión sin autorización, a menudo con promesas de rentabilidad alta y presión."
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Mind the Gap 2026: 8,7 % anual el inversor medio frente a 9,9 % de los fondos en los diez años a 31-12-2025 (EE. UU.); brecha de unos 1,2 puntos, un 12 % de la rentabilidad",
+      "fuente": "Morningstar, US Mind the Gap 2026",
+      "url": "https://www.morningstar.com/content/cs-assets/v3/assets/blt9415ea4cc4157833/blt852a4301adc2f5db/6a7373d51f7b5ae2da78e1e8/US_Mind_the_Gap_2026.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Resumen del informe Mind the Gap 2026 (misma cifra de 1,2 puntos)",
+      "fuente": "Advisor Perspectives",
+      "url": "https://www.advisorperspectives.com/commentaries/2026/08/21/what-advisors-can-learn-from-the-investor-return-gap",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Barber y Odean (2000): los hogares que más operaban ganaron un 11,4 % anual frente al 17,9 % del mercado, 1991-1996",
+      "fuente": "Journal of Finance, Barber y Odean",
+      "url": "https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Aversión a la pérdida: las pérdidas pesan más que las ganancias",
+      "fuente": "Kahneman y Tversky (1984)",
+      "url": "https://www.psy.miami.edu/_assets/pdf/rpo-articles/kahneman-and-tversky-1984.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Estimación de aversión a la pérdida en torno a 2 (mediana 2,25 en Tversky y Kahneman, 1992; metaanálisis cerca de 2)",
+      "fuente": "Universidad de Múnich (documento de trabajo)",
+      "url": "https://epub.ub.uni-muenchen.de/75121/1/275.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Decálogo de la CNMV contra los chiringuitos financieros: señales de alarma y cómo comprobar la autorización",
+      "fuente": "CNMV",
+      "url": "https://www.cnmv.es/portal/inversor/decalogo-chiringuitos",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Letra a 12 meses en torno al 3,1 % y fondo de garantía de 100.000 € por depositante y entidad",
+      "fuente": "Raisin (con datos del Tesoro)",
+      "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/",
+      "consultado": "2026-12"
+    }
+  ]
+}

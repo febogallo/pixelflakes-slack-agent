@@ -1,0 +1,396 @@
+{
+  "id": "5-2",
+  "modulo": 5,
+  "orden": 2,
+  "titulo": "Conceptos transversales y casos de éxito y fracaso",
+  "idea": "Un puñado de ideas (caja, margen, deuda, liquidez, incentivos) explican por qué prosperan unos negocios y se hunden otros, y te sirven para decidir en tu propio bolsillo.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Imagina que facturas seis mil euros por un trabajo de diseño, pero tu cliente te paga a noventa días.",
+        "En tu hoja de cálculo ganas dinero, y en tu cuenta del banco no tienes para el alquiler.",
+        "Hoy verás los conceptos que explican por qué se hunden empresas que ganan dinero, y por qué otras prosperan sin hacer ruido.",
+        "Sirven para analizar cualquier negocio, y también tu propio bolsillo."
+      ],
+      "visual": {
+        "antetitulo": "Módulo 5 · Criterio",
+        "titular": "Conceptos que sirven para todo",
+        "sub": "Cinco casos reales, de éxito y de fracaso"
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Caja o beneficio",
+      "narracion": [
+        "Sigamos con tu factura de seis mil euros.",
+        "Este mes tienes cuatro mil euros de gastos: el estudio, las licencias y tu propio sueldo.",
+        "Sobre el papel ganas dos mil euros; en la cuenta, te faltan cuatro mil hasta que el cliente pague.",
+        "Con frecuencia las empresas no quiebran por perder dinero, sino por quedarse sin caja el día que toca pagar."
+      ],
+      "visual": {
+        "titulo": "Dos formas de contar el mismo mes",
+        "a": {
+          "rotulo": "Beneficio",
+          "tono": "neutro",
+          "puntos": [
+            { "texto": "Facturas 6.000 € y gastas 4.000 €", "en": 1 },
+            { "texto": "Sobre el papel: +2.000 €", "en": 2 }
+          ]
+        },
+        "b": {
+          "rotulo": "Caja",
+          "tono": "duele",
+          "puntos": [
+            { "texto": "Pagas hoy 4.000 €", "en": 1 },
+            { "texto": "Cobras en 90 días", "en": 2 },
+            { "texto": "Hoy en cuenta: −4.000 €", "en": 3 }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Cuatro ideas",
+      "narracion": [
+        "Cuatro ideas más te acompañarán toda la vida.",
+        "El margen es lo que te queda de cada euro vendido; con un margen pequeño necesitas mucho volumen.",
+        "El apalancamiento es usar deuda para crecer: multiplica las ganancias y también las pérdidas.",
+        "El coste de oportunidad es lo que dejas de ganar por elegir una cosa en lugar de otra.",
+        "Y el margen de seguridad es comprar con colchón, pagando bastante menos de lo que crees que vale."
+      ],
+      "visual": {
+        "titulo": "Vocabulario de bolsillo",
+        "items": [
+          { "texto": "Margen", "detalle": "Lo que queda de cada euro", "en": 1 },
+          { "texto": "Apalancamiento", "detalle": "Deuda: multiplica lo bueno y lo malo", "tono": "duele", "en": 2 },
+          { "texto": "Coste de oportunidad", "detalle": "Lo que dejas de ganar", "en": 3 },
+          { "texto": "Margen de seguridad", "detalle": "Comprar con colchón", "tono": "resuelto", "en": 4 }
+        ]
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Caso Inditex",
+      "narracion": [
+        "Veamos quién lo hace bien, empezando por Inditex, la empresa de Zara.",
+        "Vende en tienda y cobra en el acto; a sus proveedores les paga más tarde.",
+        "Por eso tiene un fondo de maniobra negativo: a octubre de dos mil veinticinco, unos seis mil ciento cuarenta y siete millones de euros que en la práctica son dinero de terceros trabajando para ella.",
+        "Y no debe dinero neto: ronda los once mil millones de euros de caja neta.",
+        "Para ti, la lección es el orden: si cobras antes de pagar trabajas con dinero ajeno, y si pagas antes de cobrar eres tú quien financia, así que haz que tu nómina entre antes que los recibos."
+      ],
+      "visual": {
+        "titulo": "El ciclo de caja de Inditex",
+        "pasos": [
+          { "texto": "Vende y cobra al momento", "tono": "resuelto", "en": 1 },
+          { "texto": "Paga a proveedores más tarde", "tono": "resuelto", "en": 1 },
+          { "texto": "Fondo de maniobra: −6.147 M€", "detalle": "Octubre de 2025", "tono": "neutro", "en": 2 },
+          { "texto": "Caja neta: casi 11.000 M€", "detalle": "Cierre del ejercicio 2025", "tono": "resuelto", "en": 3 }
+        ]
+      }
+    },
+    {
+      "tipo": "reparto",
+      "chip": "Caso Mercadona",
+      "narracion": [
+        "Otro ejemplo de casa: Mercadona.",
+        "En dos mil veinticinco facturó unos cuarenta y un mil ochocientos cincuenta y ocho millones de euros y ganó mil setecientos veintinueve, algo más del cuatro por ciento: un margen pequeño.",
+        "De ese beneficio reinvirtió mil trescientos ochenta y tres millones, el ochenta por ciento, y repartió el resto en dividendos.",
+        "Margen pequeño, mucho volumen y reinversión: es el interés compuesto aplicado a un negocio.",
+        "Para ti, una aportación constante que reinviertes pesa más que un golpe de suerte."
+      ],
+      "visual": {
+        "titulo": "Beneficio de Mercadona en 2025",
+        "partes": [
+          { "etiqueta": "Reinvertido", "valor": 1383, "tono": "resuelto", "en": 2 },
+          { "etiqueta": "Dividendos", "valor": 346, "tono": "neutro", "en": 2 }
+        ],
+        "centro": "1.729 M€"
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Caso Vanguard",
+      "narracion": [
+        "Ahora, los incentivos: quién gana cuando tú inviertes.",
+        "En mil novecientos setenta y seis John Bogle lanzó el primer fondo indexado abierto al público general; esperaba captar entre cincuenta y ciento cincuenta millones de dólares y reunió poco más de once.",
+        "Su gestora, Vanguard, pertenece a sus propios fondos, que son de los inversores, así que cuanto menos cobra, más te queda a ti.",
+        "A finales de dos mil veinticuatro, en Estados Unidos, los fondos indexados costaban de media cero coma once por ciento al año y los de gestión activa, cero coma cincuenta y nueve.",
+        "Antes de hablar de rentabilidad, pregunta siempre quién cobra y cuánto."
+      ],
+      "visual": {
+        "titulo": "Coste anual medio de un fondo, EE. UU.",
+        "unidad": "%",
+        "barras": [
+          { "etiqueta": "Indexados", "valor": 0.11, "tono": "resuelto", "en": 3 },
+          { "etiqueta": "Gestión activa", "valor": 0.59, "tono": "duele", "en": 3 }
+        ],
+        "nota": "Cierre de 2024 · Morningstar, media ponderada"
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Liquidez",
+      "narracion": [
+        "Pasemos a los fracasos, con una diferencia que casi nadie explica.",
+        "Solvencia es valer más de lo que debes; liquidez es tener dinero disponible hoy para pagar lo que vence hoy.",
+        "Tu piso puede valer mucho y aun así no puedes pagar el recibo de la luz con ladrillos.",
+        "Un banco o una empresa pueden parecer sólidos y caer por falta de liquidez."
+      ],
+      "visual": {
+        "titulo": "No son lo mismo",
+        "a": {
+          "rotulo": "Solvencia",
+          "tono": "neutro",
+          "puntos": [
+            { "texto": "Lo que tienes supera lo que debes", "en": 1 },
+            { "texto": "Se ve en el balance", "en": 1 }
+          ]
+        },
+        "b": {
+          "rotulo": "Liquidez",
+          "tono": "duele",
+          "puntos": [
+            { "texto": "Dinero para pagar hoy", "en": 1 },
+            { "texto": "Se agota en días", "en": 3 }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "linea_tiempo",
+      "chip": "Caso Popular",
+      "narracion": [
+        "Eso le pasó al Banco Popular en dos mil diecisiete.",
+        "Según la patronal bancaria, entre abril y mayo perdió más de nueve mil millones de euros de depósitos.",
+        "El seis de junio el Banco Central Europeo lo declaró inviable por su situación de liquidez, y el siete de junio se vendió al Santander por un euro.",
+        "Los depositantes quedaron protegidos; los accionistas y los tenedores de deuda subordinada perdieron su inversión.",
+        "Para ti: ten liquidez en tu fondo de emergencia, y recuerda que el fondo de garantía cubre hasta cien mil euros por titular y por entidad."
+      ],
+      "visual": {
+        "titulo": "Banco Popular, 2017",
+        "hitos": [
+          { "fecha": "Abr-may", "texto": "Salen más de 9.000 M€ de depósitos", "tono": "duele", "en": 1 },
+          { "fecha": "6 jun", "texto": "El BCE: inviable por liquidez", "tono": "duele", "en": 2 },
+          { "fecha": "7 jun", "texto": "Vendido al Santander por 1 €", "tono": "neutro", "en": 2 },
+          { "fecha": "Después", "texto": "Depositantes protegidos", "tono": "resuelto", "en": 3 }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Caso Nueva Rumasa",
+      "narracion": [
+        "Otro fracaso que duele al pequeño ahorrador: Nueva Rumasa.",
+        "Entre dos mil ocho y dos mil diez el grupo emitió pagarés a particulares con un interés garantizado que se cita en torno al ocho por ciento anual.",
+        "En dos mil once llegaron los impagos y el concurso, y la acusación habla de más de cuatro mil inversores y más de trescientos millones de euros captados.",
+        "Aquellos pagarés no eran un depósito ni los cubría el fondo de garantía.",
+        "Una rentabilidad alta sin explicación suele ser el precio de un riesgo que no te han enseñado."
+      ],
+      "visual": {
+        "titulo": "Señales que ya conoces",
+        "items": [
+          { "texto": "Rentabilidad alta garantizada", "detalle": "En torno al 8 % anual", "tono": "duele", "en": 1 },
+          { "texto": "Sin fondo de garantía", "detalle": "No era un depósito", "tono": "duele", "en": 3 },
+          { "texto": "Nadie explica de dónde sale", "detalle": "Esa es la pregunta", "tono": "neutro", "en": 4 }
+        ]
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Si te quedas con una sola frase, que sea esta.",
+        "Si no entiendes de dónde sale la rentabilidad, probablemente sales tú."
+      ],
+      "visual": {
+        "texto": "Si no entiendes de dónde sale la rentabilidad, sales tú.",
+        "firma": "Módulo 5 · Criterio"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Tu tarea",
+      "narracion": [
+        "Tus tres ideas: mira la caja y no solo el beneficio, pregunta quién cobra y de dónde sale la rentabilidad, y reinvierte sin perder liquidez.",
+        "Tu tarea de media hora: haz un calendario de cobros y pagos de tus próximos noventa días y localiza la semana más ajustada.",
+        "Después elige una empresa que conozcas y apunta, del último informe anual, sus ventas, su beneficio, su deuda neta y su caja."
+      ],
+      "visual": {
+        "principios": [
+          { "texto": "Mira la caja, no solo el beneficio", "en": 0 },
+          { "texto": "Pregunta quién cobra y de dónde sale", "en": 0 },
+          { "texto": "Reinvierte y conserva liquidez", "en": 0 }
+        ],
+        "tarea": "Calendario de caja a 90 días y ficha de una empresa"
+      }
+    }
+  ],
+  "principios": [
+    "Mira la caja y no solo el beneficio: se quiebra por falta de liquidez.",
+    "Pregunta quién cobra y de dónde sale la rentabilidad antes de comprar.",
+    "Reinvierte de forma constante y conserva siempre liquidez."
+  ],
+  "tarea": {
+    "titulo": "Tu calendario de caja y una ficha de empresa en 30 minutos",
+    "pasos": [
+      "En una hoja, anota semana a semana durante 90 días lo que esperas cobrar y lo que tienes que pagar, y calcula el saldo acumulado.",
+      "Marca la semana con el saldo más bajo y decide cuánto colchón necesitas para no depender de la tarjeta de crédito.",
+      "Elige una empresa que conozcas, abre su último informe anual (en su web de inversores o en la CNMV) y apunta ventas, beneficio, deuda neta y caja.",
+      "Escribe una frase: ¿gana dinero y además genera caja, o solo lo primero?"
+    ],
+    "hecho_cuando": "Tienes un calendario de 90 días con el saldo mínimo marcado y una ficha con cuatro cifras de una empresa y tu conclusión en una frase."
+  },
+  "caso_madrid": {
+    "titulo": "Marta, el estudio y la semana más justa",
+    "texto": "Marta tiene un estudio de motion graphics en Lavapiés, en Madrid. En octubre factura 9.000 € a un cliente a 60 días, pero sus gastos del mes (alquiler del local, licencias y su nómina) suman 5.000 €. En la hoja de resultados gana 4.000 €, pero en el banco le faltan 5.000 € hasta que el cliente pague. Al hacer su calendario de 90 días descubre que la semana más justa llega a mediados de noviembre, con un saldo de menos 1.800 €. Decide pedir un anticipo del 30 % al cliente, negociar el pago de licencias en trimestral y mantener 6.000 € en un depósito aparte, su colchón. No necesita deuda ni tarjeta: solo ordenar las fechas. Ha aplicado, a escala pequeña, lo que hace Inditex: cobrar antes de pagar siempre que se pueda.",
+    "numeros": [
+      { "etiqueta": "Factura a 60 días", "valor": "9.000 €" },
+      { "etiqueta": "Gastos del mes", "valor": "5.000 €" },
+      { "etiqueta": "Beneficio sobre el papel", "valor": "4.000 €" },
+      { "etiqueta": "Anticipo pedido (30 % de 9.000 €)", "valor": "2.700 €" }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Un autónomo factura 9.000 € a 60 días y este mes paga 5.000 € de gastos. ¿Cómo está su mes?",
+      "opciones": [
+        "Beneficio de 5.000 € y caja de 9.000 €",
+        "Beneficio de 9.000 € y caja de 4.000 €",
+        "Beneficio de 4.000 € sobre el papel y caja de −5.000 € hasta cobrar",
+        "Pérdida de 5.000 € y caja de 4.000 €"
+      ],
+      "correcta": 2,
+      "explicacion": "El beneficio contable cuenta lo facturado menos los gastos: 9.000 − 5.000 = 4.000 €. La caja solo refleja lo cobrado y pagado hoy: pagó 5.000 € y no ha cobrado nada. Por eso muchas empresas con beneficios acaban quebrando por falta de caja."
+    },
+    {
+      "pregunta": "¿Por qué un negocio como Inditex se beneficia de un fondo de maniobra negativo?",
+      "opciones": [
+        "Cobra al contado a sus clientes y paga más tarde a sus proveedores, así trabaja con dinero ajeno",
+        "Porque tiene mucha deuda bancaria barata",
+        "Porque guarda un gran inventario sin vender",
+        "Porque cobra a sus proveedores por adelantado"
+      ],
+      "correcta": 0,
+      "explicacion": "Cobrar en tienda antes de pagar a proveedores significa financiarse con dinero de terceros sin intereses. La deuda bancaria y el stock inmóvil son justo lo contrario, y no es el proveedor quien paga al comprador."
+    },
+    {
+      "pregunta": "Una empresa gana 2.000 millones y reinvierte el 80 % de su beneficio, como hizo Mercadona en 2025. ¿Cuánto reinvierte?",
+      "opciones": ["1.200 millones", "1.600 millones", "400 millones", "2.000 millones"],
+      "correcta": 1,
+      "explicacion": "2.000 × 0,80 = 1.600 millones. 400 sería el reparto en dividendos (el 20 %). Reinvertir es la versión empresarial del interés compuesto: lo ganado vuelve a trabajar."
+    },
+    {
+      "pregunta": "Tienes 150.000 € en una sola entidad. Si falla, ¿cuánto cubre el fondo de garantía de depósitos y qué te conviene hacer?",
+      "opciones": [
+        "Todo: 150.000 €, no hace falta hacer nada",
+        "50.000 €, y mantenerlo en esa entidad",
+        "Ninguna cantidad, el fondo no existe",
+        "100.000 € por titular y entidad; repartir el exceso entre entidades o productos"
+      ],
+      "correcta": 3,
+      "explicacion": "El fondo cubre hasta 100.000 € por titular y por entidad, así que el exceso de 50.000 € queda sin cobertura. Repartir el dinero entre entidades es una solución sencilla. Ojo: la garantía no cubre acciones ni pagarés."
+    },
+    {
+      "pregunta": "Un conocido te ofrece pagarés de una empresa familiar al 9 % garantizado, cuando una Letra a 12 meses ronda el 3,1 %. ¿Qué haces primero?",
+      "opciones": [
+        "Compro: el 9 % es el triple",
+        "Compro una cantidad pequeña para probar",
+        "Pregunto de dónde sale esa rentabilidad, quién responde si falla y si la entidad está autorizada, y no compro si no me convence",
+        "Compro si el comercial me promete que es seguro"
+      ],
+      "correcta": 2,
+      "explicacion": "Una diferencia tan grande sobre una Letra es una señal de alarma, como en Nueva Rumasa. Tres preguntas: de dónde sale la rentabilidad, quién la garantiza y si está autorizado. Comprar «una pequeña cantidad» o fiarte de una promesa verbal no resuelve nada."
+    },
+    {
+      "pregunta": "Dos fondos siguen el mismo índice: uno cobra el 0,10 % anual y el otro el 1,00 %. Con 10.000 € invertidos, ¿cuánto cuesta de más el segundo en un año?",
+      "opciones": ["90 €", "100 €", "9 €", "900 €"],
+      "correcta": 0,
+      "explicacion": "El primero cuesta 10 € (0,10 % de 10.000) y el segundo 100 € (1,00 %); la diferencia es 90 €. Y esa diferencia se repite cada año y se acumula, por eso conviene preguntar siempre quién cobra y cuánto."
+    }
+  ],
+  "ficha": {
+    "titular": "Cinco ideas, cinco casos",
+    "dato_gigante": { "valor": "80 %", "etiqueta": "del beneficio de 2025 que Mercadona reinvirtió (1.383 de 1.729 M€)" },
+    "bloques": [
+      {
+        "titulo": "Conceptos clave",
+        "puntos": [
+          "Caja ≠ beneficio: se quiebra por falta de caja",
+          "Margen: lo que queda de cada euro vendido",
+          "Apalancamiento: deuda que multiplica ganancias y pérdidas",
+          "Coste de oportunidad: lo que dejas de ganar",
+          "Margen de seguridad: comprar con colchón",
+          "Liquidez (pagar hoy) ≠ solvencia (valer más de lo que debes)",
+          "Incentivos: ¿quién cobra cuando tú inviertes?",
+          "Interés compuesto de negocio: reinvertir el beneficio"
+        ]
+      },
+      {
+        "titulo": "Casos de éxito",
+        "puntos": [
+          "Inditex: cobra al contado, paga a proveedores más tarde, caja neta cercana a 11.000 M€",
+          "Mercadona: 1.729 M€ de beneficio en 2025 sobre 41.858 M€ de ventas; reinvirtió el 80 %",
+          "Vanguard: propiedad de sus fondos y costes bajos (0,11 % frente a 0,59 %, EE. UU., 2024)",
+          "Berkshire Hathaway: el float de los seguros, unos 176.000 M$ a cierre de 2025",
+          "Costco: las cuotas de socio son cerca de la mitad del beneficio operativo (análisis, 2026)"
+        ]
+      },
+      {
+        "titulo": "Casos de fracaso",
+        "puntos": [
+          "Banco Popular (2017): fuga de depósitos y venta por 1 € al Santander",
+          "Nueva Rumasa (2011): pagarés en torno al 8 % que dejaron de pagarse",
+          "Abengoa (2015): preconcurso con unos 9.000 M€ de deuda bruta financiera",
+          "Pescanova (2013): concurso con deuda de miles de millones de euros",
+          "Kodak: inventó la cámara digital en 1975 y entró en concurso (Capítulo 11) en enero de 2012"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Mirar caja y deuda antes que beneficio",
+      "Preguntar siempre quién cobra y cuánto",
+      "Mantener liquidez y repartir más de 100.000 € entre entidades"
+    ],
+    "no_vale_la_pena": [
+      "Confundir ganar dinero con tener dinero",
+      "Perseguir rentabilidades altas garantizadas",
+      "Apalancarte sin colchón de liquidez"
+    ],
+    "ojo": [
+      "Las cifras de empresas cambian cada año: usa siempre el último informe anual",
+      "Los casos judiciales (Nueva Rumasa) siguen sus procedimientos: usa solo hechos contrastados",
+      "Educativo, no asesoramiento personalizado; el pasado no garantiza resultados"
+    ]
+  },
+  "glosario": [
+    { "termino": "Flujo de caja", "definicion": "Dinero que realmente entra y sale de un negocio o de tu cuenta en un periodo; no coincide necesariamente con el beneficio." },
+    { "termino": "Margen", "definicion": "Parte de cada euro vendido que queda como beneficio una vez pagados los costes." },
+    { "termino": "Apalancamiento", "definicion": "Usar deuda para invertir o crecer; amplía las ganancias y también las pérdidas." },
+    { "termino": "Coste de oportunidad", "definicion": "Lo que dejas de ganar al elegir una opción en lugar de la mejor alternativa." },
+    { "termino": "Fondo de maniobra", "definicion": "Diferencia entre lo que una empresa tiene por cobrar o en stock y lo que debe a corto plazo; si es negativo, usa dinero de proveedores." },
+    { "termino": "Liquidez", "definicion": "Capacidad de pagar lo que vence ya con dinero disponible o fácil de convertir en efectivo." },
+    { "termino": "Solvencia", "definicion": "Situación en la que lo que posees vale más que lo que debes." },
+    { "termino": "Float", "definicion": "Dinero que una aseguradora cobra por adelantado en primas y mantiene invertido hasta que paga los siniestros." }
+  ],
+  "fuentes": [
+    { "dato": "Inditex 2025: ventas 39.864 M€, beneficio neto 6.220 M€, publicado el 11 de marzo de 2026", "fuente": "Forbes España", "url": "https://forbes.es/economia/887848/inditex-logra-beneficio-record-de-6-220-millones-en-2025-un-6-mas-con-ventas-de-39-864-millones-32/", "consultado": "2026-12" },
+    { "dato": "Inditex: posición financiera neta de 10.958 M€ a 31-1-2026", "fuente": "Modaes", "url": "https://www.modaes.com/empresa/inditex-hace-menos-caja-eleva-solo-en-89-millones-su-posicion-financiera-neta-en-2025", "consultado": "2026-12" },
+    { "dato": "Inditex: fondo de maniobra operativo de −6.147 M€ a octubre de 2025", "fuente": "Resultados de Inditex de nueve meses del ejercicio 2025", "url": "https://www.hispanidad.com/uploads/s1/13/93/61/4/resultados-de-inditex-en-los-nueve-primeros-meses-de-su-ejercicio-fiscal-2025.pdf", "consultado": "2026-12" },
+    { "dato": "Inditex entre las compañías del IBEX 35 sin deuda neta", "fuente": "Forbes España", "url": "https://forbes.es/empresas/646007/inditex-logista-e-indra-las-unicas-companias-del-ibex-35-sin-deuda-neta/", "consultado": "2026-12" },
+    { "dato": "Mercadona 2025: facturación 41.858 M€, beneficio neto 1.729 M€, reinversión 1.383 M€ y dividendos 346 M€", "fuente": "elDiario.es", "url": "https://www.eldiario.es/comunitat-valenciana/economia/mercadona-gano-1-729-millones-euros-2025-alcanzo-28-5-cuota-mercado-alcanzar-41-500-milloones_1_13054918.html", "consultado": "2026-12" },
+    { "dato": "Vanguard: primer fondo indexado a 31-8-1976, ~11 M$ captados frente a 50-150 M$ esperados; costes medios 2024 indexados 0,11 % y activos 0,59 % (Morningstar)", "fuente": "Vanguard", "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html", "consultado": "2026-12" },
+    { "dato": "Estructura de propiedad de Vanguard (los fondos son de los inversores y poseen la gestora) y primer fondo accesible a particulares", "fuente": "Money", "url": "https://money.com/money/5505122/jack-bogle-obituary", "consultado": "2026-12" },
+    { "dato": "Banco Popular: el BCE lo declaró inviable por estrés de liquidez el 6-6-2017; venta al Santander por 1 € el 7-6-2017; depositantes protegidos", "fuente": "Junta Única de Resolución", "url": "https://www.srb.europa.eu/node/315", "consultado": "2026-12" },
+    { "dato": "Banco Popular: salida de 9.331 M€ de depósitos en abril y mayo de 2017", "fuente": "Diari de Tarragona (datos de la AEB)", "url": "https://www.diaridetarragona.com/economia/139815/el-popular-sufrio-una-fuga-de-depositos-de-9300-millones-los-dos-meses-antes-de-su-venta-20170721-0007-bldt201707210007.html", "consultado": "2026-12" },
+    { "dato": "Fondo de garantía de depósitos: hasta 100.000 € por depositante y entidad", "fuente": "Raisin", "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/", "consultado": "2026-12" },
+    { "dato": "Nueva Rumasa: pagarés con interés garantizado del 8 % entre 2008 y 2010", "fuente": "Europa Press / Iustel", "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1050973", "consultado": "2026-12" },
+    { "dato": "Nueva Rumasa: acusación sobre 4.110 inversores y 337,3 M€ captados; 8 de 13 sociedades emisoras nunca pagaron", "fuente": "Europa Press / Iustel", "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1053570", "consultado": "2026-12" },
+    { "dato": "Berkshire Hathaway: float de seguros de unos 176.000 M$ a cierre de 2025", "fuente": "Insurance Business", "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/berkshire-hathaways-2025-operating-earnings-slip-as-insurance-underwriting-drops-566943.aspx", "consultado": "2026-12" },
+    { "dato": "Kodak: primera cámara digital en 1975 (Steve Sasson) y Capítulo 11 el 19-1-2012", "fuente": "CBC", "url": "https://www.cbc.ca/1.1291452", "consultado": "2026-12" },
+    { "dato": "Abengoa: preconcurso en 2015 con unos 9.000 M€ de deuda bruta financiera", "fuente": "Público", "url": "https://www.publico.es/economia/abengoa-meses-cerrar-acuerdo-acreedores.html", "consultado": "2026-12" },
+    { "dato": "Pescanova: concurso de acreedores en 2013", "fuente": "Público", "url": "https://www.publico.es/actualidad/pescanova-declara-concurso-acreedores-y.html", "consultado": "2026-12" },
+    { "dato": "Costco: cuotas de socio, en torno al 50 % del beneficio operativo en el ejercicio 2026 (cifra aproximada de un análisis)", "fuente": "Mitrade", "url": "https://www.mitrade.com/insights/news/live-news/article-8-2298176-20261206", "consultado": "2026-12" }
+  ]
+}

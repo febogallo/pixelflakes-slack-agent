@@ -25,16 +25,31 @@
       "narracion": [
         "Un banco es, en esencia, un intermediario: recoge depósitos y los presta o los invierte.",
         "Su negocio es el margen: lo que gana con tu dinero menos lo que te paga a ti.",
-        "A finales de dos mil veintiséis, el Banco Central Europeo remunera los depósitos de los bancos al dos coma cinco por ciento, y el mercado espera una subida en su reunión del diecisiete de diciembre.",
+        "A finales de dos mil veintiséis, el Banco Central Europeo remunera los depósitos de los bancos al dos coma cinco por ciento.",
         "Si tu cuenta te paga cero, todo ese diferencial se lo queda el banco."
       ],
       "visual": {
         "titulo": "Cómo gana el banco con tu saldo",
         "pasos": [
-          {"texto": "Tú depositas", "detalle": "Cuenta corriente: 0 %", "en": 0},
-          {"texto": "El banco presta o invierte", "en": 1},
-          {"texto": "El BCE le paga 2,50 %", "detalle": "Facilidad de depósito, oct. 2026", "en": 2},
-          {"texto": "El margen es suyo", "tono": "duele", "en": 3}
+          {
+            "texto": "Tú depositas",
+            "detalle": "Cuenta corriente: 0 %",
+            "en": 0
+          },
+          {
+            "texto": "El banco presta o invierte",
+            "en": 1
+          },
+          {
+            "texto": "El BCE le paga 2,50 %",
+            "detalle": "Facilidad de depósito, oct. 2026",
+            "en": 2
+          },
+          {
+            "texto": "El margen es suyo",
+            "tono": "duele",
+            "en": 3
+          }
         ]
       }
     },
@@ -53,17 +68,32 @@
           "rotulo": "Cuenta que cobra",
           "tono": "duele",
           "puntos": [
-            {"texto": "10 €/mes = 120 €/año", "en": 1}
+            {
+              "texto": "10 €/mes = 120 €/año",
+              "en": 1
+            }
           ]
         },
         "b": {
           "rotulo": "Cómo evitarlo",
           "tono": "resuelto",
           "puntos": [
-            {"texto": "Exención por nómina o recibos", "en": 2},
-            {"texto": "Cuentas online sin comisiones", "en": 2},
-            {"texto": "Cuenta de pago básica: máx. 3 €/mes", "en": 3},
-            {"texto": "Gratis si eres vulnerable", "en": 3}
+            {
+              "texto": "Exención por nómina o recibos",
+              "en": 2
+            },
+            {
+              "texto": "Cuentas online sin comisiones",
+              "en": 2
+            },
+            {
+              "texto": "Cuenta de pago básica: máx. 3 €/mes",
+              "en": 3
+            },
+            {
+              "texto": "Gratis si eres vulnerable",
+              "en": 3
+            }
           ]
         }
       }
@@ -99,9 +129,24 @@
         "titulo": "12.000 € durante un año",
         "unidad": "€",
         "barras": [
-          {"etiqueta": "Cuenta corriente 0 %", "valor": 0, "tono": "duele", "en": 1},
-          {"etiqueta": "Cuenta 3 % con tope 5.000 €", "valor": 150, "tono": "duele", "en": 2},
-          {"etiqueta": "Depósito 2,5 % TAE", "valor": 300, "tono": "resuelto", "en": 3}
+          {
+            "etiqueta": "Cuenta corriente 0 %",
+            "valor": 0,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "Cuenta 3 % con tope 5.000 €",
+            "valor": 150,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Depósito 2,5 % TAE",
+            "valor": 300,
+            "tono": "resuelto",
+            "en": 3
+          }
         ],
         "nota": "Ejemplo, antes de impuestos"
       }
@@ -119,10 +164,28 @@
       "visual": {
         "titulo": "Diciembre 2026: foto, no promesa",
         "items": [
-          {"texto": "Media depósitos nuevos: 2,35 %", "detalle": "Banco de España, octubre 2026", "en": 1},
-          {"texto": "Mejores a 12 meses: ~3,7 % TAE", "detalle": "Bancos europeos online", "en": 2},
-          {"texto": "Cuentas remuneradas: 2-4 % TAE", "detalle": "Con topes y promociones", "tono": "duele", "en": 3},
-          {"texto": "Dónde mirar", "detalle": "Banco de España y comparadores", "tono": "resuelto", "en": 4}
+          {
+            "texto": "Media depósitos nuevos: 2,35 %",
+            "detalle": "Banco de España, octubre 2026",
+            "en": 1
+          },
+          {
+            "texto": "Mejores a 12 meses: ~3,7 % TAE",
+            "detalle": "Bancos europeos online",
+            "en": 2
+          },
+          {
+            "texto": "Cuentas remuneradas: 2-4 % TAE",
+            "detalle": "Con topes y promociones",
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "texto": "Dónde mirar",
+            "detalle": "Banco de España y comparadores",
+            "tono": "resuelto",
+            "en": 4
+          }
         ]
       }
     },
@@ -134,7 +197,7 @@
         "Cubre hasta cien mil euros por titular y por entidad, sumando todas tus cuentas y depósitos en ese banco, y debe pagarte en siete días hábiles.",
         "Una cuenta con dos titulares se reparte entre ambos, y cada uno tiene su propio límite.",
         "Ojo con los bancos de otros países de la Unión Europea que operan aquí: te protege el fondo de su país, con el mismo límite, pero tendrías que tratar con él.",
-        "Fondos de inversión, acciones y seguros no son depósitos: esta garantía no los cubre."
+        "Y no te protege de las caídas: si tus fondos o tus acciones pierden valor, esa pérdida es tuya, y los seguros tampoco son depósitos."
       ],
       "visual": {
         "valor": "100.000 €",
@@ -157,10 +220,26 @@
       "visual": {
         "titulo": "Comprar Letras sin intermediarios",
         "pasos": [
-          {"texto": "Abre una cuenta directa", "detalle": "tesoro.es o Banco de España", "en": 2},
-          {"texto": "Petición no competitiva", "detalle": "Mínimo 1.000 €, tipo medio", "en": 3},
-          {"texto": "Pagas menos de 1.000 € por letra", "en": 3},
-          {"texto": "Al vencer cobras 1.000 €", "detalle": "Comisión: 1,5 por mil", "tono": "resuelto", "en": 4}
+          {
+            "texto": "Abre una cuenta directa",
+            "detalle": "tesoro.es o Banco de España",
+            "en": 2
+          },
+          {
+            "texto": "Petición no competitiva",
+            "detalle": "Mínimo 1.000 €, tipo medio",
+            "en": 3
+          },
+          {
+            "texto": "Pagas menos de 1.000 € por letra",
+            "en": 3
+          },
+          {
+            "texto": "Al vencer cobras 1.000 €",
+            "detalle": "Comisión: 1,5 por mil",
+            "tono": "resuelto",
+            "en": 4
+          }
         ]
       }
     },
@@ -177,10 +256,27 @@
         "titulo": "Letras: tipo medio en subasta",
         "unidad": "%",
         "barras": [
-          {"etiqueta": "3 meses", "valor": 2.65, "en": 0},
-          {"etiqueta": "6 meses", "valor": 2.89, "en": 0},
-          {"etiqueta": "9 meses", "valor": 2.94, "en": 0},
-          {"etiqueta": "12 meses", "valor": 3.07, "tono": "resuelto", "en": 0}
+          {
+            "etiqueta": "3 meses",
+            "valor": 2.65,
+            "en": 0
+          },
+          {
+            "etiqueta": "6 meses",
+            "valor": 2.89,
+            "en": 0
+          },
+          {
+            "etiqueta": "9 meses",
+            "valor": 2.94,
+            "en": 0
+          },
+          {
+            "etiqueta": "12 meses",
+            "valor": 3.07,
+            "tono": "resuelto",
+            "en": 0
+          }
         ],
         "nota": "Subastas del 10-nov y 1-dic de 2026"
       }
@@ -200,19 +296,40 @@
           "rotulo": "Depósito o Letra",
           "tono": "neutro",
           "puntos": [
-            {"texto": "Tipo fijo al contratar", "en": 1},
-            {"texto": "Depósito: garantía de 100.000 €", "en": 2},
-            {"texto": "Letra: deuda del Estado", "en": 2}
+            {
+              "texto": "Tipo fijo al contratar",
+              "en": 1
+            },
+            {
+              "texto": "Depósito: garantía de 100.000 €",
+              "en": 2
+            },
+            {
+              "texto": "Letra: deuda del Estado",
+              "en": 2
+            }
           ]
         },
         "b": {
           "rotulo": "Fondo monetario",
           "tono": "neutro",
           "puntos": [
-            {"texto": "Sigue al tipo del BCE", "en": 1},
-            {"texto": "Liquidez en pocos días", "en": 1},
-            {"texto": "Sin garantía de depósitos", "en": 2},
-            {"texto": "Traspaso sin impuestos", "en": 3}
+            {
+              "texto": "Sigue al tipo del BCE",
+              "en": 1
+            },
+            {
+              "texto": "Liquidez en pocos días",
+              "en": 1
+            },
+            {
+              "texto": "Sin garantía de depósitos",
+              "en": 2
+            },
+            {
+              "texto": "Traspaso sin impuestos",
+              "en": 3
+            }
           ]
         }
       }
@@ -230,10 +347,28 @@
       "visual": {
         "titulo": "Cada euro a su sitio",
         "items": [
-          {"texto": "Cuenta sin comisiones", "detalle": "Día a día", "en": 1},
-          {"texto": "Remunerada, depósito, Letras", "detalle": "Fondo de emergencia, 1-2 años", "tono": "resuelto", "en": 2},
-          {"texto": "Largo plazo: otra herramienta", "detalle": "Módulo 3", "en": 3},
-          {"texto": "Lucía: +445 € al año", "detalle": "12.000 € reordenados", "tono": "resuelto", "en": 4}
+          {
+            "texto": "Cuenta sin comisiones",
+            "detalle": "Día a día",
+            "en": 1
+          },
+          {
+            "texto": "Remunerada, depósito, Letras",
+            "detalle": "Fondo de emergencia, 1-2 años",
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "texto": "Largo plazo: otra herramienta",
+            "detalle": "Módulo 3",
+            "en": 3
+          },
+          {
+            "texto": "Lucía: +445 € al año",
+            "detalle": "12.000 € reordenados",
+            "tono": "resuelto",
+            "en": 4
+          }
         ]
       }
     },
@@ -260,9 +395,18 @@
       ],
       "visual": {
         "principios": [
-          {"texto": "No pagues por guardar tu dinero", "en": 0},
-          {"texto": "Compara por TAE y lee la letra pequeña", "en": 1},
-          {"texto": "Máximo 100.000 € por titular y entidad", "en": 2}
+          {
+            "texto": "No pagues por guardar tu dinero",
+            "en": 0
+          },
+          {
+            "texto": "Compara por TAE y lee la letra pequeña",
+            "en": 1
+          },
+          {
+            "texto": "Máximo 100.000 € por titular y entidad",
+            "en": 2
+          }
         ],
         "tarea": "Tu cuenta frente a la última subasta de Letras"
       }
@@ -287,10 +431,22 @@
     "titulo": "Lucía reordena su colchón de 12.000 €",
     "texto": "Lucía tiene 31 años, trabaja en Madrid y guardaba su fondo de emergencia, 12.000 €, en la cuenta corriente de siempre: 0 % de interés y 10 € al mes de mantenimiento porque cobra la nómina en otro banco. Primero cambia a una cuenta sin comisiones y se ahorra 120 € al año. Después divide el dinero: deja 4.000 € en una cuenta remunerada al 2 % TAE sin tope, para tener liquidez inmediata (80 € al año), y con 8.000 € pide ocho Letras a 12 meses en tesoro.es con petición no competitiva. En la subasta del 1 de diciembre de 2026 el tipo medio fue del 3,071 %: paga unos 7.754,58 € y al vencimiento, el 10 de diciembre de 2027, cobrará 8.000 €, unos 245 € de rendimiento. En total mejora unos 445 € al año antes de impuestos. Antes comprobó que no supera 100.000 € en ninguna entidad y apuntó en su calendario la fecha de vencimiento para decidir si reinvierte.",
     "numeros": [
-      {"etiqueta": "Comisión eliminada", "valor": "120 €/año"},
-      {"etiqueta": "Cuenta remunerada 4.000 € al 2 %", "valor": "80 €"},
-      {"etiqueta": "8 Letras a 12 meses al 3,071 %", "valor": "≈ 245 €"},
-      {"etiqueta": "Mejora total antes de impuestos", "valor": "≈ 445 €/año"}
+      {
+        "etiqueta": "Comisión eliminada",
+        "valor": "120 €/año"
+      },
+      {
+        "etiqueta": "Cuenta remunerada 4.000 € al 2 %",
+        "valor": "80 €"
+      },
+      {
+        "etiqueta": "8 Letras a 12 meses al 3,071 %",
+        "valor": "≈ 245 €"
+      },
+      {
+        "etiqueta": "Mejora total antes de impuestos",
+        "valor": "≈ 445 €/año"
+      }
     ]
   },
   "quiz": [
@@ -363,7 +519,10 @@
   ],
   "ficha": {
     "titular": "Dinero seguro: dónde y cómo",
-    "dato_gigante": {"valor": "100.000 €", "etiqueta": "garantía por titular y entidad"},
+    "dato_gigante": {
+      "valor": "100.000 €",
+      "etiqueta": "garantía por titular y entidad"
+    },
     "bloques": [
       {
         "titulo": "Cuenta corriente",
@@ -412,34 +571,130 @@
     ],
     "ojo": [
       "Los tipos cambian cada mes: mira la fecha",
-      "Fondos, acciones y seguros no tienen garantía de depósitos",
+      "Las caídas de fondos y acciones no las cubre el FGD",
       "Las promociones suelen ser solo para clientes nuevos"
     ]
   },
   "glosario": [
-    {"termino": "TIN", "definicion": "Tipo de interés nominal: el porcentaje que se aplica sin tener en cuenta la frecuencia de pago ni los gastos."},
-    {"termino": "TAE", "definicion": "Tasa anual equivalente: rentabilidad o coste anual que incluye frecuencia de pago y gastos. Sirve para comparar productos."},
-    {"termino": "Fondo de Garantía de Depósitos", "definicion": "Organismo que devuelve hasta 100.000 € por titular y entidad si un banco adherido no puede devolver los depósitos."},
-    {"termino": "Letra del Tesoro", "definicion": "Deuda del Estado a 3, 6, 9 o 12 meses. Se compra por menos de 1.000 € y se cobra 1.000 € al vencimiento."},
-    {"termino": "Petición no competitiva", "definicion": "Orden en una subasta del Tesoro en la que aceptas el tipo medio que resulte, sin fijar tú el precio."},
-    {"termino": "Cuenta de pago básica", "definicion": "Cuenta con servicios esenciales a la que tiene derecho quien no tiene otra en España; comisión máxima regulada y gratuita para vulnerables."},
-    {"termino": "Fondo monetario", "definicion": "Fondo que invierte en deuda a muy corto plazo y depósitos; muy líquido, pero sin garantía de depósitos."}
+    {
+      "termino": "TIN",
+      "definicion": "Tipo de interés nominal: el porcentaje que se aplica sin tener en cuenta la frecuencia de pago ni los gastos."
+    },
+    {
+      "termino": "TAE",
+      "definicion": "Tasa anual equivalente: rentabilidad o coste anual que incluye frecuencia de pago y gastos. Sirve para comparar productos."
+    },
+    {
+      "termino": "Fondo de Garantía de Depósitos",
+      "definicion": "Organismo que devuelve hasta 100.000 € por titular y entidad si un banco adherido no puede devolver los depósitos."
+    },
+    {
+      "termino": "Letra del Tesoro",
+      "definicion": "Deuda del Estado a 3, 6, 9 o 12 meses. Se compra por menos de 1.000 € y se cobra 1.000 € al vencimiento."
+    },
+    {
+      "termino": "Petición no competitiva",
+      "definicion": "Orden en una subasta del Tesoro en la que aceptas el tipo medio que resulte, sin fijar tú el precio."
+    },
+    {
+      "termino": "Cuenta de pago básica",
+      "definicion": "Cuenta con servicios esenciales a la que tiene derecho quien no tiene otra en España; comisión máxima regulada y gratuita para vulnerables."
+    },
+    {
+      "termino": "Fondo monetario",
+      "definicion": "Fondo que invierte en deuda a muy corto plazo y depósitos; muy líquido, pero sin garantía de depósitos."
+    }
   ],
   "fuentes": [
-    {"dato": "Tipos oficiales del BCE: facilidad de depósito 2,50 %, operaciones principales 2,65 %, facilidad marginal 2,90 % (decisión del 29-oct-2026)", "fuente": "Banco Central Europeo, decisión de política monetaria", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.es.html", "consultado": "2026-12"},
-    {"dato": "Expectativa de subida del BCE en diciembre de 2026", "fuente": "CaixaBank Research, Observatorio de bancos centrales (29-oct-2026)", "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-122", "consultado": "2026-12"},
-    {"dato": "Subasta Letras 1-dic-2026: 12 meses tipo medio 3,071 % (marginal 3,096 %); 6 meses 2,892 %; reunión BCE el 17-dic", "fuente": "Raisin, noticia del 2-dic-2026", "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/", "consultado": "2026-12"},
-    {"dato": "Letras 6 y 12 meses: emisión 4-dic-2026, vencimiento 12 meses 10-dic-2027 (371 días), mínimo 1.000 €, peticiones no competitivas, comisión 1,5 por mil (mín. 0,9 €, máx. 200 €) en cuentas directas; subasta 3-nov-2026 a 12 meses 3,045 % medio", "fuente": "Banco de España, anuncio de subasta de Letras a 6 y 12 meses, diciembre 2026", "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/mercadeuda/subastas/LETRAS6y12meses202612.pdf", "consultado": "2026-12"},
-    {"dato": "Subasta 10-nov-2026: Letras a 3 meses 2,652 % y a 9 meses 2,936 % (tipo medio)", "fuente": "Banco de España, anuncio de subasta de Letras a 3 y 9 meses, diciembre 2026", "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/operativa_gestiones/subastas/ficheros/LETRAS3y9meses202612.pdf", "consultado": "2026-12"},
-    {"dato": "Tipo medio de nuevos depósitos a plazo de hogares en España: 2,35 % en octubre de 2026 (serie 866012 del Banco de España)", "fuente": "Finanzas Tres Noticias, 9-dic-2026, con datos del Banco de España", "url": "https://finantresnoticias.com/depositos/interes-medio-depositos-espana-235-por-ciento/", "consultado": "2026-12"},
-    {"dato": "Mejores depósitos a 12 meses entre 3,35 % y 3,80 % TAE, de bancos de otros países de la UE con su fondo de garantía nacional", "fuente": "Raisin, actualizado el 9-dic-2026", "url": "https://www.raisin.com/es-es/noticias/mejores-depositos-a-plazo-fijo-diciembre-2026/", "consultado": "2026-12"},
-    {"dato": "Rango de cuentas remuneradas en 2026 (aprox. 2 %-4 % TAE, con topes y promociones)", "fuente": "HelpMyCash, comparador de cuentas remuneradas", "url": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/", "consultado": "2026-12"},
-    {"dato": "FGD: hasta 100.000 € por titular y entidad", "fuente": "Banco de España, Portal del Cliente Bancario", "url": "https://clientebancario.bde.es/pcb/es/blog/cuanto-cubre-el-fgd-.html", "consultado": "2026-12"},
-    {"dato": "Sucursales de bancos de la UE: cubiertas por el fondo de garantía de su país de origen", "fuente": "Banco de España, Portal del Cliente Bancario", "url": "https://clientebancario.bde.es/pcb/es/blog/fondo-garantia-depositos.html", "consultado": "2026-12"},
-    {"dato": "Cuentas con varios titulares se reparten; pago de depósitos en 7 días hábiles", "fuente": "Fondo de Garantía de Depósitos, preguntas frecuentes y pago de importes garantizados", "url": "https://www.fgd.es/en/general-information/whats-deposit-guarantee-fund-fgd/cash-deposits/payment-covered-amounts/", "consultado": "2026-12"},
-    {"dato": "Cuenta de pago básica: comisión máxima de 3 € al mes; gratuita para personas vulnerables", "fuente": "Banco de España, Portal del Cliente Bancario", "url": "https://clientebancario.bde.es/pcb/es/blog/cuenta-de-pago-basica.html", "consultado": "2026-12"},
-    {"dato": "Rendimiento de Letras = valor de amortización menos adquisición; rendimiento del capital mobiliario sin retención", "fuente": "Agencia Tributaria, Manual práctico de Renta", "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c05-rendimientos-capital-mobiliario/rendimientos-integrar-base-imponible-ahorro/rendimientos-procedentes-cesion-terceros-capitales-propios/determinacion-rendimiento-integro.html", "consultado": "2026-12"},
-    {"dato": "Escala del ahorro (tramo estatal 9,5 % hasta 6.000 €, igual al autonómico: 19 % en total); traspasos entre fondos sin tributar (art. 94)", "fuente": "BOE, Ley 35/2006 del IRPF, texto consolidado (actualizado 25-nov-2026)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764", "consultado": "2026-12"},
-    {"dato": "Fondos monetarios: invierten en deuda a corto plazo y no tienen garantía del FGD; su rentabilidad sigue los tipos oficiales", "fuente": "Raisin, guía de fondos monetarios", "url": "https://www.raisin.com/es-es/inversion/fondos-monetarios-que-son-y-ventajas-para-invertir/", "consultado": "2026-12"}
+    {
+      "dato": "Tipos oficiales del BCE: facilidad de depósito 2,50 %, operaciones principales 2,65 %, facilidad marginal 2,90 % (decisión del 29-oct-2026)",
+      "fuente": "Banco Central Europeo, decisión de política monetaria",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.es.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Expectativa de subida del BCE en diciembre de 2026",
+      "fuente": "CaixaBank Research, Observatorio de bancos centrales (29-oct-2026)",
+      "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-122",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Subasta Letras 1-dic-2026: 12 meses tipo medio 3,071 % (marginal 3,096 %); 6 meses 2,892 %; reunión BCE el 17-dic",
+      "fuente": "Raisin, noticia del 2-dic-2026",
+      "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Letras 6 y 12 meses: emisión 4-dic-2026, vencimiento 12 meses 10-dic-2027 (371 días), mínimo 1.000 €, peticiones no competitivas, comisión 1,5 por mil (mín. 0,9 €, máx. 200 €) en cuentas directas; subasta 3-nov-2026 a 12 meses 3,045 % medio",
+      "fuente": "Banco de España, anuncio de subasta de Letras a 6 y 12 meses, diciembre 2026",
+      "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/mercadeuda/subastas/LETRAS6y12meses202612.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Subasta 10-nov-2026: Letras a 3 meses 2,652 % y a 9 meses 2,936 % (tipo medio)",
+      "fuente": "Banco de España, anuncio de subasta de Letras a 3 y 9 meses, diciembre 2026",
+      "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/operativa_gestiones/subastas/ficheros/LETRAS3y9meses202612.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Tipo medio de nuevos depósitos a plazo de hogares en España: 2,35 % en octubre de 2026 (serie 866012 del Banco de España)",
+      "fuente": "Finanzas Tres Noticias, 9-dic-2026, con datos del Banco de España",
+      "url": "https://finantresnoticias.com/depositos/interes-medio-depositos-espana-235-por-ciento/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Mejores depósitos a 12 meses entre 3,35 % y 3,80 % TAE, de bancos de otros países de la UE con su fondo de garantía nacional",
+      "fuente": "Raisin, actualizado el 9-dic-2026",
+      "url": "https://www.raisin.com/es-es/noticias/mejores-depositos-a-plazo-fijo-diciembre-2026/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Rango de cuentas remuneradas en 2026 (aprox. 2 %-4 % TAE, con topes y promociones)",
+      "fuente": "HelpMyCash, comparador de cuentas remuneradas",
+      "url": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "FGD: hasta 100.000 € por titular y entidad",
+      "fuente": "Banco de España, Portal del Cliente Bancario",
+      "url": "https://clientebancario.bde.es/pcb/es/blog/cuanto-cubre-el-fgd-.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Sucursales de bancos de la UE: cubiertas por el fondo de garantía de su país de origen",
+      "fuente": "Banco de España, Portal del Cliente Bancario",
+      "url": "https://clientebancario.bde.es/pcb/es/blog/fondo-garantia-depositos.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Cuentas con varios titulares se reparten; pago de depósitos en 7 días hábiles",
+      "fuente": "Fondo de Garantía de Depósitos, preguntas frecuentes y pago de importes garantizados",
+      "url": "https://www.fgd.es/en/general-information/whats-deposit-guarantee-fund-fgd/cash-deposits/payment-covered-amounts/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Cuenta de pago básica: comisión máxima de 3 € al mes; gratuita para personas vulnerables",
+      "fuente": "Banco de España, Portal del Cliente Bancario",
+      "url": "https://clientebancario.bde.es/pcb/es/blog/cuenta-de-pago-basica.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Rendimiento de Letras = valor de amortización menos adquisición; rendimiento del capital mobiliario sin retención",
+      "fuente": "Agencia Tributaria, Manual práctico de Renta",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c05-rendimientos-capital-mobiliario/rendimientos-integrar-base-imponible-ahorro/rendimientos-procedentes-cesion-terceros-capitales-propios/determinacion-rendimiento-integro.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Escala del ahorro (tramo estatal 9,5 % hasta 6.000 €, igual al autonómico: 19 % en total); traspasos entre fondos sin tributar (art. 94)",
+      "fuente": "BOE, Ley 35/2006 del IRPF, texto consolidado (actualizado 25-nov-2026)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Fondos monetarios: invierten en deuda a corto plazo y no tienen garantía del FGD; su rentabilidad sigue los tipos oficiales",
+      "fuente": "Raisin, guía de fondos monetarios",
+      "url": "https://www.raisin.com/es-es/inversion/fondos-monetarios-que-son-y-ventajas-para-invertir/",
+      "consultado": "2026-12"
+    }
   ]
 }

@@ -1,0 +1,785 @@
+{
+  "id": "2-2",
+  "modulo": 2,
+  "orden": 2,
+  "titulo": "Lo que te venderán en la sucursal",
+  "idea": "Tu banco gana dinero con lo que te vende: aprende a traducir cualquier producto a euros de coste, salida y garantía antes de firmar.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Veinte mil euros en un fondo que cobra un uno coma ocho por ciento al año son trescientos sesenta euros cada año, gane o pierda el fondo.",
+        "Y es muy probable que te lo ofrezcan con una sonrisa, en tu sucursal, como algo para ti.",
+        "En esta lección vas a aprender a ver lo que hay detrás de cada producto antes de firmar."
+      ],
+      "visual": {
+        "antetitulo": "Módulo 2 · Lección 2",
+        "titular": "Lo que te venderán en la sucursal",
+        "sub": "Fondos, planes, seguros y estructurados"
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Quién te atiende",
+      "narracion": [
+        "Primera idea: la persona que te atiende en la oficina es un comercial, no un asesor independiente.",
+        "La norma europea de mercados financieros obliga a la entidad a decirte si su asesoramiento es independiente o no.",
+        "El independiente no puede quedarse comisiones de los productos que te recomienda; el no independiente sí, siempre que te lo informe.",
+        "Esas comisiones que el fondo devuelve al que lo vende se llaman retrocesiones, y salen de tu bolsillo cada año."
+      ],
+      "visual": {
+        "titulo": "Quién te recomienda",
+        "a": {
+          "rotulo": "Banco: no independiente",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Productos de su grupo",
+              "en": 0
+            },
+            {
+              "texto": "Puede cobrar retrocesiones",
+              "en": 2
+            },
+            {
+              "texto": "Objetivos comerciales",
+              "en": 0
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "Asesor independiente",
+          "tono": "resuelto",
+          "puntos": [
+            {
+              "texto": "Debe decírtelo por escrito",
+              "en": 1
+            },
+            {
+              "texto": "Sin retrocesiones",
+              "en": 2
+            },
+            {
+              "texto": "Le pagas tú, en euros",
+              "en": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Los tests",
+      "narracion": [
+        "Antes de venderte un producto de inversión, el banco te hará un test.",
+        "El de conveniencia comprueba si tienes conocimientos y experiencia para entender el producto.",
+        "El de idoneidad, obligatorio cuando te recomiendan algo, mira además tus objetivos y tu situación económica.",
+        "Contesta con la verdad, nunca dejes que te lo rellenen, y si el resultado dice que no es para ti, créetelo."
+      ],
+      "visual": {
+        "titulo": "Lo que el banco debe comprobar",
+        "pasos": [
+          {
+            "texto": "Test de conveniencia",
+            "detalle": "¿Entiendes el producto?",
+            "en": 1
+          },
+          {
+            "texto": "Test de idoneidad",
+            "detalle": "¿Encaja con tus objetivos y tu dinero?",
+            "en": 2
+          },
+          {
+            "texto": "Respuestas tuyas, no suyas",
+            "tono": "resuelto",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "curvas",
+      "chip": "Fondo de la casa",
+      "narracion": [
+        "El producto estrella suele ser un fondo de la propia gestora del banco.",
+        "Pongamos veinte mil euros, veinte años y, como supuesto, un seis por ciento bruto al año, que nadie garantiza.",
+        "Con gastos del uno coma ocho por ciento acabarías con unos cuarenta y cinco mil quinientos euros; con un fondo indexado del cero coma dos, con unos sesenta y un mil setecientos.",
+        "Más de dieciséis mil euros de diferencia, solo por comisiones. Los fondos indexados los verás en el módulo tres."
+      ],
+      "visual": {
+        "titulo": "20.000 € a 20 años, 6 % bruto supuesto",
+        "ejeX": "años",
+        "unidad": "€",
+        "series": [
+          {
+            "nombre": "Gastos 1,8 %",
+            "tono": "duele",
+            "en": 2,
+            "puntos": [
+              [
+                0,
+                20000
+              ],
+              [
+                2,
+                21715
+              ],
+              [
+                4,
+                23578
+              ],
+              [
+                6,
+                25600
+              ],
+              [
+                8,
+                27795
+              ],
+              [
+                10,
+                30179
+              ],
+              [
+                12,
+                32767
+              ],
+              [
+                14,
+                35578
+              ],
+              [
+                16,
+                38629
+              ],
+              [
+                18,
+                41942
+              ],
+              [
+                20,
+                45539
+              ]
+            ]
+          },
+          {
+            "nombre": "Gastos 0,2 %",
+            "tono": "resuelto",
+            "en": 2,
+            "puntos": [
+              [
+                0,
+                20000
+              ],
+              [
+                2,
+                22387
+              ],
+              [
+                4,
+                25060
+              ],
+              [
+                6,
+                28051
+              ],
+              [
+                8,
+                31399
+              ],
+              [
+                10,
+                35147
+              ],
+              [
+                12,
+                39342
+              ],
+              [
+                14,
+                44038
+              ],
+              [
+                16,
+                49295
+              ],
+              [
+                18,
+                55179
+              ],
+              [
+                20,
+                61765
+              ]
+            ]
+          }
+        ],
+        "marcas": [
+          {
+            "x": 20,
+            "y": 45539,
+            "texto": "45.539 €",
+            "en": 2
+          },
+          {
+            "x": 20,
+            "y": 61765,
+            "texto": "61.765 €",
+            "en": 2
+          },
+          {
+            "x": 12,
+            "y": 36000,
+            "texto": "−16.226 €",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "Plan de pensiones",
+      "narracion": [
+        "En diciembre llega la campaña del plan de pensiones.",
+        "Lo que aportas, hasta mil quinientos euros al año o el treinta por ciento de tus rendimientos del trabajo si es menos, se resta de tu base imponible.",
+        "Si tu tipo marginal fuera del treinta por ciento, aportar mil quinientos euros te ahorraría cuatrocientos cincuenta euros este año.",
+        "Pero no es un regalo: al rescatarlo, todo, lo aportado y lo ganado, tributa como rendimiento del trabajo."
+      ],
+      "visual": {
+        "valor": "1.500 €",
+        "etiqueta": "aportación máxima deducible al año",
+        "nota": "O el 30 % de tus rendimientos netos, si es menor",
+        "tono": "neutro",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Cuándo compensa",
+      "narracion": [
+        "Entonces, ¿cuándo compensa?",
+        "Cuando hoy pagas un tipo alto, esperas pagar menos al jubilarte y rescatarás poco a poco.",
+        "No compensa si ganas poco, si lo sacarás todo de golpe o si el plan cobra mucho: la ley permite hasta un uno coma cinco por ciento de gestión más un cero coma dos de depósito al año.",
+        "Y recuerda que el dinero queda atado: solo puedes sacar antes, salvo casos tasados, lo aportado hace más de diez años."
+      ],
+      "visual": {
+        "titulo": "Plan de pensiones",
+        "a": {
+          "rotulo": "Compensa",
+          "tono": "resuelto",
+          "puntos": [
+            {
+              "texto": "Tipo marginal alto hoy",
+              "en": 1
+            },
+            {
+              "texto": "Menos ingresos al jubilarte",
+              "en": 1
+            },
+            {
+              "texto": "Rescate repartido en años",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "No compensa",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Ingresos bajos hoy",
+              "en": 2
+            },
+            {
+              "texto": "Rescate de golpe",
+              "en": 2
+            },
+            {
+              "texto": "Comisión hasta 1,5 % + 0,2 %",
+              "en": 2
+            },
+            {
+              "texto": "Liquidez: aportaciones de 10 años",
+              "en": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Seguros y combinados",
+      "narracion": [
+        "Luego están los seguros de ahorro.",
+        "El plan individual de ahorro sistemático admite hasta ocho mil euros al año, y la ganancia queda exenta si, tras cinco años, lo cobras como renta vitalicia.",
+        "El plan de ahorro a largo plazo admite cinco mil euros al año, garantiza al menos el ochenta y cinco por ciento y deja exenta la ganancia si no tocas nada en cinco años.",
+        "El unit linked es un seguro que invierte en fondos: puede sumar costes del seguro a los del fondo.",
+        "Y en los depósitos combinados, el tipo alto solo se aplica a la parte del depósito si metes el resto en un fondo; en los estructurados, cobrar depende de una bolsa o un índice."
+      ],
+      "visual": {
+        "titulo": "Seguros y paquetes",
+        "items": [
+          {
+            "texto": "PIAS: hasta 8.000 €/año",
+            "detalle": "Exento si es renta vitalicia tras 5 años",
+            "en": 1
+          },
+          {
+            "texto": "SIALP: hasta 5.000 €/año",
+            "detalle": "Garantía mínima 85 %; exento a 5 años",
+            "en": 2
+          },
+          {
+            "texto": "Unit linked",
+            "detalle": "Costes de seguro + fondo",
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "texto": "Combinados y estructurados",
+            "detalle": "La TAE no es de todo tu dinero",
+            "tono": "duele",
+            "en": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "linea_tiempo",
+      "chip": "Historia",
+      "narracion": [
+        "Si todo esto te parece exagerado, mira la historia reciente.",
+        "Entre dos mil nueve y dos mil doce se vendieron participaciones preferentes y deuda subordinada a ahorradores que creían tener algo parecido a un depósito.",
+        "Solo en Bankia y Catalunya Caixa, más de cuatrocientos diecisiete mil clientes minoristas y casi ocho mil millones de euros; muchos recuperaron parte por arbitraje.",
+        "En dos mil once, Bankia salió a bolsa y captó tres mil noventa y dos millones; un año después fue nacionalizada, y en dos mil dieciséis el Supremo anuló las compras de pequeños inversores por un folleto con graves inexactitudes.",
+        "En dos mil diecisiete, el Banco Popular fue resuelto y vendido por un euro: sus accionistas y bonistas subordinados lo perdieron todo, pero los depositantes no perdieron nada."
+      ],
+      "visual": {
+        "titulo": "Cuando el banco vende lo suyo",
+        "hitos": [
+          {
+            "fecha": "2009-12",
+            "texto": "Preferentes: 417.490 clientes, 7.940 M€",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "fecha": "2011",
+            "texto": "Bankia sale a bolsa: 3.092 M€",
+            "en": 3
+          },
+          {
+            "fecha": "2012",
+            "texto": "BFA-Bankia, nacionalizada",
+            "tono": "duele",
+            "en": 3
+          },
+          {
+            "fecha": "2016",
+            "texto": "El Supremo anula compras minoristas",
+            "en": 3
+          },
+          {
+            "fecha": "2017",
+            "texto": "Popular, vendido por 1 €",
+            "tono": "duele",
+            "en": 4
+          },
+          {
+            "fecha": "2017",
+            "texto": "Depósitos, intactos",
+            "tono": "resuelto",
+            "en": 4
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Antes de firmar",
+      "narracion": [
+        "La lección es sencilla: antes de firmar nada, haz tres preguntas y exige las respuestas por escrito.",
+        "Una: ¿cuánto me cuesta al año, en euros, sumándolo todo?",
+        "Dos: ¿qué pasa si quiero salir antes, cuánto me cuesta y cuánto tardo?",
+        "Tres: ¿quién garantiza qué, el fondo de garantía de depósitos, una aseguradora o nadie?"
+      ],
+      "visual": {
+        "titulo": "Tres preguntas, por escrito",
+        "items": [
+          {
+            "texto": "¿Cuánto cuesta al año en euros?",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "¿Qué pasa si quiero salir?",
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "texto": "¿Quién garantiza qué?",
+            "tono": "resuelto",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "El documento",
+      "narracion": [
+        "Casi todas las respuestas están en un papel que el banco debe darte antes de contratar: el documento de datos fundamentales.",
+        "Tiene un indicador de riesgo del uno al siete, y un uno no significa que no puedas perder.",
+        "También muestra los costes en euros y escenarios de qué podría pasar con tu dinero.",
+        "Pídelo, llévatelo a casa y léelo con calma; y en la hipoteca, calcula si las bonificaciones compensan lo que pagas, que lo verás en el módulo cuatro."
+      ],
+      "visual": {
+        "valor": "1 → 7",
+        "etiqueta": "indicador de riesgo del documento de datos fundamentales",
+        "nota": "Un 1 no significa riesgo cero",
+        "tono": "neutro",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Quédate con esta frase.",
+        "Si no sabes cuánto te cuesta en euros, no lo firmes hoy."
+      ],
+      "visual": {
+        "texto": "Si no sabes cuánto cuesta en euros, no lo firmes hoy.",
+        "firma": "Lección 2-2"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Cierre",
+      "narracion": [
+        "Tres principios. Uno: en la sucursal te atiende un vendedor, no tu asesor.",
+        "Dos: un punto de comisión al año se convierte en miles de euros con el tiempo.",
+        "Tres: nadie firma hoy; primero, coste, salida y garantía por escrito.",
+        "Tu tarea: busca el documento de datos fundamentales de un producto que tengas y anota cuánto te cuesta al año."
+      ],
+      "visual": {
+        "principios": [
+          {
+            "texto": "Te atiende un vendedor, no tu asesor",
+            "en": 0
+          },
+          {
+            "texto": "Un punto al año son miles de euros",
+            "en": 1
+          },
+          {
+            "texto": "Coste, salida y garantía por escrito",
+            "en": 2
+          }
+        ],
+        "tarea": "Lee el DFI de un producto que ya tengas"
+      }
+    }
+  ],
+  "principios": [
+    "El empleado de la sucursal vende productos de su entidad; un asesor independiente no cobra del producto.",
+    "Las comisiones se pagan cada año, ganes o pierdas: tradúcelas siempre a euros.",
+    "Nunca firmes sin saber por escrito cuánto cuesta, cómo se sale y quién garantiza qué."
+  ],
+  "tarea": {
+    "titulo": "Radiografía de un producto que ya tienes",
+    "pasos": [
+      "Elige un fondo, plan de pensiones o seguro de ahorro que tengas (o el que te hayan ofrecido) y descarga su documento de datos fundamentales en la web de la entidad o pídelo en la oficina.",
+      "Apunta el indicador de riesgo (1-7) y los costes totales anuales en porcentaje y en euros para tu saldo.",
+      "Busca en la web de la CNMV, en la ficha del fondo, la categoría y compara su coste con un fondo indexado de la misma categoría.",
+      "Responde por escrito las tres preguntas: coste anual en euros, qué pasa si sales mañana y quién garantiza qué."
+    ],
+    "hecho_cuando": "Tienes en una nota el indicador de riesgo, el coste anual en euros de ese producto y la diferencia en euros frente a una alternativa más barata de la misma categoría."
+  },
+  "caso_madrid": {
+    "titulo": "Javier y la cita «para revisar tu ahorro»",
+    "texto": "Javier, 38 años, técnico en una empresa de Madrid, tiene 20.000 € en un depósito que vence. Su banco le cita y le propone tres cosas: un fondo mixto de la gestora de la casa con unos gastos corrientes del 1,8 %, un plan de pensiones antes del 31 de diciembre y un depósito combinado al 4 % a seis meses si invierte la mitad en un fondo. Javier pide los documentos y hace cuentas. El fondo le costaría unos 360 € al año ganara o perdiera. En el combinado, solo 5.000 € cobrarían ese 4 % durante seis meses, 100 €, mientras los otros 5.000 € pagarían la comisión del fondo. Del plan aprende que con su tipo marginal del 30 % aportar 1.500 € le ahorra 450 € este año, pero que tributará al rescatarlo y que el dinero queda inmovilizado. Decide no firmar nada en la oficina: deja el fondo de emergencia en una cuenta remunerada y estudiará en el módulo 3 alternativas indexadas antes de decidir.",
+    "numeros": [
+      {
+        "etiqueta": "Coste anual del fondo de la casa (1,8 % de 20.000 €)",
+        "valor": "360 €"
+      },
+      {
+        "etiqueta": "Intereses del combinado (5.000 € al 4 %, 6 meses)",
+        "valor": "100 €"
+      },
+      {
+        "etiqueta": "Ahorro fiscal del plan (1.500 € × 30 %)",
+        "valor": "450 €"
+      },
+      {
+        "etiqueta": "Diferencia a 20 años, 1,8 % frente a 0,2 % (supuesto 6 % bruto)",
+        "valor": "≈ 16.226 €"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Te ofrecen un «depósito al 4 % TAE a 6 meses» si pones 10.000 €: 5.000 € en el depósito y 5.000 € en un fondo de la casa con un 1,5 % de comisión anual. ¿Cuánto te garantiza el depósito en esos 6 meses?",
+      "opciones": [
+        "400 €, el 4 % de 10.000 €",
+        "200 €, el 4 % de 5.000 €",
+        "100 €, porque el 4 % anual sobre 5.000 € durante medio año da 100 €",
+        "Nada, los combinados nunca pagan intereses"
+      ],
+      "correcta": 2,
+      "explicacion": "5.000 € × 4 % × 0,5 años = 100 € (unos 100 € sobre 10.000 €, un 2 % anual de todo tu dinero). 400 € y 200 € aplican el tipo a más dinero o más tiempo del que dice la oferta. El depósito sí paga, pero el fondo no tiene garantía y cobra su comisión: unos 37,5 € en esos seis meses."
+    },
+    {
+      "pregunta": "Ganas 20.000 € brutos al año, tu tipo marginal es bajo y crees que podrías necesitar el dinero en tres años. El gestor insiste en un plan de pensiones «porque desgrava». ¿Qué es lo más razonable?",
+      "opciones": [
+        "Aportar 1.500 € porque cualquier deducción es dinero gratis",
+        "Aportar todo lo que puedas para deducir más de 1.500 €",
+        "Contratarlo porque se puede rescatar sin coste cuando quieras",
+        "Dudar: con tipo bajo el ahorro fiscal es pequeño, tributarás al rescatar y el dinero queda inmovilizado"
+      ],
+      "correcta": 3,
+      "explicacion": "La reducción vale tu tipo marginal: si es bajo, ahorras poco. Al rescatar, todo tributa como rendimiento del trabajo, y solo puedes sacar antes de la jubilación en casos tasados o lo aportado hace más de diez años. No es dinero gratis y el límite general deducible es 1.500 € al año."
+    },
+    {
+      "pregunta": "En la sucursal te dicen: «Le hago una recomendación personalizada de este fondo de nuestra gestora». ¿Qué debe ocurrir según MiFID II?",
+      "opciones": [
+        "Deben evaluar tu idoneidad: objetivos, situación financiera, conocimientos y experiencia",
+        "Nada: los fondos son productos sencillos y no requieren tests",
+        "Solo tienes que firmar que lo has entendido",
+        "Te deben garantizar que el fondo no perderá dinero"
+      ],
+      "correcta": 0,
+      "explicacion": "Una recomendación personalizada es asesoramiento y exige el test de idoneidad. El de conveniencia (conocimientos y experiencia) se usa cuando no hay recomendación. Firmar un «lo entiendo» no sustituye la evaluación, y nadie puede garantizarte que un fondo no pierda salvo un fondo garantizado, con sus condiciones."
+    },
+    {
+      "pregunta": "Dos fondos de la misma categoría: uno cobra un 1,8 % anual y otro un 0,2 %. Inviertes 20.000 €. ¿Cuánto pagas el primer año en cada uno?",
+      "opciones": [
+        "36 € y 4 €",
+        "360 € y 40 €",
+        "1.800 € y 200 €",
+        "Nada si el fondo pierde dinero ese año"
+      ],
+      "correcta": 1,
+      "explicacion": "20.000 € × 1,8 % = 360 €; 20.000 € × 0,2 % = 40 €. Las otras cifras desplazan la coma. Y los gastos corrientes se cobran sobre el patrimonio aunque el fondo pierda: por eso un punto y medio al año acaba siendo miles de euros en veinte años."
+    },
+    {
+      "pregunta": "En junio de 2017, Banco Popular fue resuelto y vendido por 1 €. ¿Quién perdió su dinero?",
+      "opciones": [
+        "Los depositantes por encima de 10.000 €",
+        "Todos los clientes, incluidos los depositantes",
+        "Nadie: el comprador compensó a todos",
+        "Accionistas y titulares de instrumentos de capital y deuda subordinada; los depósitos no se tocaron"
+      ],
+      "correcta": 3,
+      "explicacion": "La resolución amortizó las acciones y los instrumentos de capital adicional, y convirtió la deuda subordinada en acciones que se transfirieron por 1 €. Los depósitos y los acreedores ordinarios no se vieron afectados. Santander ofreció después bonos de fidelización solo a algunos accionistas, no una compensación general."
+    },
+    {
+      "pregunta": "En el documento de datos fundamentales de un producto ves un indicador de riesgo de 1 sobre 7. ¿Qué significa?",
+      "opciones": [
+        "Que no puedes perder dinero",
+        "Que es el de menor riesgo de la escala, pero no está libre de riesgo",
+        "Que está cubierto por el Fondo de Garantía de Depósitos",
+        "Que tiene la rentabilidad más alta"
+      ],
+      "correcta": 1,
+      "explicacion": "La escala va de 1 (menor riesgo) a 7 (mayor). La CNMV recuerda que un 1 no significa inversión sin riesgo. El indicador no dice nada de la garantía de depósitos, que solo cubre depósitos, ni promete rentabilidad: menos riesgo suele ir con menos rentabilidad esperada."
+    }
+  ],
+  "ficha": {
+    "titular": "Antes de firmar en la sucursal",
+    "dato_gigante": {
+      "valor": "16.226 €",
+      "etiqueta": "lo que cuesta un 1,6 % más al año en 20 años (20.000 €, supuesto 6 %)"
+    },
+    "bloques": [
+      {
+        "titulo": "Quién te atiende",
+        "puntos": [
+          "Banco: asesoramiento no independiente",
+          "Puede cobrar retrocesiones del producto",
+          "Idoneidad si te recomiendan; conveniencia si no"
+        ]
+      },
+      {
+        "titulo": "Plan de pensiones",
+        "puntos": [
+          "Límite deducible: 1.500 €/año o 30 % de rendimientos",
+          "Comisión máx.: 0,85 % RF · 1,30 % mixta · 1,50 % resto",
+          "Depositaría máx.: 0,20 %",
+          "Rescate: rendimiento del trabajo"
+        ]
+      },
+      {
+        "titulo": "Seguros de ahorro",
+        "puntos": [
+          "PIAS: 8.000 €/año, 240.000 € total",
+          "SIALP: 5.000 €/año, garantía mín. 85 %",
+          "Unit linked: costes de seguro + fondo"
+        ]
+      },
+      {
+        "titulo": "Tres preguntas",
+        "puntos": [
+          "¿Cuánto cuesta al año en euros?",
+          "¿Qué pasa si quiero salir?",
+          "¿Quién garantiza qué?"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Pedir el DFI y leerlo en casa",
+      "Plan de pensiones barato si tu tipo marginal es alto",
+      "Comparar con un indexado de la misma categoría"
+    ],
+    "no_vale_la_pena": [
+      "Fondos de la casa con gastos altos sin justificarlo",
+      "Combinados cuyo tipo alto solo cubre una parte",
+      "Productos complejos que no sabrías explicar"
+    ],
+    "ojo": [
+      "Preferentes, Bankia y Popular: lo vendido como seguro no lo era",
+      "Un 1 sobre 7 no es riesgo cero",
+      "La campaña de pensiones de diciembre es comercial"
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Retrocesión",
+      "definicion": "Parte de la comisión de un fondo que la gestora paga al banco que te lo vende. Prohibida en asesoramiento independiente."
+    },
+    {
+      "termino": "Test de conveniencia",
+      "definicion": "Evaluación de si tienes conocimientos y experiencia para entender un producto, cuando no hay recomendación personalizada."
+    },
+    {
+      "termino": "Test de idoneidad",
+      "definicion": "Evaluación obligatoria al recomendarte algo: objetivos, situación financiera, tolerancia al riesgo, conocimientos y experiencia."
+    },
+    {
+      "termino": "Documento de datos fundamentales (DFI/KID)",
+      "definicion": "Documento normalizado de pocas páginas con riesgo de 1 a 7, costes y escenarios. Deben dártelo antes de contratar."
+    },
+    {
+      "termino": "PIAS",
+      "definicion": "Plan individual de ahorro sistemático: seguro con hasta 8.000 € al año, ganancia exenta si se cobra como renta vitalicia tras cinco años."
+    },
+    {
+      "termino": "SIALP",
+      "definicion": "Seguro individual de ahorro a largo plazo: hasta 5.000 € al año, garantía mínima del 85 %, ganancia exenta tras cinco años."
+    },
+    {
+      "termino": "Depósito estructurado",
+      "definicion": "Depósito cuya remuneración depende de un índice, una acción u otra referencia; puede no pagar nada."
+    },
+    {
+      "termino": "Participaciones preferentes",
+      "definicion": "Instrumento de capital perpetuo, sin garantía de depósitos, que absorbe pérdidas del banco. Se vendió a minoristas en 2009-2012."
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "MiFID II: la entidad debe informar si el asesoramiento es independiente o no; tests de conveniencia e idoneidad",
+      "fuente": "CNMV, infografía MiFID II",
+      "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Infografias/MiFIDII.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Guía de actuación sobre análisis de conveniencia e idoneidad",
+      "fuente": "CNMV",
+      "url": "https://cnmv.es/DocPortal/GUIAS_Perfil/GuiaConvenienciaIdoneidad.PDF",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Incentivos prohibidos en asesoramiento independiente y gestión de carteras; permitidos en no independiente con condiciones",
+      "fuente": "CNMV, documento sobre la Estrategia de Inversión Minorista",
+      "url": "https://www.cnmv.es/DocPortal/AlDia/CE_RIS.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Límite de reducción por aportaciones: el menor de 30 % de rendimientos netos del trabajo y actividades o 1.500 € anuales (+8.500 € por contribuciones empresariales); prestaciones de planes = rendimientos del trabajo (art. 17); PIAS 8.000 €/año y 240.000 €, más de cinco años; SIALP 5.000 €/año, garantía 85 %, cinco años (DA 26.ª; existe además la variante «Financia Europa» con 10.000 €/año)",
+      "fuente": "BOE, Ley 35/2006 del IRPF, texto consolidado (última actualización 25-nov-2026)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Comisión máxima de gestión de planes: 0,85 % renta fija, 1,30 % renta fija mixta, 1,50 % resto; depositaría 0,20 % (art. 84)",
+      "fuente": "BOE, Real Decreto 304/2004, Reglamento de planes y fondos de pensiones, texto consolidado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-3453",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Rescate de aportaciones con 10 años de antigüedad desde 2025; rescates tributan como rendimientos del trabajo; reducción del 40 % solo para aportaciones anteriores a 2007 cobradas en capital",
+      "fuente": "OCU, 3-mar-2026",
+      "url": "https://www.ocu.org/inversiones/ahorrar/planes-de-pensiones/articulos/2026/03/que-hacer-con-sus-planes-de-pensiones-con-mas-de-10-anos",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Depósitos estructurados: remuneración ligada a un índice o referencia, puede ser nula",
+      "fuente": "Banco de España, Portal del Cliente Bancario",
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/productosservici/cuentasdepositos/depositosplazo/guia-textual/modalidades/Depositos_estructurados.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Depósitos combinados: el tipo anunciado solo se aplica a la parte del depósito y exige invertir en un fondo",
+      "fuente": "HelpMyCash, depósitos combinados",
+      "url": "https://www.helpmycash.com/depositos/combinados/?show_filter=1",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Preferentes y subordinadas en Bankia y Catalunya Caixa: 417.490 clientes minoristas, 7.940 M€; 238.424 laudos favorables y 2.622 M€ recuperados (datos a 2-ene-2015)",
+      "fuente": "Legal Today / Europa Press, informe de la Comisión de Seguimiento de Instrumentos Híbridos",
+      "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/mas-de-300000-preferentistas-han-reclamado-su-inversion-a-traves-del-arbitraje-2015-04-15/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Salida a bolsa de Bankia en julio de 2011: 3.092 M€ a 3,75 € por acción",
+      "fuente": "Vozpópuli",
+      "url": "https://www.vozpopuli.com/economia/empresas/bankia-tribunal_supremo-bankia_bolsa-bankia-tribunal_supremo-bolsa_0_886411367.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Nacionalización de BFA-Bankia en 2012 (FROB accionista único) y ayudas de 22.424 M€",
+      "fuente": "Yale Program on Financial Stability, BFA-Bankia restructuring 2012",
+      "url": "https://newbagehot.yale.edu/docs/spain-bfa-bankia-group-restructuring-2012",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "El Tribunal Supremo confirma (feb. 2016) la nulidad de compras de acciones de Bankia en su salida a bolsa por pequeños inversores, por graves inexactitudes del folleto",
+      "fuente": "Poder Judicial (CGPJ)",
+      "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-anulacion-de-la-adquisicion-de-acciones-de-Bankia-en-su-salida-a-Bolsa",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Resolución de Banco Popular el 7-jun-2017: transferencia a Santander por 1 €; CET1 y AT1 amortizados, Tier 2 convertido",
+      "fuente": "Junta Única de Resolución (SRB)",
+      "url": "https://www.srb.europa.eu/en/node/315",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "La resolución de Popular no afectó a acreedores ordinarios ni depósitos",
+      "fuente": "FROB, nota de prensa del 7-jun-2017",
+      "url": "https://www.eba.europa.eu/sites/default/files/documents/10180/1881001/fe10b29b-53b8-4992-8e49-8f396c7d6390/FROB%20press%20release%20-%20070617.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Bonos de fidelización de Santander para accionistas de Popular que compraron en la ampliación de 2016",
+      "fuente": "Público",
+      "url": "https://www.publico.es/economia/santander-comienza-compensar-antiguos-accionistas-popular.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Documento de datos fundamentales: indicador de riesgo de 1 a 7; la categoría 1 no significa inversión sin riesgo",
+      "fuente": "CNMV, portal del inversor",
+      "url": "https://www.cnmv.es/portal/inversor/fondos-dfi?lang=es",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Ley 5/2019: prohíbe ventas vinculadas en préstamos hipotecarios y permite las combinadas",
+      "fuente": "BOE, Ley 5/2019 de contratos de crédito inmobiliario",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-3814",
+      "consultado": "2026-12"
+    }
+  ]
+}

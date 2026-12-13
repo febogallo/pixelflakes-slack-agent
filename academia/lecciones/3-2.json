@@ -1,0 +1,367 @@
+{
+  "id": "3-2",
+  "modulo": 3,
+  "orden": 2,
+  "titulo": "Acciones, bonos y cómo armar una cartera",
+  "idea": "Qué son acciones y bonos, por qué no elegir valores sueltos y cómo repartir tu dinero según tu horizonte y las caídas que puedes aguantar.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "En dos mil veintidós, los bonos de la zona euro, la parte supuestamente tranquila de una cartera, vivieron su peor año registrado.",
+        "Quien creía tener su dinero a salvo vio caer la bolsa y los bonos a la vez.",
+        "Hoy vas a entender por qué pasó, y cómo se arma una cartera que puedas aguantar cuando todo se tuerce."
+      ],
+      "visual": {
+        "antetitulo": "Módulo 3 · Lección 2",
+        "titular": "Acciones, bonos y tu cartera",
+        "sub": "Repartir según tu horizonte y tu estómago"
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Acción y bono",
+      "narracion": [
+        "Una acción es un trozo de una empresa: ganas si reparte dividendos o si sube su precio, y puedes perderlo todo si quiebra.",
+        "Un bono es un préstamo que haces a un Estado o a una empresa: te paga un interés fijo, el cupón, y te devuelve el dinero en una fecha, el vencimiento.",
+        "Las acciones suelen dar más a largo plazo, con caídas fuertes por el camino; los bonos, menos, con caídas normalmente más suaves."
+      ],
+      "visual": {
+        "titulo": "Socio o prestamista",
+        "a": {
+          "rotulo": "Acción",
+          "puntos": [
+            { "texto": "Eres socio de la empresa", "en": 0 },
+            { "texto": "Dividendo + revalorización", "en": 0 },
+            { "texto": "Sin vencimiento; puede ir a 0", "tono": "duele", "en": 0 }
+          ]
+        },
+        "b": {
+          "rotulo": "Bono",
+          "puntos": [
+            { "texto": "Prestas tu dinero", "en": 1 },
+            { "texto": "Cupón fijo + devolución", "en": 1 },
+            { "texto": "Riesgo de impago y de tipos", "tono": "duele", "en": 1 }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Bonos y tipos",
+      "narracion": [
+        "Los bonos tienen una regla de balancín: cuando los tipos de interés suben, el precio de los bonos que ya existen baja.",
+        "Si tienes un bono de mil euros que paga un uno por ciento a diez años y los nuevos bonos pasan a pagar un tres, nadie te dará mil euros por el tuyo: valdría unos ochocientos treinta.",
+        "Eso pasó en dos mil veintidós: los tipos subieron de golpe y los bonos de la zona euro cayeron cerca de un veintidós por ciento, más que la propia bolsa europea.",
+        "Si aguantas hasta el vencimiento y el emisor paga, recuperas tu dinero; pero si necesitas vender antes, encajas la pérdida."
+      ],
+      "visual": {
+        "titulo": "2022: cayó también la parte «segura»",
+        "unidad": "%",
+        "barras": [
+          { "etiqueta": "Bonos zona euro", "valor": -21.8, "tono": "duele", "en": 2 },
+          { "etiqueta": "Bonos empresas en €", "valor": -13.8, "tono": "duele", "en": 2 },
+          { "etiqueta": "Bolsa zona euro", "valor": -12.3, "tono": "duele", "en": 2 }
+        ],
+        "nota": "Bono de 1.000 € al 1 % a 10 años si los tipos suben al 3 %: ≈830 €"
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "Acciones sueltas",
+      "narracion": [
+        "¿Y si eliges tú las acciones ganadoras? El profesor Hendrik Bessembinder estudió todas las acciones de Estados Unidos desde mil novecientos veintiséis.",
+        "Descubrió que cuatro de cada siete rindieron menos, en toda su vida en bolsa, que las letras del Tesoro americano.",
+        "Y que apenas el cuatro por ciento de las empresas explica toda la riqueza neta que creó la bolsa en noventa años.",
+        "Si tu cartera de diez acciones no incluye a esas pocas estrellas, lo normal es quedarte por detrás del mercado. Con un fondo indexado, las llevas seguro."
+      ],
+      "visual": {
+        "valor": "4 %",
+        "etiqueta": "de las acciones explicó toda la riqueza neta creada en la bolsa de EE. UU., 1926-2016",
+        "nota": "Bessembinder, Journal of Financial Economics, 2018",
+        "tono": "duele",
+        "en": 2
+      }
+    },
+    {
+      "tipo": "mapa_riesgo",
+      "chip": "El reparto",
+      "narracion": [
+        "La decisión que más pesa en tu resultado no es qué fondo, sino qué parte va a bolsa y qué parte a renta fija.",
+        "Más bolsa significa más rentabilidad esperada, pero también caídas más profundas; más renta fija, al revés.",
+        "Depende de dos cosas: tu horizonte, es decir, cuándo necesitarás el dinero, y tu tolerancia, cuánto puedes ver caer sin vender por miedo."
+      ],
+      "visual": {
+        "titulo": "Más bolsa: más subida esperada y más caída",
+        "ejeX": "Riesgo",
+        "ejeY": "Rentabilidad esperada",
+        "puntos": [
+          { "etiqueta": "Cuenta y Letras", "x": 1, "y": 1.5, "en": 0 },
+          { "etiqueta": "Cartera 40/60", "x": 4, "y": 4, "en": 1 },
+          { "etiqueta": "Cartera 60/40", "x": 5.5, "y": 5.5, "en": 1 },
+          { "etiqueta": "Cartera 80/20", "x": 7, "y": 6.5, "en": 1 },
+          { "etiqueta": "100 % bolsa global", "x": 8.5, "y": 7.5, "en": 1 },
+          { "etiqueta": "Pocas acciones sueltas", "x": 9.8, "y": 7.5, "tono": "duele", "en": 2 }
+        ]
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Caídas posibles",
+      "narracion": [
+        "Pon números a tu estómago con el peor año natural de la historia de cada mezcla, según datos de Vanguard desde mil novecientos veintiocho.",
+        "Una cartera de ochenta por ciento en bolsa y veinte en bonos llegó a perder un treinta y cinco por ciento en un año; una sesenta cuarenta, casi un veintisiete; una cuarenta sesenta, cerca de un diecinueve.",
+        "Y dentro de un año la caída puede ser aún mayor que la del cierre. Si con cien mil euros no podrías ver sesenta y cinco mil sin vender, el ochenta veinte no es para ti.",
+        "Como regla orientativa, el dinero que necesitarás en menos de cinco años no debería estar en bolsa."
+      ],
+      "visual": {
+        "titulo": "Peor año natural, 1928-2025",
+        "unidad": "%",
+        "barras": [
+          { "etiqueta": "100 % bolsa", "valor": -43.3, "tono": "duele", "en": 0 },
+          { "etiqueta": "80/20", "valor": -35.1, "tono": "duele", "en": 1 },
+          { "etiqueta": "60/40", "valor": -26.9, "tono": "duele", "en": 1 },
+          { "etiqueta": "40/60", "valor": -18.7, "tono": "duele", "en": 1 }
+        ],
+        "nota": "Carteras modelo de Vanguard (EE. UU. e internacional). Orientativo"
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Rebalancear",
+      "narracion": [
+        "Con el tiempo, el reparto se descoloca. Si empiezas con seis mil euros en bolsa y cuatro mil en bonos y la bolsa sube un treinta por ciento, ya tienes un sesenta y seis por ciento en bolsa.",
+        "Rebalancear es volver al plan: mueves unos setecientos veinte euros de bolsa a bonos y recuperas el sesenta cuarenta.",
+        "Con fondos lo haces mediante traspaso, sin pagar impuestos, o simplemente dirigiendo tus nuevas aportaciones a la parte que se ha quedado corta.",
+        "Basta con revisarlo una vez al año, o cuando una parte se desvíe más de cinco puntos."
+      ],
+      "visual": {
+        "titulo": "Volver al 60/40",
+        "pasos": [
+          { "texto": "Punto de partida", "detalle": "6.000 € bolsa · 4.000 € bonos", "en": 0 },
+          { "texto": "La bolsa sube un 30 %", "detalle": "7.800 € · 4.000 € → 66/34", "tono": "duele", "en": 0 },
+          { "texto": "Traspasa 720 € a bonos", "detalle": "7.080 € · 4.720 € → 60/40", "tono": "resuelto", "en": 1 },
+          { "texto": "Revisión anual", "detalle": "O si se desvía más de 5 puntos", "en": 3 }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Golpe o poco a poco",
+      "narracion": [
+        "¿Y si tienes un dinero ahorrado: lo inviertes de golpe o poco a poco?",
+        "Un estudio de Vanguard con datos de mil novecientos setenta y seis a dos mil veintidós encontró que invertir de golpe salió mejor en torno a dos de cada tres veces, porque el mercado sube más a menudo de lo que baja.",
+        "Pero repartir la entrada en unos meses reduce el disgusto si llega una caída justo después. Si eso te ayuda a empezar, es una opción razonable.",
+        "Y si inviertes de tu nómina cada mes, ya estás haciendo aportaciones periódicas sin pensarlo."
+      ],
+      "visual": {
+        "titulo": "Dos formas de entrar",
+        "a": {
+          "rotulo": "De golpe",
+          "tono": "resuelto",
+          "puntos": [
+            { "texto": "Gana ≈2 de cada 3 veces", "en": 1 },
+            { "texto": "Más tiempo invertido", "en": 1 },
+            { "texto": "Más disgusto si cae al día siguiente", "en": 2 }
+          ]
+        },
+        "b": {
+          "rotulo": "Poco a poco",
+          "puntos": [
+            { "texto": "Reduce el arrepentimiento", "en": 2 },
+            { "texto": "Útil para empezar sin miedo", "en": 2 },
+            { "texto": "Lo natural si inviertes de la nómina", "en": 3 }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "No adivines",
+      "narracion": [
+        "La tentación de salir antes de una caída y volver antes de la subida es enorme. Casi nadie lo consigue.",
+        "Según J P Morgan, quien se perdió solo los diez mejores días de la bolsa estadounidense en veinte años vio su rentabilidad anual reducida casi a la mitad.",
+        "Y muchos de esos mejores días llegan muy cerca de los peores, justo cuando el miedo te empuja a vender."
+      ],
+      "visual": {
+        "valor": "10 días",
+        "etiqueta": "perderte los 10 mejores en 20 años reduce casi a la mitad tu rentabilidad anual",
+        "nota": "S&P 500. J.P. Morgan Asset Management, Guide to Retirement",
+        "tono": "duele",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "reparto",
+      "chip": "Una cartera simple",
+      "narracion": [
+        "Antes de invertir un euro, aparta tu fondo de emergencia, de tres a seis meses de gastos, en una cuenta o en Letras, fuera de la cartera. Lo viste en la lección uno del módulo uno.",
+        "Con el resto, un ejemplo didáctico, no una recomendación para ti: un sesenta por ciento en un indexado de bolsa de países desarrollados, un diez en uno de emergentes y un treinta en uno de renta fija en euros.",
+        "Tres fondos, todos traspasables entre sí, con unos costes totales en torno al cero coma dos por ciento.",
+        "Piensa en Marta y Diego, de Alcalá de Henares: con su hijo pequeño y veinte años por delante, eligieron esta mezcla setenta treinta y la revisan cada enero."
+      ],
+      "visual": {
+        "titulo": "Ejemplo didáctico 70/30",
+        "partes": [
+          { "etiqueta": "Bolsa desarrollados", "valor": 60, "en": 1 },
+          { "etiqueta": "Bolsa emergentes", "valor": 10, "en": 1 },
+          { "etiqueta": "Renta fija euro", "valor": 30, "tono": "resuelto", "en": 1 }
+        ],
+        "centro": "3 fondos"
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "La mejor cartera no es la que más sube, sino la que no vendes cuando todo cae."
+      ],
+      "visual": {
+        "texto": "La mejor cartera es la que no vendes cuando todo cae."
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Tu tarea",
+      "narracion": [
+        "Tres principios: no apuestes a acciones sueltas, compra el mercado; elige tu reparto entre bolsa y renta fija por horizonte y por la caída que soportas; y rebalancea, sin intentar adivinar el mercado.",
+        "Tu tarea: calcula tu fondo de emergencia, elige un reparto y escribe cuántos euros podrías perder en su peor año sin vender.",
+        "En la próxima lección vemos cuánto se queda Hacienda y cómo pagar lo justo."
+      ],
+      "visual": {
+        "principios": [
+          { "texto": "Compra el mercado, no acciones sueltas", "en": 0 },
+          { "texto": "Reparto según horizonte y estómago", "en": 0 },
+          { "texto": "Rebalancea; no adivines", "en": 0 }
+        ],
+        "tarea": "Fondo de emergencia aparte, un reparto elegido y tu pérdida máxima aceptable escrita en euros."
+      }
+    }
+  ],
+  "principios": [
+    "No intentes encontrar las pocas acciones ganadoras: compra el mercado entero con fondos indexados.",
+    "Tu reparto entre bolsa y renta fija depende de cuándo necesitarás el dinero y de cuánto puedes ver caer sin vender.",
+    "Rebalancea una vez al año y no intentes adivinar el mercado: perderte los mejores días sale carísimo."
+  ],
+  "tarea": {
+    "titulo": "Tu reparto, por escrito",
+    "pasos": [
+      "Suma tus gastos mensuales y multiplica por 3 a 6: ese es tu fondo de emergencia, que no se invierte.",
+      "Escribe para qué y para cuándo es el dinero que sí puedes invertir (horizonte en años).",
+      "Elige un reparto orientativo (80/20, 60/40 o 40/60) y calcula en euros cuánto habría caído en su peor año histórico (−35,1 %, −26,9 % o −18,7 %).",
+      "Pregúntate si verías esa cifra sin vender. Si no, baja un escalón de bolsa."
+    ],
+    "hecho_cuando": "Tienes en una nota tu fondo de emergencia en euros, tu horizonte, tu reparto elegido y la pérdida en euros de su peor año que aceptas."
+  },
+  "caso_madrid": {
+    "titulo": "Marta y Diego, Alcalá de Henares: 70/30 con fondo de emergencia aparte",
+    "texto": "Marta (41) y Diego (39) viven en Alcalá de Henares con su hijo de cuatro años y gastan unos 2.500 € al mes. Tienen 30.000 € ahorrados. Primero apartan 15.000 € como fondo de emergencia (seis meses de gastos) en una cuenta remunerada. Los otros 15.000 € los invierten pensando en dentro de 20 años, y añaden 300 € al mes. Eligen un ejemplo de cartera 70/30 con tres fondos indexados: 60 % bolsa de países desarrollados, 10 % emergentes y 30 % renta fija en euros. Antes de decidir hicieron la cuenta: una 60/40 perdió un 26,9 % en su peor año natural y una 80/20, un 35,1 %; con 15.000 €, eso supondría ver entre unos 4.000 y 5.300 € menos. Lo aceptan. Cada enero comprueban si alguna parte se ha desviado más de cinco puntos y, si es así, lo corrigen con un traspaso o con las nuevas aportaciones.",
+    "numeros": [
+      { "etiqueta": "Fondo de emergencia", "valor": "15.000 €" },
+      { "etiqueta": "Inversión inicial", "valor": "15.000 € + 300 €/mes" },
+      { "etiqueta": "Reparto", "valor": "60 % / 10 % / 30 %" },
+      { "etiqueta": "Caída posible en un mal año", "valor": "≈4.000-5.300 €" }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Compraste por 1.000 € un bono a 10 años que paga un 1 % anual. Al día siguiente, los bonos nuevos similares pasan a pagar un 3 %. Si quisieras venderlo ya, ¿qué precio es más razonable?",
+      "opciones": ["Unos 1.170 €", "Exactamente 1.000 €", "Unos 980 €", "Unos 830 €"],
+      "correcta": 3,
+      "explicacion": "Precio y tipos van al revés: para que tu bono rinda como uno nuevo al 3 %, su precio debe bajar a unos 830 € (valor actual de sus cupones y de los 1.000 € finales al 3 %). Subir a 1.170 € sería el efecto contrario; 1.000 € solo lo recuperas si esperas al vencimiento; 980 € subestima la caída."
+    },
+    {
+      "pregunta": "Tu cartera 60/40 empezó con 20.000 €. Tras un año, tienes 15.000 € en bolsa y 7.000 € en bonos. ¿Cuánto debes mover de bolsa a bonos para volver al 60/40?",
+      "opciones": ["3.000 €", "1.800 €", "2.200 €", "1.000 €"],
+      "correcta": 1,
+      "explicacion": "El total es 22.000 €; el 60 % son 13.200 €. Tienes 15.000 € en bolsa: sobran 1.800 €, que pasan a bonos (que quedan en 8.800 €, el 40 %). 3.000 € tomaría como referencia los 20.000 € iniciales; 2.200 € y 1.000 € no cuadran con el nuevo total."
+    },
+    {
+      "pregunta": "Tienes 50.000 € en una cartera 80/20. Si viviera un año como su peor año natural histórico (−35,1 %), ¿cuánto quedaría aproximadamente?",
+      "opciones": ["Unos 32.450 €", "Unos 40.000 €", "Unos 45.000 €", "Unos 17.550 €"],
+      "correcta": 0,
+      "explicacion": "50.000 × 0,351 ≈ 17.550 € de pérdida, así que quedarían unos 32.450 €. 17.550 € es la pérdida, no lo que queda; 40.000 € y 45.000 € corresponden a caídas del 20 % y del 10 %, propias de carteras mucho más conservadoras."
+    },
+    {
+      "pregunta": "Gastas 2.000 € al mes y tienes 30.000 € ahorrados. Quieres un fondo de emergencia de seis meses fuera de la cartera. ¿Cuánto podrías invertir a largo plazo?",
+      "opciones": ["30.000 €", "24.000 €", "18.000 €", "12.000 €"],
+      "correcta": 2,
+      "explicacion": "Seis meses × 2.000 € = 12.000 € de colchón, que se queda en una cuenta o en Letras. El resto, 18.000 €, puede invertirse a largo plazo. Invertirlo todo te obligaría a vender en mal momento ante un imprevisto; 12.000 € es el colchón, no lo invertible."
+    },
+    {
+      "pregunta": "Según el estudio de Bessembinder sobre la bolsa de EE. UU. desde 1926, ¿qué implicación práctica tiene para ti?",
+      "opciones": ["Que conviene concentrarse en 5 o 10 acciones de calidad", "Que la mayoría de acciones bate a la renta fija", "Que conviene evitar la bolsa", "Que es fácil quedarse fuera de las pocas empresas que crean casi toda la riqueza, y un indexado las incluye"],
+      "correcta": 3,
+      "explicacion": "Un 4 % de empresas explicó toda la riqueza neta creada, y 4 de cada 7 acciones rindieron menos que las letras del Tesoro. Con pocas acciones es fácil perderte a las estrellas; un indexado las lleva. No dice que haya que evitar la bolsa: el mercado en conjunto sí batió a las letras."
+    },
+    {
+      "pregunta": "En plena caída fuerte, un amigo te dice que vende todo y volverá «cuando se calme». ¿Qué dice la evidencia de J.P. Morgan sobre perderse días de mercado?",
+      "opciones": ["Que salir y volver suele mejorar la rentabilidad", "Que muchos de los mejores días llegan cerca de los peores, y perderse solo 10 en 20 años casi reduce a la mitad la rentabilidad anual", "Que no influye: lo que cuenta es la media", "Que solo importa en carteras 100 % renta fija"],
+      "correcta": 1,
+      "explicacion": "Los mejores días suelen llegar en plena volatilidad, cerca de los peores; quien sale por miedo suele perdérselos. Por eso el plan y el rebalanceo funcionan mejor que intentar adivinar el mercado."
+    }
+  ],
+  "ficha": {
+    "titular": "Reparte según tu horizonte y la caída que aguantas",
+    "dato_gigante": { "valor": "−26,9 %", "etiqueta": "peor año natural de una cartera 60/40 (Vanguard, 1928-2025)" },
+    "bloques": [
+      {
+        "titulo": "Acción y bono",
+        "puntos": [
+          "Acción: dividendo + revalorización; puede ir a 0",
+          "Bono: cupón + devolución al vencimiento",
+          "Tipos suben → precio del bono baja (2022: bonos zona euro −21,8 %)"
+        ]
+      },
+      {
+        "titulo": "Peor año natural (1928-2025)",
+        "puntos": ["100 % bolsa: −43,3 %", "80/20: −35,1 %", "60/40: −26,9 %", "40/60: −18,7 %"]
+      },
+      {
+        "titulo": "Reglas de mantenimiento",
+        "puntos": [
+          "Fondo de emergencia (3-6 meses) fuera de la cartera",
+          "Rebalanceo anual o si se desvía > 5 puntos",
+          "Con fondos: rebalancea por traspaso, sin tributar"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "2-3 fondos indexados que cubran bolsa mundial y renta fija",
+      "Aportaciones automáticas y rebalanceo anual",
+      "Invertir de golpe si soportas el riesgo; poco a poco si te ayuda a empezar"
+    ],
+    "no_vale_la_pena": [
+      "Concentrarte en pocas acciones sueltas",
+      "Salir y entrar del mercado según las noticias",
+      "Invertir en bolsa dinero que necesitarás en menos de 5 años"
+    ],
+    "ojo": [
+      "Las caídas dentro de un año pueden ser mayores que las del cierre del año",
+      "Datos históricos de EE. UU. e internacionales: orientativos, no garantizados",
+      "La cartera 60/10/30 es un ejemplo didáctico, no una recomendación personal"
+    ]
+  },
+  "glosario": [
+    { "termino": "Acción", "definicion": "Parte del capital de una empresa. Da derecho a dividendos y a la revalorización, y puede perder todo su valor." },
+    { "termino": "Bono", "definicion": "Préstamo a un Estado o empresa que paga un interés fijo (cupón) y devuelve el capital en una fecha (vencimiento)." },
+    { "termino": "Cupón", "definicion": "Interés periódico que paga un bono, normalmente un porcentaje fijo sobre su valor nominal." },
+    { "termino": "Renta fija", "definicion": "Inversión en bonos y similares, con pagos pactados de antemano, aunque su precio de mercado varía." },
+    { "termino": "Reparto de activos", "definicion": "Proporción de tu cartera en bolsa, renta fija y liquidez; por ejemplo, 60/40." },
+    { "termino": "Rebalanceo", "definicion": "Volver periódicamente al reparto elegido moviendo dinero entre partes de la cartera." },
+    { "termino": "Horizonte", "definicion": "Tiempo que falta hasta que necesites el dinero invertido." },
+    { "termino": "Tolerancia al riesgo", "definicion": "Caída que puedes soportar sin vender ni perder el sueño, en euros y no solo en porcentaje." }
+  ],
+  "fuentes": [
+    { "dato": "Bonos de la zona euro −21,8 % y bolsa de la zona euro −12,3 % en 2022; peor caída de bonos registrada; subida de 290 p. b. del bono a 10 años", "fuente": "Cambridge Associates, Decades of Data: Europe ex UK 1900-2022", "url": "https://publishedresearch.cambridgeassociates.com/decades-of-data-europe-ex-uk-1900-2022/", "consultado": "2026-12" },
+    { "dato": "Índice iBoxx € Liquid Corporates −13,83 % en 2022", "fuente": "Trackinsight, A terrible year for bonds", "url": "https://www.trackinsight.com/en/etf-news/terrible-year-for-bonds", "consultado": "2026-12" },
+    { "dato": "4 de cada 7 acciones con rentabilidad vital inferior a las letras del Tesoro; el 4 % de empresas explica la creación neta de riqueza (EE. UU., 1926-2016)", "fuente": "Bessembinder, H. (2018), Do stocks outperform Treasury bills?, Journal of Financial Economics 129(3)", "url": "https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457", "consultado": "2026-12" },
+    { "dato": "Resumen del estudio: 1.092 empresas (4,3 %) de casi 26.000", "fuente": "W. P. Carey School of Business, Arizona State University", "url": "https://news.wpcarey.asu.edu/20180917-do-stocks-outperform-treasury-bills", "consultado": "2026-12" },
+    { "dato": "Peor año natural 1928-2025: 100 % bolsa −43,3 %; 80/20 −35,1 %; 60/40 −26,9 %; 40/60 −18,7 % (cálculos de Vanguard con datos de Morningstar a 31-12-2025)", "fuente": "Vanguard, Model portfolio allocation (tabla reproducida por Walnut Invest)", "url": "https://walnutinvest.com/stats/asset-allocation-statistics", "consultado": "2026-12" },
+    { "dato": "Página original de Vanguard con las carteras modelo (datos desde 1928, Morningstar a 31-12-2025)", "fuente": "Vanguard, Investor education", "url": "https://investor.vanguard.com/investor-resources-education/education/model-portfolio-allocation", "consultado": "2026-12" },
+    { "dato": "Invertir de golpe superó a promediar en torno a dos tercios (68 %) de los periodos, 1976-2022, MSCI World y Bloomberg US Aggregate", "fuente": "Vanguard Research, Cost averaging: Invest now or temporarily hold your cash? (2023)", "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf", "consultado": "2026-12" },
+    { "dato": "Perderse los 10 mejores días en 20 años casi reduce a la mitad la rentabilidad; los peores días suelen estar cerca de los mejores", "fuente": "J.P. Morgan Asset Management, Guide to Retirement", "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/retirement-insights/navigating-market-volatility-retirement-guide/", "consultado": "2026-12" },
+    { "dato": "S&P 500, 20 años: 11,3 % anual invertido todo el tiempo; perderse los 10 mejores días lo recorta en más de la mitad (datos a 30-6-2026)", "fuente": "Chase / J.P. Morgan, Reasons to stay invested", "url": "https://www.chase.com/personal/investments/learning-and-insights/article/reasons-to-stay-invested", "consultado": "2026-12" }
+  ]
+}
