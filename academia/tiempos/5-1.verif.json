@@ -1,0 +1,317 @@
+[
+ {
+  "e": 0,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Tu padre te jurará que el ladrillo nunca baja y que en el banco el dinero crecía solo.",
+  "oido": "Tu padre te jurará que el ladrillo nunca baja y que en el banco el dinero crecía solo."
+ },
+ {
+  "e": 0,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Tenía razón, durante un tiempo.",
+  "oido": "Tenía razón durante un tiempo."
+ },
+ {
+  "e": 0,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Esta lección va de lo que valía la pena y ya no, y de lo que hoy tienes a mano y antes ni existía.",
+  "oido": "Esta lección va de lo que valía la pena y ya no, y de lo que hoy tienes a mano y antes ni existía."
+ },
+ {
+  "e": 0,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Al terminar sabrás qué caduca con los años y qué no caduca nunca.",
+  "oido": "Al terminar sabrás que caduca con los años y que no caduca nunca."
+ },
+ {
+  "e": 1,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Empecemos por el dinero parado en el banco.",
+  "oido": "Empecemos por el dinero parado en el banco."
+ },
+ {
+  "e": 1,
+  "i": 1,
+  "parecido": 0.943,
+  "texto": "En dos mil doce, algunos grandes bancos ofrecían depósitos de en torno al cuatro por ciento anual, a veces con condiciones, en plena guerra por captar ahorro.",
+  "oido": "En 2012, algunos grandes bancos ofrecían depósitos de entorno al 4% anual, a veces con condiciones en plena guerra por captar ahorro."
+ },
+ {
+  "e": 1,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En marzo de dos mil dieciséis el Banco Central Europeo dejó su tipo principal en cero, y ahí se quedó hasta julio de dos mil veintidós.",
+  "oido": "En marzo de 2016, el Banco Central Europeo dejó su tipo principal en cero, y ahí se quedó hasta julio de 2022."
+ },
+ {
+  "e": 1,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "En ese tiempo las Letras del Tesoro llegaron a rendir en negativo: pagabas por prestar tu dinero al Estado.",
+  "oido": "En ese tiempo las letras del tesoro llegaron a rendir en negativo, pagabas por prestar tu dinero al Estado."
+ },
+ {
+  "e": 1,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "En dos mil veintitrés las Letras rozaron el cuatro por ciento, y a principios de diciembre de dos mil veintiséis la Letra a doce meses salió en torno al tres coma uno por ciento.",
+  "oido": "En 2023 las letras rozaron el 4%, y a principios de diciembre de 2026, la letra a 12 meses salió en torno al 3,1%."
+ },
+ {
+  "e": 1,
+  "i": 5,
+  "parecido": 1.0,
+  "texto": "La moraleja es sencilla: el tipo no es un hecho de la naturaleza, cambia, y por eso hay que mirarlo cada año.",
+  "oido": "La moraleja es sencilla, el tipo no es un hecho de la naturaleza cambia y por eso hay que mirarlo cada año."
+ },
+ {
+  "e": 2,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Los planes de pensiones tuvieron su época dorada.",
+  "oido": "Los planes de pensiones tuvieron su época dorada."
+ },
+ {
+  "e": 2,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Hasta dos mil veinte podías aportar hasta ocho mil euros al año y restarlos de la base de tu declaración de la renta.",
+  "oido": "Hasta 2020 podías aportar hasta 8.000 euros al año y restarlos de la base de tu declaración de la renta."
+ },
+ {
+  "e": 2,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "En dos mil veintiuno el tope bajó a dos mil euros, y desde dos mil veintidós es de mil quinientos, aunque tu empresa puede añadir hasta ocho mil quinientos más.",
+  "oido": "En 2021 el tope bajó a 2.000 euros y desde 2022 es de 1.500, aunque tu empresa puede añadir hasta 8.500 más."
+ },
+ {
+  "e": 2,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Con un tipo marginal del treinta por ciento, que es solo un ejemplo, el ahorro fiscal pasó de dos mil cuatrocientos euros a cuatrocientos cincuenta.",
+  "oido": "Con un tipo marginal del 30%, que es solo un ejemplo, el ahorro fiscal pasó de 2.400 euros a 450."
+ },
+ {
+  "e": 2,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Desde dos mil quince tampoco están exentos los primeros mil quinientos euros de dividendos que cobraban los accionistas.",
+  "oido": "Desde 2015 tampoco están exentos los primeros 1500 euros de dividendos que cobraban los accionistas."
+ },
+ {
+  "e": 2,
+  "i": 5,
+  "parecido": 1.0,
+  "texto": "El producto sigue siendo el mismo; lo que se ha encogido es el incentivo, y sus comisiones ya las viste en la lección de la sucursal.",
+  "oido": "El producto sigue siendo el mismo, lo que se ha encogido es el incentivo y sus comisiones ya las viste en la lección de la sucursal."
+ },
+ {
+  "e": 3,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Otra frase mítica era que el ladrillo nunca baja.",
+  "oido": "Otra frase mítica era que el ladrillo nunca baja."
+ },
+ {
+  "e": 3,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Según el Banco de España, el precio de la vivienda cayó un treinta y siete por ciento en términos nominales entre el máximo de dos mil siete y el mínimo de dos mil catorce.",
+  "oido": "Según el Banco de España, el precio de la vivienda cayó un 37% en términos nominales entre el máximo de 2007 y el mínimo de 2014."
+ },
+ {
+  "e": 3,
+  "i": 2,
+  "parecido": 0.947,
+  "texto": "Además, la deducción estatal por comprar tu vivienda habitual desapareció para las compras desde enero de dos mil trece, y las cuentas ahorro vivienda quedaron sin ese beneficio.",
+  "oido": "Además, la deducción estatal por comprar tu vivienda habitual desapareció para las compras desde enero de 2013 y las cuentas a Oro Vivienda quedaron sin ese beneficio."
+ },
+ {
+  "e": 3,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Comprar casa puede ser una buena decisión, pero no por una desgravación que ya no existe ni por una promesa de que siempre sube.",
+  "oido": "Comprar casa puede ser una buena decisión, pero no por una desgravación que ya no existe ni por una promesa de que siempre sube."
+ },
+ {
+  "e": 4,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Hubo también productos que parecían seguros y no lo eran.",
+  "oido": "Hubo también productos que parecían seguros y no lo eran."
+ },
+ {
+  "e": 4,
+  "i": 1,
+  "parecido": 0.971,
+  "texto": "En mayo de dos mil seis fueron intervenidas por orden judicial Fórum Filatélico y Afinsa, que vendían sellos como inversión con rentabilidades garantizadas de entre el siete y el diez por ciento en aquellos años.",
+  "oido": "En mayo de 2006 fueron intervenidas por Orden Judicial, Forum Filatélico y Afinza, que vendían sellos como inversión con rentabilidades garantizadas de entre el 7 y el 10% en aquellos años."
+ },
+ {
+  "e": 4,
+  "i": 2,
+  "parecido": 0.9,
+  "texto": "Se calcula que afectó a unas trescientas cincuenta mil personas.",
+  "oido": "Se calcula que afectó a unas 350 mil personas."
+ },
+ {
+  "e": 4,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Hacia dos mil doce estalló el caso de las participaciones preferentes: deuda perpetua de los bancos, sin vencimiento y sin fondo de garantía, que acabó en manos de pequeños ahorradores.",
+  "oido": "Hacia 2012 estalló el caso de las participaciones preferentes, deuda perpetua de los bancos sin vencimiento y sin fondo de garantía, que acabó en manos de pequeños ahorradores."
+ },
+ {
+  "e": 4,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "En los dos casos, mucha gente compró sin entender de dónde salía la rentabilidad.",
+  "oido": "En los dos casos, mucha gente compró sin entender de dónde salía la rentabilidad."
+ },
+ {
+  "e": 5,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Ahora, el lado bueno, porque también ha cambiado a mejor.",
+  "oido": "Ahora el lado bueno porque también ha cambiado a mejor."
+ },
+ {
+  "e": 5,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Antes, para invertir poco dinero casi solo había fondos de gestión activa vendidos en la sucursal, con comisiones altas, y la bolsa en el banco tenía tarifas con mínimos que castigaban las compras pequeñas.",
+  "oido": "Antes, para invertir poco dinero, casi sólo había fondos de gestión activa vendidos en la sucursal, con comisiones altas, y la bolsa en el banco tenía tarifas con mínimos que castigaban las compras pequeñas."
+ },
+ {
+  "e": 5,
+  "i": 2,
+  "parecido": 0.875,
+  "texto": "Hoy existen fondos indexados y e te efes baratos, brókeres con tarifas de pocos euros y gestores automatizados que invierten por ti en carteras diversificadas.",
+  "oido": "Hoy existen fondos indexados y ETFs baratos, brokers con tarifas de pocos euros y gestores automatizados que invierten por ti en carteras diversificadas."
+ },
+ {
+  "e": 5,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Como orden de magnitud, en Estados Unidos los fondos indexados cobraban de media el cero coma once por ciento anual a finales de dos mil veinticuatro, frente al cero coma cincuenta y nueve de los activos.",
+  "oido": "Como orden de magnitud, en Estados Unidos los fondos indexados cobraban de media el 0,11% anual a finales de 2024, frente al 0,50 y 9 de los activos."
+ },
+ {
+  "e": 5,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Mira siempre la comisión total anual de cada producto, no la que aparece en portada.",
+  "oido": "Mira siempre la comisión total anual de cada producto, no la que aparece en portada."
+ },
+ {
+  "e": 6,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Y hay herramientas que hoy das por hechas.",
+  "oido": "y hay herramientas que hoy das por hechas."
+ },
+ {
+  "e": 6,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Las aportaciones automáticas: cada mes, el día que cobras, tu dinero va a la cartera sin que tengas que decidir nada.",
+  "oido": "Las aportaciones automáticas. Cada mes, el día que cobras, tu dinero va a la cartera sin que tengas que decidir nada."
+ },
+ {
+  "e": 6,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Los traspasos entre fondos de inversión sin pagar impuestos en ese momento: cambias de fondo y el impuesto se aplaza hasta que vendes.",
+  "oido": "Los traspasos entre fondos de inversión sin pagar impuestos en ese momento. Cambias de fondo y el impuesto se aplaza hasta que vendes."
+ },
+ {
+  "e": 6,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y la información gratuita, desde las guías y registros de la Comisión Nacional del Mercado de Valores hasta los resultados abiertos de cada subasta del Tesoro.",
+  "oido": "Y la información gratuita, desde las guías y registros de la Comisión Nacional del Mercado de Valores, hasta los resultados abiertos de cada subasta del tesoro."
+ },
+ {
+  "e": 6,
+  "i": 4,
+  "parecido": 1.0,
+  "texto": "Con eso puedes montar tu cartera por tu cuenta, pero más herramientas no significan menos riesgo.",
+  "oido": "Con eso puedes montar tu cartera por tu cuenta, pero más herramientas no significan menos riesgo."
+ },
+ {
+  "e": 7,
+  "i": 0,
+  "parecido": 0.9,
+  "texto": "Entonces, ¿en qué te apoyas si las reglas se mueven?",
+  "oido": "Entonces, ¿en qué te apoyas y las reglas se mueven?"
+ },
+ {
+  "e": 7,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "En cuatro principios que valían en dos mil ocho y valen hoy: costes bajos, diversificación, horizonte largo y entender lo que compras.",
+  "oido": "En cuatro principios que valían en 2008 y valen hoy. Costes bajos, diversificación, horizonte largo y entender lo que compras."
+ },
+ {
+  "e": 7,
+  "i": 2,
+  "parecido": 0.857,
+  "texto": "Fórum, Afinsa y las preferentes fallaron justo en el último.",
+  "oido": "Forum a Finca y las preferentes fallaron justo en el último."
+ },
+ {
+  "e": 7,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y un hábito más: revisar tu plan una vez al año, porque tipos y fiscalidad se mueven.",
+  "oido": "Y un hábito más, revisar tu plan una vez al año porque tipos y fiscalidad se mueven."
+ },
+ {
+  "e": 8,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Si te quedas con una sola idea, que sea esta.",
+  "oido": "Si te quedas con una sola idea que sea esta."
+ },
+ {
+  "e": 8,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Los tipos, los topes y las desgravaciones caducan; los principios, no.",
+  "oido": "Los tipos, los topes y las desgravaciones caducan, los principios no."
+ },
+ {
+  "e": 9,
+  "i": 0,
+  "parecido": 1.0,
+  "texto": "Tus tres ideas: lo que hoy es una ganga puede dejar de serlo, y al revés.",
+  "oido": "tus tres ideas, lo que hoy es una ganga puede dejar de serlo y al revés."
+ },
+ {
+  "e": 9,
+  "i": 1,
+  "parecido": 1.0,
+  "texto": "Compara siempre el tipo con la Letra a doce meses y con la inflación, y desconfía de lo que no sabes explicar.",
+  "oido": "Compara siempre el tipo con la letra a 12 meses y con la inflación y desconfía de lo que no sabes explicar."
+ },
+ {
+  "e": 9,
+  "i": 2,
+  "parecido": 1.0,
+  "texto": "Tu tarea de media hora: haz una tabla con cada producto que tienes, su comisión, lo que rinde hoy y desde cuándo lo tienes.",
+  "oido": "Tu tarea de media hora, haz una tabla con cada producto que tienes, su comisión, lo que rinde hoy y desde cuando lo tienes."
+ },
+ {
+  "e": 9,
+  "i": 3,
+  "parecido": 1.0,
+  "texto": "Y apunta al lado de cada uno si lo mantienes, lo cambias o lo investigas.",
+  "oido": "y apunta al lado de cada uno si lo mantienes, lo cambias o lo investigas."
+ }
+]

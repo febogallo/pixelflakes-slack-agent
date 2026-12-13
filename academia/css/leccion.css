@@ -110,7 +110,7 @@ main { padding: 0 clamp(0px, 3vw, 32px) 48px; }
 .rp-pct { font-family: var(--f-titular); font-weight: 700; font-size: 1.45em; min-width: 2.6em; }
 .rp-et { font-weight: 400; }
 .rp-val { display: block; color: var(--grey); font-size: .8em; }
-.rp-centro { font-family: var(--f-titular); font-weight: 700; text-transform: uppercase; font-size: clamp(11px, 1.9cqw, 26px); line-height: .95; text-align: center; max-width: 10.5cqw; }
+.rp-centro { font-family: var(--f-titular); font-weight: 700; text-transform: uppercase; font-size: clamp(11px, 1.9cqw, 26px); line-height: 1.1; text-align: center; max-width: 10.5cqw; }
 
 /* comparativa */
 .cmp-col { position: absolute; top: 8%; width: 37%; }
