@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lección · Academia de Finanzas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@300;400;600&family=Six+Caps&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/leccion.css">
+</head>
+<body class="pag-leccion">
+<header class="barra-sitio">
+  <a class="marca-sitio" href="index.html"><span class="titular">Academia de Finanzas</span></a>
+  <nav class="barra-nav"><a href="index.html" id="volver">Todas las lecciones</a></nav>
+</header>
+
+<main id="principal">
+  <section class="reproductor" id="reproductor" aria-label="Reproductor de la lección">
+    <div class="cintillo" id="cintillo">
+      <span class="cin-mod etiqueta" id="cinMod">Módulo</span>
+      <span class="cin-sep" aria-hidden="true">·</span>
+      <span class="cin-tit" id="cinTit">Cargando…</span>
+      <span class="cin-der">
+        <span class="pildora hueca" id="cinModo" hidden>Modo lectura</span>
+        <span class="pildora" id="cinChip">—</span>
+      </span>
+    </div>
+
+    <div class="marco" id="marco">
+      <div class="escenario" id="escenario">
+        <canvas id="lienzo" aria-hidden="true"></canvas>
+        <div class="capa" id="capa" aria-live="off"></div>
+        <button class="arranque" id="arranque" type="button" aria-label="Reproducir la lección">
+          <span class="arr-icono" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg></span>
+          <span class="arr-txt">Ver lección</span>
+        </button>
+      </div>
+      <div class="fin" id="fin" hidden></div>
+    </div>
+
+    <div class="subtitulos" id="subs" aria-live="polite"></div>
+
+    <div class="pie">
+      <div class="progreso" id="progreso" role="slider" tabindex="0" aria-label="Posición en la lección" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+        <div class="segmentos" id="segmentos"></div>
+        <div class="cabezal" id="cabezal"></div>
+      </div>
+      <div class="controles">
+        <button class="ctl" id="bAnt" type="button" aria-label="Escena anterior" title="Escena anterior (Mayús + ←)">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 5h2v14H6zM20 5v14L9 12z" fill="currentColor"/></svg></button>
+        <button class="ctl ctl-play" id="bPlay" type="button" aria-label="Reproducir" title="Reproducir / pausa (espacio)">
+          <svg class="i-play" viewBox="0 0 24 24" width="20" height="20"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>
+          <svg class="i-pausa" viewBox="0 0 24 24" width="20" height="20"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></svg></button>
+        <button class="ctl" id="bSig" type="button" aria-label="Escena siguiente" title="Escena siguiente (Mayús + →)">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M16 5h2v14h-2zM4 5v14l11-7z" fill="currentColor"/></svg></button>
+        <span class="tiempo marcador" id="tiempo">0:00 / 0:00</span>
+        <span class="ctl-hueco"></span>
+        <button class="ctl ctl-txt" id="bVel" type="button" aria-label="Velocidad de reproducción" title="Velocidad">1×</button>
+        <button class="ctl ctl-txt activo" id="bSubs" type="button" aria-pressed="true" aria-label="Subtítulos" title="Subtítulos (C)">SUB</button>
+        <button class="ctl" id="bPant" type="button" aria-label="Pantalla completa" title="Pantalla completa (F)">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 3h7v2H5v5H3zM14 3h7v7h-2V5h-5zM3 14h2v5h5v2H3zM19 14h2v7h-7v-2h5z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bajo" id="bajo">
+    <div class="pestanas" role="tablist" id="pestanas">
+      <button role="tab" type="button" data-p="transcripcion" aria-selected="true">Transcripción</button>
+      <button role="tab" type="button" data-p="quiz" aria-selected="false">Quiz</button>
+      <button role="tab" type="button" data-p="caso" aria-selected="false">Caso Madrid</button>
+      <button role="tab" type="button" data-p="ficha" aria-selected="false">Ficha</button>
+      <button role="tab" type="button" data-p="glosario" aria-selected="false">Glosario</button>
+      <button role="tab" type="button" data-p="fuentes" aria-selected="false">Fuentes</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-transcripcion"></div>
+    <div class="panel" role="tabpanel" id="p-quiz" hidden></div>
+    <div class="panel" role="tabpanel" id="p-caso" hidden></div>
+    <div class="panel" role="tabpanel" id="p-ficha" hidden></div>
+    <div class="panel" role="tabpanel" id="p-glosario" hidden></div>
+    <div class="panel" role="tabpanel" id="p-fuentes" hidden></div>
+  </section>
+</main>
+
+<footer class="pie-sitio">
+  <p class="aviso"><strong>Contenido educativo.</strong> No es asesoramiento financiero personalizado: antes de decidir, contrasta los datos vigentes y tu situación.</p>
+</footer>
+
+<script type="module" src="js/leccion.js"></script>
+</body>
+</html>

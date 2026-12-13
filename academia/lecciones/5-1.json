@@ -1,0 +1,367 @@
+{
+  "id": "5-1",
+  "modulo": 5,
+  "orden": 1,
+  "titulo": "Lo que valía la pena y ya no (y lo que ahora sí)",
+  "idea": "Las reglas del dinero cambian cada pocos años; si sabes cuáles caducan y cuáles no, revisas tu plan una vez al año en lugar de heredar el de tus padres.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Tu padre te jurará que el ladrillo nunca baja y que en el banco el dinero crecía solo.",
+        "Tenía razón, durante un tiempo.",
+        "Esta lección va de lo que valía la pena y ya no, y de lo que hoy tienes a mano y antes ni existía.",
+        "Al terminar sabrás qué caduca con los años y qué no caduca nunca."
+      ],
+      "visual": {
+        "antetitulo": "Módulo 5 · Criterio",
+        "titular": "Las reglas caducan",
+        "sub": "Antes / ahora, con fechas y cifras"
+      }
+    },
+    {
+      "tipo": "linea_tiempo",
+      "chip": "Tus tipos",
+      "narracion": [
+        "Empecemos por el dinero parado en el banco.",
+        "En dos mil doce, algunos grandes bancos ofrecían depósitos de en torno al cuatro por ciento anual, a veces con condiciones, en plena guerra por captar ahorro.",
+        "En marzo de dos mil dieciséis el Banco Central Europeo dejó su tipo principal en cero, y ahí se quedó hasta julio de dos mil veintidós.",
+        "En ese tiempo las Letras del Tesoro llegaron a rendir en negativo: pagabas por prestar tu dinero al Estado.",
+        "En dos mil veintitrés las Letras rozaron el cuatro por ciento, y a principios de diciembre de dos mil veintiséis la Letra a doce meses salió en torno al tres coma uno por ciento.",
+        "La moraleja es sencilla: el tipo no es un hecho de la naturaleza, cambia, y por eso hay que mirarlo cada año."
+      ],
+      "visual": {
+        "titulo": "El mismo ahorro, otro precio",
+        "hitos": [
+          { "fecha": "2012", "texto": "Depósitos en torno al 4 %", "tono": "neutro", "en": 1 },
+          { "fecha": "2016-2022", "texto": "Tipo del BCE al 0 %", "tono": "duele", "en": 2 },
+          { "fecha": "2016", "texto": "Letras con rentabilidad negativa", "tono": "duele", "en": 3 },
+          { "fecha": "2023", "texto": "Letras rozan el 4 %", "tono": "neutro", "en": 4 },
+          { "fecha": "Dic. 2026", "texto": "Letra a 12 meses: 3,1 %", "tono": "resuelto", "en": 4 }
+        ]
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Desgravar",
+      "narracion": [
+        "Los planes de pensiones tuvieron su época dorada.",
+        "Hasta dos mil veinte podías aportar hasta ocho mil euros al año y restarlos de la base de tu declaración de la renta.",
+        "En dos mil veintiuno el tope bajó a dos mil euros, y desde dos mil veintidós es de mil quinientos, aunque tu empresa puede añadir hasta ocho mil quinientos más.",
+        "Con un tipo marginal del treinta por ciento, que es solo un ejemplo, el ahorro fiscal pasó de dos mil cuatrocientos euros a cuatrocientos cincuenta.",
+        "Desde dos mil quince tampoco están exentos los primeros mil quinientos euros de dividendos que cobraban los accionistas.",
+        "El producto sigue siendo el mismo; lo que se ha encogido es el incentivo, y sus comisiones ya las viste en la lección de la sucursal."
+      ],
+      "visual": {
+        "titulo": "Aportación máxima individual al año",
+        "unidad": "€",
+        "barras": [
+          { "etiqueta": "Hasta 2020", "valor": 8000, "tono": "neutro", "en": 1 },
+          { "etiqueta": "2021", "valor": 2000, "tono": "neutro", "en": 2 },
+          { "etiqueta": "Desde 2022", "valor": 1500, "tono": "duele", "en": 2 }
+        ],
+        "nota": "Tope de reducción en la renta, plan individual"
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "El ladrillo",
+      "narracion": [
+        "Otra frase mítica era que el ladrillo nunca baja.",
+        "Según el Banco de España, el precio de la vivienda cayó un treinta y siete por ciento en términos nominales entre el máximo de dos mil siete y el mínimo de dos mil catorce.",
+        "Además, la deducción estatal por comprar tu vivienda habitual desapareció para las compras desde enero de dos mil trece, y las cuentas ahorro vivienda quedaron sin ese beneficio.",
+        "Comprar casa puede ser una buena decisión, pero no por una desgravación que ya no existe ni por una promesa de que siempre sube."
+      ],
+      "visual": {
+        "valor": "−37 %",
+        "etiqueta": "Precio nominal de la vivienda en España",
+        "nota": "3T 2007 → 1T 2014 · Banco de España",
+        "tono": "duele",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Falsas seguridades",
+      "narracion": [
+        "Hubo también productos que parecían seguros y no lo eran.",
+        "En mayo de dos mil seis fueron intervenidas por orden judicial Fórum Filatélico y Afinsa, que vendían sellos como inversión con rentabilidades garantizadas de entre el siete y el diez por ciento en aquellos años.",
+        "Se calcula que afectó a unas trescientas cincuenta mil personas.",
+        "Hacia dos mil doce estalló el caso de las participaciones preferentes: deuda perpetua de los bancos, sin vencimiento y sin fondo de garantía, que acabó en manos de pequeños ahorradores.",
+        "En los dos casos, mucha gente compró sin entender de dónde salía la rentabilidad."
+      ],
+      "visual": {
+        "titulo": "Cuando «seguro» no lo era",
+        "items": [
+          { "texto": "Sellos: Fórum y Afinsa", "detalle": "Intervenidos en mayo de 2006", "tono": "duele", "en": 1 },
+          { "texto": "Preferentes", "detalle": "Deuda perpetua, sin fondo de garantía", "tono": "duele", "en": 3 },
+          { "texto": "Lo común", "detalle": "Rentabilidad sin explicación", "tono": "neutro", "en": 4 }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Antes y ahora",
+      "narracion": [
+        "Ahora, el lado bueno, porque también ha cambiado a mejor.",
+        "Antes, para invertir poco dinero casi solo había fondos de gestión activa vendidos en la sucursal, con comisiones altas, y la bolsa en el banco tenía tarifas con mínimos que castigaban las compras pequeñas.",
+        "Hoy existen fondos indexados y e te efes baratos, brókeres con tarifas de pocos euros y gestores automatizados que invierten por ti en carteras diversificadas.",
+        "Como orden de magnitud, en Estados Unidos los fondos indexados cobraban de media el cero coma once por ciento anual a finales de dos mil veinticuatro, frente al cero coma cincuenta y nueve de los activos.",
+        "Mira siempre la comisión total anual de cada producto, no la que aparece en portada."
+      ],
+      "visual": {
+        "titulo": "Invertir poco dinero",
+        "a": {
+          "rotulo": "Antes",
+          "tono": "duele",
+          "puntos": [
+            { "texto": "Fondos activos de sucursal", "en": 1 },
+            { "texto": "Bolsa con comisiones mínimas altas", "en": 1 },
+            { "texto": "Pocas alternativas baratas", "en": 1 }
+          ]
+        },
+        "b": {
+          "rotulo": "Ahora",
+          "tono": "resuelto",
+          "puntos": [
+            { "texto": "Indexados y ETF baratos", "en": 2 },
+            { "texto": "Brókeres de bajo coste", "en": 2 },
+            { "texto": "Gestores automatizados", "en": 2 },
+            { "texto": "Coste medio EE. UU.: 0,11 % frente a 0,59 %", "en": 3 }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Ahora sí",
+      "narracion": [
+        "Y hay herramientas que hoy das por hechas.",
+        "Las aportaciones automáticas: cada mes, el día que cobras, tu dinero va a la cartera sin que tengas que decidir nada.",
+        "Los traspasos entre fondos de inversión sin pagar impuestos en ese momento: cambias de fondo y el impuesto se aplaza hasta que vendes.",
+        "Y la información gratuita, desde las guías y registros de la Comisión Nacional del Mercado de Valores hasta los resultados abiertos de cada subasta del Tesoro.",
+        "Con eso puedes montar tu cartera por tu cuenta, pero más herramientas no significan menos riesgo."
+      ],
+      "visual": {
+        "titulo": "Lo que antes no tenías a mano",
+        "items": [
+          { "texto": "Aportación automática", "detalle": "Cobras, inviertes, sin pensarlo", "tono": "resuelto", "en": 1 },
+          { "texto": "Traspasos sin tributar", "detalle": "Entre fondos, no entre ETF", "tono": "resuelto", "en": 2 },
+          { "texto": "Información abierta", "detalle": "CNMV y Tesoro, gratis", "tono": "resuelto", "en": 3 }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Lo que no caduca",
+      "narracion": [
+        "Entonces, ¿en qué te apoyas si las reglas se mueven?",
+        "En cuatro principios que valían en dos mil ocho y valen hoy: costes bajos, diversificación, horizonte largo y entender lo que compras.",
+        "Fórum, Afinsa y las preferentes fallaron justo en el último.",
+        "Y un hábito más: revisar tu plan una vez al año, porque tipos y fiscalidad se mueven."
+      ],
+      "visual": {
+        "titulo": "Lo que no cambia",
+        "items": [
+          { "texto": "Costes bajos", "tono": "resuelto", "en": 1 },
+          { "texto": "Diversificación", "tono": "resuelto", "en": 1 },
+          { "texto": "Horizonte largo", "tono": "resuelto", "en": 1 },
+          { "texto": "Entender lo que compras", "tono": "resuelto", "en": 2 },
+          { "texto": "Revisar cada año", "tono": "neutro", "en": 3 }
+        ]
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Si te quedas con una sola idea, que sea esta.",
+        "Los tipos, los topes y las desgravaciones caducan; los principios, no."
+      ],
+      "visual": {
+        "texto": "Las reglas caducan. Los principios, no.",
+        "firma": "Módulo 5 · Criterio"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Tu tarea",
+      "narracion": [
+        "Tus tres ideas: lo que hoy es una ganga puede dejar de serlo, y al revés.",
+        "Compara siempre el tipo con la Letra a doce meses y con la inflación, y desconfía de lo que no sabes explicar.",
+        "Tu tarea de media hora: haz una tabla con cada producto que tienes, su comisión, lo que rinde hoy y desde cuándo lo tienes.",
+        "Y apunta al lado de cada uno si lo mantienes, lo cambias o lo investigas."
+      ],
+      "visual": {
+        "principios": [
+          { "texto": "Las reglas fiscales y los tipos cambian", "en": 0 },
+          { "texto": "Los principios no caducan", "en": 1 },
+          { "texto": "Revisa tu plan una vez al año", "en": 1 }
+        ],
+        "tarea": "Tabla de tus productos: coste, rentabilidad y decisión"
+      }
+    }
+  ],
+  "principios": [
+    "Las reglas fiscales y los tipos cambian; revisa tu plan una vez al año.",
+    "Costes bajos, diversificación, horizonte y entender lo que compras no caducan.",
+    "Si no sabes explicar de dónde sale la rentabilidad, no compres."
+  ],
+  "tarea": {
+    "titulo": "Auditoría anual de tus productos en 30 minutos",
+    "pasos": [
+      "Haz una tabla con cada producto que tienes (cuenta, depósito, fondo, plan, broker): fecha de contratación, comisión anual y rentabilidad actual.",
+      "Compara cada rentabilidad con la última Letra del Tesoro a 12 meses (resultados en la web del Tesoro y del Banco de España) y con la inflación.",
+      "Si tienes plan de pensiones, anota cuánto aportas al año frente al tope individual de 1.500 € y qué comisión total paga.",
+      "Escribe al lado de cada producto: mantener, cambiar o investigar, con una fecha para decidirlo."
+    ],
+    "hecho_cuando": "Tienes una tabla con cada producto, su coste y su rentabilidad actual, y cada fila tiene una decisión y una fecha."
+  },
+  "caso_madrid": {
+    "titulo": "Laura y el depósito de su padre",
+    "texto": "Laura, diseñadora de 34 años que vive en Madrid, tiene 20.000 € ahorrados. Su padre le cuenta que en 2012 puso una cantidad parecida en un depósito al 4 % y cobraba 800 € al año sin mover un dedo. Hoy, con una Letra del Tesoro a 12 meses en torno al 3,1 %, esos mismos 20.000 € rendirían unos 620 € brutos al año, antes de impuestos. Él también aportaba 8.000 € a un plan de pensiones y, con un tipo marginal ilustrativo del 30 %, se ahorraba 2.400 € en la renta; Laura, con el tope de 1.500 €, se ahorraría 450 €. Laura no se desanima: compara el tipo con la inflación, mira las comisiones de sus productos y apunta en el calendario revisar todo cada diciembre. Descubre que el consejo de su padre sirve en el fondo, pero que los números de su época ya no son los suyos.",
+    "numeros": [
+      { "etiqueta": "Depósito 2012 (4 %) sobre 20.000 €", "valor": "800 € al año" },
+      { "etiqueta": "Letra a 12 meses hoy (3,1 %) sobre 20.000 €", "valor": "620 € brutos" },
+      { "etiqueta": "Ahorro fiscal plan, tope antiguo (30 %)", "valor": "2.400 €" },
+      { "etiqueta": "Ahorro fiscal plan, tope actual (30 %)", "valor": "450 €" }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Ana, de 35 años, aporta 4.000 € este año a su plan de pensiones individual, esperando reducir toda la cantidad de su renta como hacía su padre. ¿Cuánto podrá reducir por el plan individual, sin aportación de su empresa?",
+      "opciones": ["4.000 €", "1.500 €", "8.000 €", "2.000 €"],
+      "correcta": 1,
+      "explicacion": "Desde 2022 el tope individual es de 1.500 € al año, y el exceso no reduce la renta. 8.000 € fue el tope hasta 2020 y 2.000 € solo rigió en 2021. Si su empresa aporta, puede ampliarse hasta 8.500 € más, pero ese no es el caso aquí."
+    },
+    {
+      "pregunta": "Carlos compra en 2026 su primera vivienda habitual con hipoteca y cuenta con la deducción estatal por vivienda que disfrutaron sus tíos. ¿Qué le toca esperar?",
+      "opciones": [
+        "La deducción completa, porque la hipoteca es suya",
+        "La deducción, pero solo si compra en Madrid",
+        "No tiene esa deducción estatal: se eliminó para compras desde 2013",
+        "La deducción solo durante el primer año"
+      ],
+      "correcta": 2,
+      "explicacion": "La deducción estatal por inversión en vivienda habitual se suprimió para adquisiciones desde el 1 de enero de 2013; el régimen transitorio solo cubre a quien ya compró antes. Las otras opciones inventan condiciones que no existen en la norma estatal."
+    },
+    {
+      "pregunta": "En 2012 un depósito al 4 % daba 800 € al año sobre 20.000 €. Si hoy esos 20.000 € van a una Letra a 12 meses al 3,1 %, ¿cuánto rinde en un año antes de impuestos?",
+      "opciones": ["620 €", "310 €", "800 €", "1.240 €"],
+      "correcta": 0,
+      "explicacion": "20.000 € × 3,1 % = 620 € brutos. 310 € sería la mitad; 800 € es el rendimiento al 4 %; 1.240 € resultaría de multiplicar por 6,2 %. La cifra puede cambiar en cada subasta: compruébala siempre en la web del Tesoro."
+    },
+    {
+      "pregunta": "Un comercial te ofrece comprar «bienes tangibles» como sellos con un 8 % garantizado cada año y te dice que la oferta caduca esta semana. ¿Qué haces?",
+      "opciones": [
+        "Compro una parte pequeña por si acaso",
+        "Acepto, porque la garantía lo hace seguro",
+        "Pregunto a un amigo que ya compró",
+        "Pido todo por escrito, compruebo la entidad en la CNMV y no compro si no sé explicar de dónde sale la rentabilidad"
+      ],
+      "correcta": 3,
+      "explicacion": "Fórum Filatélico y Afinsa prometían rentabilidades garantizadas altas y fueron intervenidas en 2006. Urgencia y rentabilidad alta sin explicación son señales de alarma. Que un conocido haya comprado no prueba nada, y «una parte pequeña» sigue siendo comprar lo que no entiendes."
+    },
+    {
+      "pregunta": "¿Cuál de estos elementos NO ha cambiado desde 2008 y sigue siendo la base de un buen plan?",
+      "opciones": [
+        "El tope de aportación a planes de pensiones",
+        "El tipo de interés de los depósitos",
+        "Costes bajos, diversificación, horizonte largo y entender lo que compras",
+        "La deducción por compra de vivienda habitual"
+      ],
+      "correcta": 2,
+      "explicacion": "Topes, tipos y deducciones son reglas que han cambiado varias veces. Los cuatro principios son los que sobreviven a cualquier cambio de normas."
+    },
+    {
+      "pregunta": "Un familiar dice que en 2007 invirtió 100.000 € en un piso porque «el ladrillo nunca baja». Si el precio medio cayó un 37 % nominal hasta 2014, ¿cuánto valdría de media esa inversión en el mínimo?",
+      "opciones": ["37.000 €", "63.000 €", "100.000 €", "45.000 €"],
+      "correcta": 1,
+      "explicacion": "100.000 € × (1 − 0,37) = 63.000 €. Es una media nacional: un piso concreto pudo caer más o menos, y en Madrid la evolución fue distinta. Pero sirve para desmontar la frase."
+    }
+  ],
+  "ficha": {
+    "titular": "Lo que cambió y lo que no",
+    "dato_gigante": { "valor": "1.500 €", "etiqueta": "tope actual de aportación individual a planes de pensiones (hasta 2020: 8.000 €)" },
+    "bloques": [
+      {
+        "titulo": "Antes / ahora",
+        "puntos": [
+          "Depósitos: ~4 % en 2012 → Letra a 12 meses ~3,1 % en dic. 2026",
+          "Tipo del BCE al 0 %: marzo 2016 – julio 2022",
+          "Plan de pensiones: 8.000 € (hasta 2020), 2.000 € (2021), 1.500 € (desde 2022)",
+          "Deducción estatal por vivienda habitual: eliminada para compras desde 2013",
+          "Dividendos: la exención de 1.500 € desapareció en 2015",
+          "Vivienda: −37 % nominal entre 3T 2007 y 1T 2014"
+        ]
+      },
+      {
+        "titulo": "Lo que ahora sí tienes",
+        "puntos": [
+          "Fondos indexados, ETF y gestores automatizados",
+          "Brókeres con tarifas de pocos euros",
+          "Aportaciones automáticas mensuales",
+          "Traspaso entre fondos sin tributar en el momento",
+          "Información abierta: CNMV, Tesoro, Banco de España"
+        ]
+      },
+      {
+        "titulo": "Lo que nunca cambia",
+        "puntos": [
+          "Costes bajos",
+          "Diversificación",
+          "Horizonte largo",
+          "Entender lo que compras",
+          "Revisar tu plan una vez al año"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Revisar tipos, comisiones y topes cada año",
+      "Comparar con la Letra a 12 meses y la inflación",
+      "Automatizar aportaciones a productos baratos y diversificados"
+    ],
+    "no_vale_la_pena": [
+      "Heredar el plan de tus padres sin revisarlo",
+      "Comprar por una desgravación que ya no existe",
+      "Cualquier rentabilidad garantizada alta que no sepas explicar"
+    ],
+    "ojo": [
+      "Los coeficientes de abatimiento solo sobreviven para bienes comprados antes de 1995, con límite de 400.000 € de ventas",
+      "Los datos de tipos cambian en cada subasta: mira la web del Tesoro",
+      "Educativo, no asesoramiento personalizado; lo histórico no está garantizado"
+    ]
+  },
+  "glosario": [
+    { "termino": "Tipo marginal", "definicion": "Porcentaje de impuesto que pagas por el último euro que ganas; determina cuánto ahorras al reducir tu base." },
+    { "termino": "Letra del Tesoro", "definicion": "Deuda del Estado a menos de un año que se compra a descuento y se cobra completa al vencimiento." },
+    { "termino": "Participaciones preferentes", "definicion": "Deuda perpetua de un banco sin vencimiento, sin fondo de garantía y de riesgo elevado; no apta para ahorradores sin experiencia." },
+    { "termino": "Bien tangible", "definicion": "Objeto físico (sellos, arte, vino) vendido como inversión. Su valor depende de que alguien lo compre después." },
+    { "termino": "Traspaso entre fondos", "definicion": "Cambiar tu inversión de un fondo a otro sin pagar impuestos en ese momento; el impuesto llega al reembolsar." },
+    { "termino": "Deducción", "definicion": "Cantidad que se resta directamente de la cuota del impuesto, a diferencia de una reducción que se resta de la base." },
+    { "termino": "Comisión total anual", "definicion": "Suma de gestión, depósito y otros gastos corrientes de un fondo, expresada en porcentaje del dinero invertido." }
+  ],
+  "fuentes": [
+    { "dato": "Letras del Tesoro: subasta del 1 de diciembre de 2026, 12 meses 3,096 % marginal; tipo de depósito del BCE 2,50 %", "fuente": "Raisin (con datos del Tesoro)", "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/", "consultado": "2026-12" },
+    { "dato": "Letras a 6 y 12 meses rozando el 4 % en 2023", "fuente": "El Independiente", "url": "https://www.elindependiente.com/economia/2023/10/03/la-rentabilidad-de-las-letras-a-6-y-12-meses-vuelve-a-rozar-el-4/amp/", "consultado": "2026-12" },
+    { "dato": "Letras españolas con rendimiento negativo por primera vez", "fuente": "Fundssociety", "url": "https://www.fundssociety.com/es/?p=20674", "consultado": "2026-12" },
+    { "dato": "Emisión de Letras a 6 y 12 meses con tipos negativos en marzo de 2016", "fuente": "Bankinter", "url": "https://www.bankinter.com/blog/lo-ultimo/emision-letras-tesoro-espana-marzo-2016", "consultado": "2026-12" },
+    { "dato": "Tipos del BCE en 0 % desde marzo de 2016 y primera subida en julio de 2022", "fuente": "Euribor.com.es / Banco de España", "url": "https://www.euribor.com.es/valores/tipos-bce", "consultado": "2026-12" },
+    { "dato": "Depósitos de grandes bancos al 4,00 % TAE en 2012", "fuente": "Euribor.com.es", "url": "https://www.euribor.com.es/2012/09/28/los-grandes-bancos-entran-en-la-guerra-del-pasivo/?amp=1", "consultado": "2026-12" },
+    { "dato": "Guerra de depósitos en España desde 2009", "fuente": "BBVA Research", "url": "https://www.bbvaresearch.com/publicaciones/observatorio-economico-es-espana-el-unico-pais-con-guerra-de-depositos-causas-evolucion-y-soluciones/", "consultado": "2026-12" },
+    { "dato": "Límite de reducción por planes de pensiones: 8.000 € hasta 2020, 2.000 € en 2021", "fuente": "OCU", "url": "https://www.ocu.org/inversiones/ahorrar/planes-de-pensiones/analisis/2021/01/aportaciones-al-plan-de-pensiones-asociado-de-ocu", "consultado": "2026-12" },
+    { "dato": "Límite de 1.500 € desde 2022 (Ley de Presupuestos 2022) y ampliación de 8.500 € con aportación empresarial", "fuente": "Agencia Tributaria", "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2022/principales-novedades-ley-presupuestos-generales-2022.html", "consultado": "2026-12" },
+    { "dato": "Límite de 1.500 € vigente en 2026 sin cambios estructurales", "fuente": "Bankinter", "url": "https://www.bankinter.com/blog/finanzas-personales/planes-pensiones-cambios-fiscalidad", "consultado": "2026-12" },
+    { "dato": "Deducción por vivienda habitual suprimida desde 1-1-2013; régimen transitorio y exclusión de las cuentas vivienda", "fuente": "Agencia Tributaria", "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deduccion-inversion-vivienda-habitual-regimen-transitorio/regimen-transitorio.html", "consultado": "2026-12" },
+    { "dato": "Exención de 1.500 € de dividendos suprimida desde 2015 (Ley 26/2014)", "fuente": "Agencia Tributaria", "url": "https://www3.agenciatributaria.gob.es/static_files/Sede/Tema/Estadisticas/Estadisticas_impuesto/Irpf_patrimonio/Irpf/Documentacion/Nota_impacto_reforma_IRPF_2015.pdf", "consultado": "2026-12" },
+    { "dato": "Precio de la vivienda: caída del 37 % nominal entre el 3T 2007 y el 1T 2014", "fuente": "Banco de España, Boletín Económico 3/2017", "url": "https://repositorio.bde.es/bitstream/123456789/8311/1/be1703-it-Rec4.pdf", "consultado": "2026-12" },
+    { "dato": "Fórum Filatélico y Afinsa: unos 350.000 afectados, rentabilidades garantizadas del 7 al 10 %, intervención judicial de mayo de 2006", "fuente": "Consumer EROSKI", "url": "https://www.consumer.es/economia-domestica/finanzas/las-claves-legales-del-caso-forum-filatelico-afinsa.html", "consultado": "2026-12" },
+    { "dato": "Participaciones preferentes: perpetuas, rentabilidad no garantizada, sin fondo de garantía", "fuente": "Consumo Responde", "url": "https://www.consumoresponde.es/art%C3%ADculos/las_participaciones_preferentes", "consultado": "2026-12" },
+    { "dato": "La CNMV sancionará a 11 de los 19 bancos y cajas que vendieron preferentes", "fuente": "LegalToday", "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-cnmv-sancionara-a-11-de-los-19-bancos-y-cajas-que-vendieron-preferentes-2012-09-14/", "consultado": "2026-12" },
+    { "dato": "Costes medios en EE. UU. a finales de 2024: indexados 0,11 %, activos 0,59 % (Morningstar)", "fuente": "Vanguard, citando Morningstar U.S. Fund Fee Study 2024", "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html", "consultado": "2026-12" },
+    { "dato": "Traspasos entre fondos: sin ganancia ni pérdida en el momento, tributación diferida", "fuente": "CNMV", "url": "https://www.cnmv.es/DocPortal/Publicaciones/Fichas/TraspasosEntreFondosDeInversion.pdf", "consultado": "2026-12" },
+    { "dato": "Tarifas de intermediarios con mínimos por operación y libertad de fijarlas", "fuente": "CNMV, ficha de tarifas", "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Fichas/Ficha_Tarifas.pdf", "consultado": "2026-12" },
+    { "dato": "Coeficientes de abatimiento: persisten solo para bienes comprados antes del 31-12-1994 con límite de 400.000 €", "fuente": "Garrigues", "url": "https://www.garrigues.com/es_ES/noticia/la-desaparicion-de-los-coeficientes-de-abatimiento", "consultado": "2026-12" }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "id": "1-2",
+  "modulo": 1,
+  "orden": 2,
+  "titulo": "Inflación e interés compuesto",
+  "idea": "Entiende cómo la inflación se come el dinero parado y cómo el tiempo y las comisiones deciden cuánto crece el que invierte.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Tienes diez mil euros en una cuenta que no paga nada.",
+        "Entre diciembre de dos mil veintiuno y diciembre de dos mil veinticinco, esos diez mil euros han perdido más de mil trescientos euros de poder de compra, sin que nadie tocara tu cuenta.",
+        "Hoy vemos las dos fuerzas que mueven tu dinero en silencio: la inflación, que lo erosiona, y el interés compuesto, que bien usado lo multiplica."
+      ],
+      "visual": {
+        "antetitulo": "MÓDULO 1 · FUNDAMENTOS",
+        "titular": "INFLACIÓN E INTERÉS COMPUESTO",
+        "sub": "La fuerza que resta y la que suma"
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Inflación real",
+      "narracion": [
+        "La inflación es la subida general de los precios. En España la mide el Instituto Nacional de Estadística con el índice de precios de consumo.",
+        "En diciembre de dos mil veintidós, los precios estaban un cinco coma siete por ciento por encima de los de un año antes.",
+        "Luego, tres coma uno en dos mil veintitrés, dos coma ocho en veinticuatro y dos coma nueve en veinticinco.",
+        "Cada año parece poco. Pero se encadenan, y se miden de diciembre a diciembre, como hace el Instituto Nacional de Estadística."
+      ],
+      "visual": {
+        "titulo": "Inflación anual en diciembre",
+        "unidad": "%",
+        "barras": [
+          {
+            "etiqueta": "2022",
+            "valor": 5.7,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "2023",
+            "valor": 3.1,
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "etiqueta": "2024",
+            "valor": 2.8,
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "etiqueta": "2025",
+            "valor": 2.9,
+            "tono": "neutro",
+            "en": 2
+          }
+        ],
+        "nota": "Fuente: INE, tasa anual del índice general"
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "Cuatro años",
+      "narracion": [
+        "Encadenados, esos cuatro años suman una subida de precios de algo más del quince por ciento.",
+        "Lo que en diciembre de dos mil veintiuno costaba diez mil euros, hoy cuesta unos once mil quinientos.",
+        "Dicho al revés: tus diez mil euros quietos compran lo que entonces se compraba con ocho mil seiscientos setenta y cinco."
+      ],
+      "visual": {
+        "valor": "8.675 €",
+        "etiqueta": "Poder de compra de 10.000 € parados",
+        "nota": "Dic. 2021 a dic. 2025 · precios +15,3 %",
+        "tono": "duele",
+        "en": 2
+      }
+    },
+    {
+      "tipo": "curvas",
+      "chip": "Treinta años",
+      "narracion": [
+        "Supón ahora que la inflación se queda en el dos por ciento anual, que es el objetivo del Banco Central Europeo.",
+        "En diez años, tus diez mil euros compran lo que hoy compran unos ocho mil doscientos.",
+        "En treinta, lo que hoy compran unos cinco mil quinientos. La mitad, sin que el saldo baje ni un euro.",
+        "Por eso el dinero parado no es seguro: lo es en euros, no en lo que puedes comprar con ellos."
+      ],
+      "visual": {
+        "titulo": "10.000 € parados con inflación del 2 %",
+        "ejeX": "años",
+        "unidad": "€",
+        "series": [
+          {
+            "nombre": "Poder de compra",
+            "tono": "duele",
+            "en": 1,
+            "puntos": [
+              [
+                0,
+                10000
+              ],
+              [
+                5,
+                9057
+              ],
+              [
+                10,
+                8203
+              ],
+              [
+                15,
+                7430
+              ],
+              [
+                20,
+                6730
+              ],
+              [
+                25,
+                6095
+              ],
+              [
+                30,
+                5521
+              ]
+            ]
+          }
+        ],
+        "marcas": [
+          {
+            "x": 10,
+            "y": 8203,
+            "texto": "8.203 €",
+            "en": 1
+          },
+          {
+            "x": 30,
+            "y": 5521,
+            "texto": "5.521 €",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "curvas",
+      "chip": "Interés compuesto",
+      "narracion": [
+        "Ahora, la parte buena. Imagina diez mil euros al cinco por ciento anual. Es un ejemplo, no la promesa de nadie.",
+        "Con interés simple cobras quinientos euros cada año, siempre sobre los diez mil iniciales. A los treinta años tienes veinticinco mil.",
+        "Con interés compuesto reinviertes lo que ganas, y los intereses empiezan a generar intereses.",
+        "Resultado a los treinta años: unos cuarenta y tres mil doscientos euros, más de dieciocho mil por encima del simple."
+      ],
+      "visual": {
+        "titulo": "10.000 € al 5 % anual (hipótesis)",
+        "ejeX": "años",
+        "unidad": "€",
+        "series": [
+          {
+            "nombre": "Interés simple",
+            "tono": "neutro",
+            "en": 1,
+            "puntos": [
+              [
+                0,
+                10000
+              ],
+              [
+                5,
+                12500
+              ],
+              [
+                10,
+                15000
+              ],
+              [
+                15,
+                17500
+              ],
+              [
+                20,
+                20000
+              ],
+              [
+                25,
+                22500
+              ],
+              [
+                30,
+                25000
+              ]
+            ]
+          },
+          {
+            "nombre": "Interés compuesto",
+            "tono": "resuelto",
+            "en": 2,
+            "puntos": [
+              [
+                0,
+                10000
+              ],
+              [
+                5,
+                12763
+              ],
+              [
+                10,
+                16289
+              ],
+              [
+                15,
+                20789
+              ],
+              [
+                20,
+                26533
+              ],
+              [
+                25,
+                33864
+              ],
+              [
+                30,
+                43219
+              ]
+            ]
+          }
+        ],
+        "marcas": [
+          {
+            "x": 30,
+            "y": 25000,
+            "texto": "25.000 €",
+            "en": 1
+          },
+          {
+            "x": 30,
+            "y": 43219,
+            "texto": "43.219 €",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Regla del 72",
+      "narracion": [
+        "Un truco para hacer la cuenta de cabeza: la regla del setenta y dos.",
+        "Divide setenta y dos entre el rendimiento anual y sale, más o menos, cuántos años tarda tu dinero en duplicarse.",
+        "Al dos por ciento, treinta y seis años. Al cuatro, dieciocho. Al seis, doce.",
+        "Funciona igual con la inflación: con los precios subiendo al tres por ciento, el coste de la vida se duplica en veinticuatro años."
+      ],
+      "visual": {
+        "titulo": "72 ÷ tasa = años para duplicar",
+        "items": [
+          {
+            "texto": "2 % anual",
+            "detalle": "36 años",
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "texto": "4 % anual",
+            "detalle": "18 años",
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "texto": "6 % anual",
+            "detalle": "12 años",
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "texto": "Precios al 3 %",
+            "detalle": "24 años",
+            "tono": "duele",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Empezar antes",
+      "narracion": [
+        "Dos amigos ahorran doscientos euros al mes hasta los sesenta y cinco años, con un cinco por ciento anual hipotético.",
+        "Marta empieza a los veinticinco. Pablo, diez años más tarde.",
+        "Marta habrá puesto noventa y seis mil euros; Pablo, setenta y dos mil. Veinticuatro mil de diferencia.",
+        "Pero ella llega a unos doscientos noventa y seis mil quinientos euros, y él a unos ciento sesenta y tres mil.",
+        "Esos diez primeros años valen más de ciento treinta mil euros. El tiempo pesa más que la cantidad.",
+        "Y no hace falta empezar con mucho: hace falta empezar."
+      ],
+      "visual": {
+        "titulo": "200 € al mes hasta los 65 años",
+        "unidad": "€",
+        "barras": [
+          {
+            "etiqueta": "Pablo aporta",
+            "valor": 72000,
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "etiqueta": "Pablo acaba con",
+            "valor": 163075,
+            "tono": "neutro",
+            "en": 3
+          },
+          {
+            "etiqueta": "Marta aporta",
+            "valor": 96000,
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "etiqueta": "Marta acaba con",
+            "valor": 296505,
+            "tono": "resuelto",
+            "en": 3
+          }
+        ],
+        "nota": "Hipótesis: 5 % anual constante, no garantizado"
+      }
+    },
+    {
+      "tipo": "curvas",
+      "chip": "Comisiones",
+      "narracion": [
+        "Hay un tercer enemigo, silencioso: las comisiones.",
+        "Mismos doscientos euros al mes durante treinta años y mismo cinco por ciento antes de costes. Solo cambia la comisión anual del producto.",
+        "La comisión se descuenta cada año del valor de tu fondo, aunque no la veas en ningún recibo.",
+        "Con una comisión del uno coma cinco por ciento acabas con unos ciento veinticinco mil ochocientos setenta euros. Con una del cero coma dos, unos ciento cincuenta y siete mil cuatrocientos cuarenta y cinco.",
+        "Treinta y un mil quinientos euros de diferencia, una quinta parte del resultado, que se queda quien gestiona el producto. En el módulo tres verás qué comisiones cobra cada producto de verdad."
+      ],
+      "visual": {
+        "titulo": "200 € al mes, 30 años, 5 % antes de costes",
+        "ejeX": "años",
+        "unidad": "€",
+        "series": [
+          {
+            "nombre": "Lo aportado",
+            "tono": "neutro",
+            "en": 1,
+            "puntos": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                12000
+              ],
+              [
+                10,
+                24000
+              ],
+              [
+                15,
+                36000
+              ],
+              [
+                20,
+                48000
+              ],
+              [
+                25,
+                60000
+              ],
+              [
+                30,
+                72000
+              ]
+            ]
+          },
+          {
+            "nombre": "Comisión 1,5 %",
+            "tono": "duele",
+            "en": 3,
+            "puntos": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                13075
+              ],
+              [
+                10,
+                28604
+              ],
+              [
+                15,
+                47048
+              ],
+              [
+                20,
+                68953
+              ],
+              [
+                25,
+                94970
+              ],
+              [
+                30,
+                125870
+              ]
+            ]
+          },
+          {
+            "nombre": "Comisión 0,2 %",
+            "tono": "resuelto",
+            "en": 3,
+            "puntos": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                13497
+              ],
+              [
+                10,
+                30559
+              ],
+              [
+                15,
+                52129
+              ],
+              [
+                20,
+                79396
+              ],
+              [
+                25,
+                113867
+              ],
+              [
+                30,
+                157445
+              ]
+            ]
+          }
+        ],
+        "marcas": [
+          {
+            "x": 30,
+            "y": 125870,
+            "texto": "125.870 €",
+            "en": 3
+          },
+          {
+            "x": 30,
+            "y": 157445,
+            "texto": "157.445 €",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Real y nominal",
+      "narracion": [
+        "Última pieza: rentabilidad nominal y rentabilidad real. La nominal es la que te anuncian. La real es lo que queda después de restar la inflación.",
+        "Si tu cuenta paga el dos por ciento y los precios suben el tres, tu saldo crece, pero tu poder de compra cae casi un uno por ciento.",
+        "Y ojo: los intereses tributan, así que la rentabilidad real es aún menor. Lo vemos en la lección de fiscalidad.",
+        "Cuando compares productos, mira siempre cuánto queda por encima de la inflación."
+      ],
+      "visual": {
+        "titulo": "El mismo dinero, dos lecturas",
+        "a": {
+          "rotulo": "NOMINAL",
+          "tono": "neutro",
+          "puntos": [
+            {
+              "texto": "Tu cuenta paga 2 %",
+              "en": 1
+            },
+            {
+              "texto": "El saldo sube",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "REAL",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Los precios suben 3 %",
+              "en": 1
+            },
+            {
+              "texto": "Poder de compra ≈ −1 %",
+              "en": 1
+            },
+            {
+              "texto": "Y menos tras impuestos",
+              "en": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Si te quedas con una sola idea: el tiempo y los costes bajos pesan más que acertar con el producto."
+      ],
+      "visual": {
+        "texto": "Tiempo y costes bajos pesan más que acertar con el producto.",
+        "firma": "Inflación e interés compuesto"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Tu tarea",
+      "narracion": [
+        "Tres principios para llevarte.",
+        "Uno: el dinero parado pierde poder de compra todos los años.",
+        "Dos: empezar pronto vale más que aportar mucho.",
+        "Tres: mide siempre en términos reales y vigila la comisión.",
+        "Tu tarea: entra en la web del Instituto Nacional de Estadística, mira la última inflación anual y compárala con lo que paga tu cuenta. Calcula en euros cuánto poder de compra pierdes al año."
+      ],
+      "visual": {
+        "principios": [
+          {
+            "texto": "El dinero parado pierde valor",
+            "en": 1
+          },
+          {
+            "texto": "Empezar pronto gana a aportar mucho",
+            "en": 2
+          },
+          {
+            "texto": "Mide en real y vigila comisiones",
+            "en": 3
+          }
+        ],
+        "tarea": "Compara la inflación con lo que paga tu cuenta"
+      }
+    }
+  ],
+  "principios": [
+    "El dinero parado pierde poder de compra cada año.",
+    "Empezar pronto pesa más que aportar mucho.",
+    "Mide siempre en términos reales y vigila la comisión anual."
+  ],
+  "tarea": {
+    "titulo": "Tu rentabilidad real en 20 minutos",
+    "pasos": [
+      "Busca en la web del INE la última tasa anual del índice de precios de consumo.",
+      "Mira cuánto interés paga hoy tu cuenta principal (la TAE que figura en el contrato o en la app).",
+      "Resta la inflación del interés para obtener tu rentabilidad real aproximada.",
+      "Multiplica por tu saldo medio para ver cuántos euros de poder de compra ganas o pierdes al año."
+    ],
+    "hecho_cuando": "Tienes por escrito tu rentabilidad real aproximada y la cifra anual en euros."
+  },
+  "caso_madrid": {
+    "titulo": "Marta y Pablo, dos compañeros de piso en Madrid",
+    "texto": "Marta y Pablo comparten piso en Madrid y ganan lo mismo. Ambos deciden ahorrar doscientos euros al mes hasta los sesenta y cinco años, con un cinco por ciento anual hipotético. Marta empieza a los veinticinco; Pablo, a los treinta y cinco, porque primero quería \"estabilizarse\". Marta habrá aportado noventa y seis mil euros y llegará a unos doscientos noventa y seis mil quinientos; Pablo habrá aportado setenta y dos mil y llegará a unos ciento sesenta y tres mil. Además, los dos descubren que el fondo de su banco cobra un uno coma cinco por ciento anual, mientras que existen fondos indexados con costes en torno al cero coma dos. Con las mismas aportaciones, esa diferencia de comisión les costaría más de treinta y un mil euros en treinta años. Es un ejemplo con hipótesis constantes, no una previsión: los mercados reales suben y bajan, y los impuestos reducirían el resultado.",
+    "numeros": [
+      {
+        "etiqueta": "Marta (desde los 25)",
+        "valor": "296.505 €"
+      },
+      {
+        "etiqueta": "Pablo (desde los 35)",
+        "valor": "163.075 €"
+      },
+      {
+        "etiqueta": "Coste de la comisión 1,5 % frente a 0,2 % en 30 años",
+        "valor": "31.575 €"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Tienes 10.000 € en una cuenta que paga 0 % y la inflación del año es del 3 %. ¿Qué compran tus 10.000 € al cabo de ese año?",
+      "opciones": [
+        "Lo mismo que antes: el saldo no ha cambiado",
+        "Lo que antes se compraba con unos 9.700 €",
+        "Lo que antes se compraba con unos 9.000 €",
+        "Lo que antes se compraba con unos 10.300 €"
+      ],
+      "correcta": 1,
+      "explicacion": "Si los precios suben un 3 %, 10.000 € compran lo que antes costaba 10.000 / 1,03 ≈ 9.709 €. El saldo no cambia, pero su poder de compra sí. 9.000 € resta de más, y 10.300 € es lo que ocurriría con deflación o con un interés que no tienes."
+    },
+    {
+      "pregunta": "Según la regla del 72, ¿cuánto tarda en duplicarse tu dinero a un 6 % anual?",
+      "opciones": [
+        "6 años",
+        "9 años",
+        "12 años",
+        "16 años"
+      ],
+      "correcta": 2,
+      "explicacion": "72 / 6 = 12 años. Es una aproximación: el cálculo exacto da 11,9. Quien responde 6 años divide mal, y las otras cifras corresponden a rendimientos del 12 %, 8 % y 4,5 %."
+    },
+    {
+      "pregunta": "Inviertes 5.000 € al 4 % anual durante 10 años con interés compuesto (hipótesis). ¿Cuánto tendrías aproximadamente?",
+      "opciones": [
+        "7.000 €, el 4 % de 5.000 € por 10 años",
+        "Unos 5.400 €",
+        "Unos 9.000 €",
+        "Unos 7.400 €"
+      ],
+      "correcta": 3,
+      "explicacion": "5.000 x 1,04 elevado a 10 ≈ 7.401 €. Con interés simple serían 7.000 €, que es lo que sale si cobras 200 € cada año y no reinviertes. 5.400 € e importes parecidos olvidan que cada año se capitaliza."
+    },
+    {
+      "pregunta": "Un depósito anuncia un 4 % anual y la inflación es del 3 %. ¿Cuál es aproximadamente tu rentabilidad real, antes de impuestos?",
+      "opciones": [
+        "7 %",
+        "4 %",
+        "1 %",
+        "−1 %"
+      ],
+      "correcta": 2,
+      "explicacion": "La real es la nominal ajustada por la inflación: 1,04 / 1,03 − 1 ≈ 0,97 %, es decir, alrededor del 1 %. Sumar (7 %) o ignorar la inflación (4 %) son los errores típicos, y después aún habría que restar los impuestos."
+    },
+    {
+      "pregunta": "Aportas 200 € al mes durante 30 años a un producto que rinde un 5 % antes de costes. Con comisión anual del 1,5 % acabas con unos 125.870 €; con una del 0,2 %, con unos 157.445 €. ¿Cuánto te cuesta esa diferencia de comisión?",
+      "opciones": [
+        "Unos 300 €",
+        "Unos 3.000 €",
+        "Unos 31.500 €",
+        "Nada: solo es un punto porcentual"
+      ],
+      "correcta": 2,
+      "explicacion": "157.445 − 125.870 = 31.575 €, casi una quinta parte del resultado. Un punto de comisión parece pequeño, pero se aplica cada año sobre todo el capital y se compone igual que el interés."
+    },
+    {
+      "pregunta": "¿Qué te da más dinero a los 65 años, suponiendo el mismo rendimiento?",
+      "opciones": [
+        "Ahorrar 200 € al mes desde los 25",
+        "Ahorrar 200 € al mes desde los 35",
+        "Ahorrar 250 € al mes desde los 35",
+        "Es igual, el total aportado es lo que cuenta"
+      ],
+      "correcta": 0,
+      "explicacion": "Empezar a los 25 (unos 296.500 € en el ejemplo) supera con mucho a aportar más empezando 10 años después: con 250 € desde los 35 llegarías a unos 204.000 €. El tiempo es lo que activa el interés compuesto, no solo la cantidad aportada."
+    }
+  ],
+  "ficha": {
+    "titular": "Inflación e interés compuesto",
+    "dato_gigante": {
+      "valor": "8.675 €",
+      "etiqueta": "Lo que compran hoy 10.000 € parados desde dic. 2021"
+    },
+    "bloques": [
+      {
+        "titulo": "Inflación (INE, dic. a dic.)",
+        "puntos": [
+          "2022: 5,7 %",
+          "2023: 3,1 %",
+          "2024: 2,8 %",
+          "2025: 2,9 %",
+          "Objetivo del BCE: 2 % a medio plazo"
+        ]
+      },
+      {
+        "titulo": "Interés compuesto",
+        "puntos": [
+          "10.000 € al 5 % en 30 años: 43.219 €",
+          "Con interés simple: 25.000 €",
+          "Regla del 72: 72 / tasa = años para duplicar"
+        ]
+      },
+      {
+        "titulo": "Tiempo y comisiones",
+        "puntos": [
+          "200 €/mes desde los 25: 296.505 €",
+          "200 €/mes desde los 35: 163.075 €",
+          "Comisión 1,5 % frente a 0,2 % en 30 años: 31.575 €"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Empezar pronto, aunque sea con poco",
+      "Comparar siempre rentabilidad real, no solo la nominal",
+      "Elegir productos con comisiones anuales bajas"
+    ],
+    "no_vale_la_pena": [
+      "Dejar grandes sumas años en una cuenta que no paga",
+      "Posponer empezar hasta tener más dinero",
+      "Ignorar el coste anual de un fondo porque parece pequeño"
+    ],
+    "ojo": [
+      "Los ejemplos usan un 5 % hipotético: no es una promesa",
+      "Los impuestos reducen el resultado real",
+      "La inflación futura es incierta; usa rangos, no certezas"
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Inflación",
+      "definicion": "Subida general y sostenida de los precios; hace que un mismo importe compre menos con el tiempo."
+    },
+    {
+      "termino": "Poder de compra",
+      "definicion": "Cantidad de bienes y servicios que puedes comprar con una cantidad de dinero."
+    },
+    {
+      "termino": "Interés compuesto",
+      "definicion": "Interés que se calcula sobre el capital inicial más los intereses ya acumulados."
+    },
+    {
+      "termino": "Interés simple",
+      "definicion": "Interés calculado siempre sobre el capital inicial, sin reinvertir lo ganado."
+    },
+    {
+      "termino": "Rentabilidad nominal",
+      "definicion": "Rentabilidad anunciada, antes de descontar inflación y, a menudo, impuestos."
+    },
+    {
+      "termino": "Rentabilidad real",
+      "definicion": "Rentabilidad una vez descontada la inflación: lo que realmente gana tu poder de compra."
+    },
+    {
+      "termino": "Regla del 72",
+      "definicion": "Atajo: 72 dividido entre la tasa anual da los años aproximados para duplicar un capital."
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Inflación anual (IPC general) de diciembre de 2025: 2,9 %",
+      "fuente": "INE, nota de prensa IPC de 15 de enero de 2026",
+      "url": "https://www.ine.es/dyngs/Prensa/IPC1225.htm",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Inflación anual de diciembre de 2024: 2,8 %",
+      "fuente": "INE, nota de prensa IPC diciembre 2024",
+      "url": "https://ine.es/dyngs/Prensa/IPC1224.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Inflación anual de diciembre de 2023: 3,1 %",
+      "fuente": "INE, nota de prensa IPC diciembre 2023",
+      "url": "https://ine.es/dyngs/Prensa/IPC1223.htm",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Inflación anual de diciembre de 2022: 5,7 %",
+      "fuente": "INE, IPC diciembre 2022",
+      "url": "https://www.ine.es/daco/daco42/daco421/ipc1222.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Objetivo de inflación del 2 % a medio plazo, simétrico",
+      "fuente": "Banco Central Europeo, estrategia de política monetaria",
+      "url": "https://www.ecb.europa.eu/mopo/strategy/html/index.en.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Cálculos propios: acumulado 2022-2025 = 1,057 x 1,031 x 1,028 x 1,029 = 1,1528; interés compuesto, regla del 72 y comisiones con fórmulas estándar de anualidad (aportación mensual, tipo anual equivalente convertido a mensual)",
+      "fuente": "Elaboración propia a partir de los datos del INE",
+      "url": "https://www.ine.es/dyngs/Prensa/IPC1225.htm",
+      "consultado": "2026-12"
+    }
+  ]
+}

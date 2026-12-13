@@ -1,0 +1,592 @@
+{
+  "id": "1-1",
+  "modulo": 1,
+  "orden": 1,
+  "titulo": "Tu mapa del dinero",
+  "idea": "Aprende a leer tu nómina, repartirla y pagarte primero, para decidir qué hacer antes de invertir un solo euro.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Cobras dos mil ciento cincuenta euros al mes y el día veinte ya no sabes dónde están.",
+        "No es falta de cabeza: es que nadie te ha enseñado a mirar tu dinero como un mapa.",
+        "Hoy aprendes a leer tu nómina, a repartirla, a pagarte primero y a montar el colchón que te deja dormir tranquilo. Sin eso, invertir es construir sobre arena."
+      ],
+      "visual": {
+        "antetitulo": "MÓDULO 1 · FUNDAMENTOS",
+        "titular": "TU MAPA DEL DINERO",
+        "sub": "Nómina, ahorro, deuda y colchón"
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Bruto y neto",
+      "narracion": [
+        "Empezamos por la nómina. Tu contrato dice treinta y tres mil euros brutos al año, pero eso no es lo que cobras.",
+        "Al bruto le quitan tu parte de la Seguridad Social, alrededor del seis y medio por ciento, y la retención a cuenta del impuesto sobre la renta.",
+        "Para Lucía, una madrileña de veintinueve años sin hijos, quedan unos dos mil ciento cincuenta euros netos al mes, en doce pagas. Es una cifra aproximada: tu retención depende de tu situación.",
+        "Haz siempre las cuentas con el neto. Es lo único que puedes gastar."
+      ],
+      "visual": {
+        "titulo": "La nómina de Lucía",
+        "a": {
+          "rotulo": "BRUTO",
+          "tono": "neutro",
+          "puntos": [
+            {
+              "texto": "33.000 € al año",
+              "en": 0
+            },
+            {
+              "texto": "Lo que anuncia el contrato",
+              "en": 0
+            },
+            {
+              "texto": "SS ≈ 6,5 % + retención",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "NETO",
+          "tono": "resuelto",
+          "puntos": [
+            {
+              "texto": "≈ 2.150 € al mes",
+              "en": 2
+            },
+            {
+              "texto": "12 pagas, cifra aproximada",
+              "en": 2
+            },
+            {
+              "texto": "Tu base de cálculo",
+              "en": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "reparto",
+      "chip": "A dónde va",
+      "narracion": [
+        "Ahora, a dónde va ese dinero. Una regla orientativa muy conocida es la de cincuenta, treinta, veinte.",
+        "Cincuenta por ciento para necesidades: casa, comida, transporte, suministros. Treinta para deseos: ocio, viajes, caprichos. Veinte para ahorrar y pagar deudas.",
+        "Sobre dos mil ciento cincuenta euros, son mil setenta y cinco, seiscientos cuarenta y cinco y cuatrocientos treinta.",
+        "Piénsala como una brújula, no como una ley."
+      ],
+      "visual": {
+        "titulo": "Regla 50 / 30 / 20 sobre 2.150 €",
+        "centro": "2.150 €",
+        "partes": [
+          {
+            "etiqueta": "Necesidades 1.075 €",
+            "valor": 1075,
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "etiqueta": "Deseos 645 €",
+            "valor": 645,
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "etiqueta": "Ahorro y deuda 430 €",
+            "valor": 430,
+            "tono": "resuelto",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "El alquiler",
+      "narracion": [
+        "En Madrid esa brújula se desvía, casi siempre por el mismo sitio: el alquiler.",
+        "Según los portales inmobiliarios, un piso en la capital ronda los dos mil euros al mes o más. Lucía paga mil ciento cincuenta por uno pequeño.",
+        "Con comida, transporte y suministros, sus necesidades suman mil ochocientos euros, casi el ochenta y cuatro por ciento de lo que cobra.",
+        "Le quedan doscientos cincuenta para ocio y apenas cien para ahorrar.",
+        "No gasta mal: la regla no conoce los precios de aquí. Adáptala, pero con una condición: el ahorro no puede ser lo que sobra."
+      ],
+      "visual": {
+        "titulo": "Regla frente a realidad de Lucía",
+        "unidad": "€",
+        "barras": [
+          {
+            "etiqueta": "Necesidades · regla",
+            "valor": 1075,
+            "tono": "neutro",
+            "en": 0
+          },
+          {
+            "etiqueta": "Necesidades · real",
+            "valor": 1800,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Deseos · regla",
+            "valor": 645,
+            "tono": "neutro",
+            "en": 0
+          },
+          {
+            "etiqueta": "Deseos · real",
+            "valor": 250,
+            "tono": "neutro",
+            "en": 3
+          },
+          {
+            "etiqueta": "Ahorro · regla",
+            "valor": 430,
+            "tono": "neutro",
+            "en": 0
+          },
+          {
+            "etiqueta": "Ahorro · real",
+            "valor": 100,
+            "tono": "duele",
+            "en": 3
+          }
+        ],
+        "nota": "Alquiler 1.150 € + 650 € de otras necesidades"
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "Tasa de ahorro",
+      "narracion": [
+        "Esa fotografía tiene un nombre: tasa de ahorro. Es lo que apartas, dividido entre lo que cobras.",
+        "Lucía aparta cien euros de dos mil ciento cincuenta: menos del cinco por ciento.",
+        "Un primer objetivo realista es el diez por ciento, doscientos quince euros al mes. Y si el alquiler se come más de la mitad del sueldo, recortar cafés no basta: toca atacar ese gasto grande o subir ingresos."
+      ],
+      "visual": {
+        "valor": "4,7 %",
+        "etiqueta": "Tasa de ahorro de Lucía",
+        "nota": "Objetivo inicial: 10 % = 215 € al mes",
+        "tono": "duele",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Págate primero",
+      "narracion": [
+        "¿Cómo se llega ahí sin fuerza de voluntad? Con el orden. Si ahorras lo que sobra a final de mes, casi nunca sobra.",
+        "Programa una transferencia automática el mismo día que cobras.",
+        "Que vaya a una cuenta aparte, sin tarjeta, a la que no tengas la tentación de entrar.",
+        "Lo que queda en tu cuenta del día a día es tu presupuesto del mes, y no hay nada que decidir.",
+        "Esto se llama pagarte primero, y funciona porque quita la decisión de en medio."
+      ],
+      "visual": {
+        "titulo": "Pagarte primero",
+        "pasos": [
+          {
+            "texto": "Día de cobro",
+            "detalle": "Entra la nómina",
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "texto": "Transferencia automática",
+            "detalle": "Ese mismo día",
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "texto": "Cuenta aparte",
+            "detalle": "Sin tarjeta",
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "texto": "Gastas el resto",
+            "detalle": "Sin culpa",
+            "tono": "neutro",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "Deuda cara",
+      "narracion": [
+        "Antes de ahorrar para invertir, mira si debes dinero caro. Hablo de las tarjetas revolving: pagas una cuota pequeña cada mes y te financian el resto.",
+        "En dos mil veinte el Tribunal Supremo analizó el contrato de una de ellas. Tenía una te a e del veintiséis coma ochenta y dos por ciento, y lo declaró usurario. La te a e es el coste anual real, comisiones incluidas.",
+        "En euros: tres mil de deuda a ese ritmo generan unos ochocientos euros de intereses al año si no amortizas.",
+        "Liquidar una deuda así equivale a una inversión sin riesgo de ese rendimiento. Ninguna bolsa te lo promete. Primero la deuda cara, después lo demás."
+      ],
+      "visual": {
+        "valor": "26,82 %",
+        "etiqueta": "TAE de una tarjeta revolving",
+        "nota": "Contrato analizado por el Supremo, 4 de marzo de 2020",
+        "tono": "duele",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "El colchón",
+      "narracion": [
+        "Segunda prioridad: el colchón, o fondo de emergencia. Es dinero para que un despido, una avería o una factura grande no te obliguen a endeudarte.",
+        "La referencia habitual es entre tres y seis meses de gastos esenciales, no de sueldo. Los esenciales de Lucía son mil ochocientos euros.",
+        "Tres meses son cinco mil cuatrocientos euros, y seis meses, diez mil ochocientos.",
+        "Con doscientos quince euros al mes, el primer tramo le llevaría algo más de dos años. Es lento, y está bien: cada mes cuenta.",
+        "Si eres autónomo o tu sector es inestable, apunta al extremo alto."
+      ],
+      "visual": {
+        "titulo": "Colchón de Lucía",
+        "unidad": "€",
+        "barras": [
+          {
+            "etiqueta": "1 mes",
+            "valor": 1800,
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "etiqueta": "3 meses",
+            "valor": 5400,
+            "tono": "resuelto",
+            "en": 2
+          },
+          {
+            "etiqueta": "6 meses",
+            "valor": 10800,
+            "tono": "resuelto",
+            "en": 2
+          }
+        ],
+        "nota": "Gastos esenciales: 1.800 € al mes"
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Dónde guardarlo",
+      "narracion": [
+        "¿Dónde se guarda? Donde puedas sacarlo en un día y donde no baje de valor.",
+        "Una cuenta de ahorro o un depósito sin penalización encajan. El Fondo de Garantía de Depósitos cubre hasta cien mil euros por titular y por entidad; lo vemos en la lección de cuentas y depósitos.",
+        "La bolsa no es sitio para el colchón: si pierdes el empleo en plena crisis, tus inversiones estarán cayendo justo cuando las necesitas.",
+        "Aquí el rendimiento es lo de menos. Importa la disponibilidad."
+      ],
+      "visual": {
+        "titulo": "Colchón: dónde sí y dónde no",
+        "a": {
+          "rotulo": "SÍ",
+          "tono": "resuelto",
+          "puntos": [
+            {
+              "texto": "Cuenta de ahorro",
+              "en": 1
+            },
+            {
+              "texto": "Retirada en un día",
+              "en": 1
+            },
+            {
+              "texto": "Garantía hasta 100.000 €",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "NO",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Bolsa",
+              "en": 2
+            },
+            {
+              "texto": "Cripto",
+              "en": 2
+            },
+            {
+              "texto": "Plazo largo con penalización",
+              "en": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Si te quedas con una sola idea: págate primero, liquida la deuda cara y monta el colchón antes de invertir un solo euro."
+      ],
+      "visual": {
+        "texto": "Págate primero, liquida la deuda cara y monta el colchón.",
+        "firma": "Mapa del dinero"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Tu tarea",
+      "narracion": [
+        "Tres principios para esta semana.",
+        "Uno: trabaja siempre con tu sueldo neto, no con el bruto.",
+        "Dos: adapta la regla a tu ciudad, pero no dejes el ahorro para lo que sobre.",
+        "Tres: deuda cara fuera y colchón de tres a seis meses antes de pensar en invertir.",
+        "Tu tarea dura media hora: coge tu última nómina y tus tres últimos extractos, calcula tu tasa de ahorro y programa la transferencia del día de cobro."
+      ],
+      "visual": {
+        "principios": [
+          {
+            "texto": "Cuenta con el neto",
+            "en": 1
+          },
+          {
+            "texto": "Adapta la regla, no el ahorro",
+            "en": 2
+          },
+          {
+            "texto": "Deuda cara y colchón primero",
+            "en": 3
+          }
+        ],
+        "tarea": "Calcula tu tasa de ahorro y programa la transferencia"
+      }
+    }
+  ],
+  "principios": [
+    "Haz las cuentas con el sueldo neto, no con el bruto.",
+    "Págate primero: transferencia automática el día de cobro.",
+    "Deuda cara fuera y colchón de tres a seis meses antes de invertir."
+  ],
+  "tarea": {
+    "titulo": "Tu mapa del dinero en 30 minutos",
+    "pasos": [
+      "Apunta tu sueldo neto mensual de la última nómina y súmale otros ingresos fijos.",
+      "Con tus tres últimos extractos, suma el gasto en necesidades, deseos y lo que ahorras.",
+      "Calcula tu tasa de ahorro: ahorro dividido entre neto.",
+      "Programa en tu banco una transferencia automática el día de cobro hacia una cuenta aparte, aunque sea de poco."
+    ],
+    "hecho_cuando": "Tienes por escrito tu tasa de ahorro y la transferencia automática está programada y confirmada."
+  },
+  "caso_madrid": {
+    "titulo": "Lucía, 29 años, en un piso pequeño de Madrid",
+    "texto": "Lucía es analista en una empresa de Madrid. Su contrato dice treinta y tres mil euros brutos al año; tras cotizar a la Seguridad Social, alrededor del seis y medio por ciento, y con la retención del impuesto sobre la renta, le quedan unos dos mil ciento cincuenta euros netos al mes en doce pagas (cifra aproximada para una soltera sin hijos). Paga mil ciento cincuenta euros de alquiler por un piso pequeño y otros seiscientos cincuenta en comida, transporte y suministros. Le quedan doscientos cincuenta para ocio y cien para ahorrar: una tasa de ahorro del cuatro coma siete por ciento. Además arrastra tres mil euros en una tarjeta revolving, a una TAE de ejemplo del veinticuatro por ciento. Su plan: bajar el ocio a cien euros y destinar doscientos cincuenta al mes a la tarjeta, los cien que aparta más los ciento cincuenta que libera, hasta cancelarla en unos catorce meses. Después subirá el ahorro a doscientos quince euros al mes, hasta reunir cinco mil cuatrocientos euros de colchón. Es un caso ilustrativo, no un consejo personalizado.",
+    "numeros": [
+      {
+        "etiqueta": "Neto mensual (aprox.)",
+        "valor": "2.150 €"
+      },
+      {
+        "etiqueta": "Necesidades reales",
+        "valor": "1.800 € (84 %)"
+      },
+      {
+        "etiqueta": "Tasa de ahorro actual",
+        "valor": "4,7 %"
+      },
+      {
+        "etiqueta": "Colchón de 3 meses",
+        "valor": "5.400 €"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Cobras 2.400 € netos al mes y ahorras 180 €. ¿Cuál es tu tasa de ahorro?",
+      "opciones": [
+        "6 %",
+        "7,5 %",
+        "10 %",
+        "13,3 %"
+      ],
+      "correcta": 1,
+      "explicacion": "La tasa de ahorro es ahorro entre ingresos netos: 180 / 2.400 = 7,5 %. El 6 % sale de dividir entre un bruto que no cobras, el 10 % es el objetivo de partida, y el 13,3 % sale de dividir entre un número equivocado."
+    },
+    {
+      "pregunta": "Debes 3.000 € en una tarjeta revolving con TAE del 24 % y no amortizas nada en un año. ¿Cuánto pagas aproximadamente de intereses?",
+      "opciones": [
+        "Unos 72 €",
+        "Unos 240 €",
+        "Unos 720 €",
+        "Unos 2.400 €"
+      ],
+      "correcta": 2,
+      "explicacion": "3.000 € x 24 % = 720 € al año. Quien responde 72 € o 240 € divide por diez o por un tercio sin motivo, y quien responde 2.400 € confunde el 24 % con una cantidad fija. Por eso la deuda cara va antes que invertir."
+    },
+    {
+      "pregunta": "Tus gastos esenciales son 1.500 € al mes y quieres un colchón de 6 meses. ¿Cuánto necesitas?",
+      "opciones": [
+        "6.000 €",
+        "4.500 €",
+        "18.000 €",
+        "9.000 €"
+      ],
+      "correcta": 3,
+      "explicacion": "Seis meses de gastos esenciales: 6 x 1.500 = 9.000 €. 4.500 € son tres meses, 6.000 € son cuatro, y 18.000 € son doce meses, que es una cifra de otro escenario. Se cuentan gastos esenciales, no sueldo."
+    },
+    {
+      "pregunta": "¿Cuál es el mejor sitio para guardar el fondo de emergencia?",
+      "opciones": [
+        "Una cuenta de ahorro con retirada inmediata",
+        "Un fondo de bolsa mundial",
+        "Un depósito a cinco años",
+        "Criptomonedas, porque pueden subir más"
+      ],
+      "correcta": 0,
+      "explicacion": "El colchón debe estar disponible y no bajar de valor. La bolsa y las criptomonedas pueden caer justo cuando lo necesitas, y un depósito a cinco años puede penalizar la retirada anticipada."
+    },
+    {
+      "pregunta": "Con 2.000 € netos, la regla orientativa 50/30/20 destina a deseos (ocio, viajes, caprichos):",
+      "opciones": [
+        "400 €",
+        "1.000 €",
+        "600 €",
+        "300 €"
+      ],
+      "correcta": 2,
+      "explicacion": "El 30 % de 2.000 € son 600 €. 1.000 € es el 50 % de necesidades y 400 € el 20 % de ahorro y deuda. Y recuerda: es una brújula orientativa, y en Madrid el alquiler suele desplazarla."
+    },
+    {
+      "pregunta": "Lo que quiere decir \"pagarte primero\" es:",
+      "opciones": [
+        "Cobrar antes que nadie en tu empresa",
+        "Programar la transferencia al ahorro el día de cobro y gastar el resto",
+        "Pagar las deudas antes que cualquier gasto",
+        "Ahorrar solo si a final de mes sobra algo"
+      ],
+      "correcta": 1,
+      "explicacion": "Pagarte primero es automatizar el ahorro el día de cobro. Quien ahorra lo que sobra casi nunca llega a ahorrar; deuda cara y colchón van en el orden de prioridades, no en esta idea."
+    }
+  ],
+  "ficha": {
+    "titular": "Tu mapa del dinero",
+    "dato_gigante": {
+      "valor": "4,7 %",
+      "etiqueta": "Tasa de ahorro de Lucía: aparta 100 € de 2.150 € netos"
+    },
+    "bloques": [
+      {
+        "titulo": "Bruto y neto",
+        "puntos": [
+          "Bruto: lo que anuncia el contrato",
+          "Neto: lo que cobras tras Seguridad Social y retención",
+          "Haz las cuentas siempre con el neto"
+        ]
+      },
+      {
+        "titulo": "Regla 50 / 30 / 20",
+        "puntos": [
+          "50 % necesidades",
+          "30 % deseos",
+          "20 % ahorro y deuda",
+          "En Madrid el alquiler suele romperla: adáptala"
+        ]
+      },
+      {
+        "titulo": "Orden de prioridades",
+        "puntos": [
+          "1. Págate primero (transferencia automática)",
+          "2. Liquida la deuda cara",
+          "3. Colchón de 3 a 6 meses de gastos esenciales",
+          "4. Solo después, invertir"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Automatizar el ahorro el día de cobro",
+      "Cancelar tarjetas con TAE superiores al 20 %",
+      "Guardar el colchón en una cuenta disponible en un día"
+    ],
+    "no_vale_la_pena": [
+      "Invertir mientras arrastras deuda de tarjeta",
+      "Meter el colchón en bolsa o cripto",
+      "Ahorrar solo lo que sobra a final de mes"
+    ],
+    "ojo": [
+      "El neto de tu nómina depende de tu situación personal",
+      "La regla 50/30/20 es orientativa, no una ley",
+      "Esto es educación financiera, no asesoramiento personalizado"
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Salario bruto",
+      "definicion": "Importe anual del contrato antes de descontar cotizaciones a la Seguridad Social y la retención del impuesto sobre la renta."
+    },
+    {
+      "termino": "Salario neto",
+      "definicion": "Lo que cobras de verdad cada mes, tras restar tus cotizaciones y la retención. Es la base de tu presupuesto."
+    },
+    {
+      "termino": "Tasa de ahorro",
+      "definicion": "Porcentaje de tus ingresos netos que apartas cada mes: ahorro dividido entre ingreso neto."
+    },
+    {
+      "termino": "Pagarte primero",
+      "definicion": "Automatizar una transferencia al ahorro el día de cobro y gastar solo lo que queda."
+    },
+    {
+      "termino": "Tarjeta revolving",
+      "definicion": "Tarjeta que aplaza el pago en cuotas pequeñas y financia el resto con intereses muy altos."
+    },
+    {
+      "termino": "TAE",
+      "definicion": "Tasa anual equivalente: coste o rentabilidad anual real de un producto, incluyendo comisiones e intereses compuestos."
+    },
+    {
+      "termino": "Fondo de emergencia",
+      "definicion": "Dinero líquido, de tres a seis meses de gastos esenciales, reservado para imprevistos como un despido."
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Salario medio anual 2024: 29.540 € en España y 34.410 € en la Comunidad de Madrid; mediano en España 24.497 €",
+      "fuente": "INE, Encuesta Anual de Estructura Salarial 2024 (nota de 28 de mayo de 2026)",
+      "url": "https://ine.es/dyngs/Prensa/EAES2024.htm",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Tipos de cotización a la Seguridad Social del trabajador en 2026 (4,70 + 1,55 + 0,10 + 0,15 = 6,50 % en contrato indefinido)",
+      "fuente": "BOE, Orden PJC/297/2026 de cotización",
+      "url": "https://boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Alquiler en Madrid capital en 2026: entre unos 2.000 y 2.300 € al mes según la fuente y metodología",
+      "fuente": "Spotahome (índice primer trimestre de 2026) y Madrid Informa / eldiario.es",
+      "url": "https://www.spotahome.com/l/es-indice-precios-q1-2026-madrid",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Alquilar un piso en Madrid cuesta 2.288 € al mes de media (análisis de anuncios)",
+      "fuente": "Madrid Informa / eldiario.es",
+      "url": "https://madridinforma.eldiario.es/?p=50597",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "STS 149/2020 de 4 de marzo: contrato de tarjeta revolving con TAE 26,82 % declarado usurario",
+      "fuente": "Tribunal Supremo, Sala Primera (vía vLex y comentarios jurídicos)",
+      "url": "https://vlex.es/vid/840987668",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Referencia de fondo de emergencia de tres a seis meses de gastos fijos, en cuenta con liquidez inmediata",
+      "fuente": "Banco de España, guía de educación financiera / verificación de Maldita.es",
+      "url": "https://clientebancario.bde.es/f/webcb/RCL/ActualidadEducacionFinanciera/Iniciativas/Gestiondelasfinanzaspersonales.pdf",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Verificación de que el Banco de España recomienda la liquidez inmediata para el fondo de emergencia",
+      "fuente": "Maldita.es",
+      "url": "https://maldita.es/malditobulo/20231213/banco-de-espana-dinero-efectivo-doce-meses/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Fondo de Garantía de Depósitos: 100.000 € por titular y entidad",
+      "fuente": "Banco de España, Portal del Cliente Bancario",
+      "url": "https://clientebancario.bde.es/pcb/es/blog/cuanto-cubre-el-fgd-.html",
+      "consultado": "2026-12"
+    }
+  ]
+}

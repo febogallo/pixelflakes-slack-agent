@@ -1,0 +1,445 @@
+{
+  "id": "2-1",
+  "modulo": 2,
+  "orden": 1,
+  "titulo": "Cuentas, depósitos, Letras del Tesoro y Fondo de Garantía",
+  "idea": "Dónde aparcar el dinero que no puedes arriesgar: sin pagar comisiones, comparando por TAE, dentro de la garantía de 100.000 € y sabiendo comprar Letras sin intermediarios.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Si tienes doce mil euros parados en la cuenta corriente, tu banco puede sacarles unos trescientos euros al año, y tú, cero.",
+        "Y encima, quizá te cobre diez euros al mes por guardártelos.",
+        "Hoy vas a aprender dónde aparcar el dinero que no puedes arriesgar, y a leer la letra pequeña antes de firmar."
+      ],
+      "visual": {
+        "antetitulo": "Módulo 2 · Lección 1",
+        "titular": "Tu dinero en el banco",
+        "sub": "Cuentas, depósitos, Letras y garantía"
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "La idea",
+      "narracion": [
+        "Un banco es, en esencia, un intermediario: recoge depósitos y los presta o los invierte.",
+        "Su negocio es el margen: lo que gana con tu dinero menos lo que te paga a ti.",
+        "A finales de dos mil veintiséis, el Banco Central Europeo remunera los depósitos de los bancos al dos coma cinco por ciento, y el mercado espera una subida en su reunión del diecisiete de diciembre.",
+        "Si tu cuenta te paga cero, todo ese diferencial se lo queda el banco."
+      ],
+      "visual": {
+        "titulo": "Cómo gana el banco con tu saldo",
+        "pasos": [
+          {"texto": "Tú depositas", "detalle": "Cuenta corriente: 0 %", "en": 0},
+          {"texto": "El banco presta o invierte", "en": 1},
+          {"texto": "El BCE le paga 2,50 %", "detalle": "Facilidad de depósito, oct. 2026", "en": 2},
+          {"texto": "El margen es suyo", "tono": "duele", "en": 3}
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Comisiones",
+      "narracion": [
+        "Primera decisión: no pagues por tener una cuenta.",
+        "Una comisión de diez euros al mes son ciento veinte euros al año, lo mismo que te darían cuatro mil euros al tres por ciento.",
+        "Muchas entidades eximen del mantenimiento si domicilias la nómina o algunos recibos, y hay cuentas por internet sin comisiones.",
+        "Y si no tienes otra cuenta en España, tienes derecho a una cuenta de pago básica: como máximo tres euros al mes, y gratis si estás en situación de vulnerabilidad."
+      ],
+      "visual": {
+        "titulo": "Pagar por guardar o no pagar",
+        "a": {
+          "rotulo": "Cuenta que cobra",
+          "tono": "duele",
+          "puntos": [
+            {"texto": "10 €/mes = 120 €/año", "en": 1}
+          ]
+        },
+        "b": {
+          "rotulo": "Cómo evitarlo",
+          "tono": "resuelto",
+          "puntos": [
+            {"texto": "Exención por nómina o recibos", "en": 2},
+            {"texto": "Cuentas online sin comisiones", "en": 2},
+            {"texto": "Cuenta de pago básica: máx. 3 €/mes", "en": 3},
+            {"texto": "Gratis si eres vulnerable", "en": 3}
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "TIN y TAE",
+      "narracion": [
+        "Segunda decisión: compara siempre por la te a e, no por el te i ene.",
+        "El te i ene es el interés pelado; la te a e tiene en cuenta cada cuánto te pagan y los gastos, y por eso sirve para comparar productos distintos.",
+        "Un tres por ciento nominal pagado cada mes equivale a una te a e del tres coma cero cuatro por ciento.",
+        "Aquí la diferencia es pequeña, pero en un préstamo puede ser enorme."
+      ],
+      "visual": {
+        "valor": "3,04 %",
+        "etiqueta": "TAE de un TIN del 3 % pagado cada mes",
+        "nota": "Compara siempre por TAE",
+        "tono": "neutro",
+        "en": 2
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Letra pequeña",
+      "narracion": [
+        "Tercera decisión: lee las condiciones, porque el número grande casi nunca es lo que cobras.",
+        "Imagina doce mil euros y una cuenta que anuncia un tres por ciento, pero solo sobre los primeros cinco mil.",
+        "Cobras ciento cincuenta euros al año: en realidad, un uno coma veinticinco por ciento sobre tu saldo.",
+        "Un depósito a un año al dos coma cinco por ciento te daría trescientos euros por el mismo dinero.",
+        "Mira también si exige nómina, si la oferta dura solo unos meses o si es solo para clientes nuevos."
+      ],
+      "visual": {
+        "titulo": "12.000 € durante un año",
+        "unidad": "€",
+        "barras": [
+          {"etiqueta": "Cuenta corriente 0 %", "valor": 0, "tono": "duele", "en": 1},
+          {"etiqueta": "Cuenta 3 % con tope 5.000 €", "valor": 150, "tono": "duele", "en": 2},
+          {"etiqueta": "Depósito 2,5 % TAE", "valor": 300, "tono": "resuelto", "en": 3}
+        ],
+        "nota": "Ejemplo, antes de impuestos"
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Foto de hoy",
+      "narracion": [
+        "¿Qué se paga hoy? Esta es la foto de diciembre de dos mil veintiséis, y caduca rápido.",
+        "Según el Banco de España, los depósitos nuevos de los hogares pagaron de media algo más del dos coma tres por ciento en octubre.",
+        "Las mejores ofertas a un año rondan el tres coma siete por ciento, casi siempre de bancos de otros países europeos que se contratan por internet.",
+        "Las cuentas remuneradas van del dos al cuatro por ciento, a menudo con tope de saldo o como promoción temporal.",
+        "Para comprobarlo, mira las estadísticas del Banco de España y los comparadores independientes, y lee siempre la ficha del producto."
+      ],
+      "visual": {
+        "titulo": "Diciembre 2026: foto, no promesa",
+        "items": [
+          {"texto": "Media depósitos nuevos: 2,35 %", "detalle": "Banco de España, octubre 2026", "en": 1},
+          {"texto": "Mejores a 12 meses: ~3,7 % TAE", "detalle": "Bancos europeos online", "en": 2},
+          {"texto": "Cuentas remuneradas: 2-4 % TAE", "detalle": "Con topes y promociones", "tono": "duele", "en": 3},
+          {"texto": "Dónde mirar", "detalle": "Banco de España y comparadores", "tono": "resuelto", "en": 4}
+        ]
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "Garantía",
+      "narracion": [
+        "¿Y si el banco quiebra? Para eso existe el fondo de garantía de depósitos.",
+        "Cubre hasta cien mil euros por titular y por entidad, sumando todas tus cuentas y depósitos en ese banco, y debe pagarte en siete días hábiles.",
+        "Una cuenta con dos titulares se reparte entre ambos, y cada uno tiene su propio límite.",
+        "Ojo con los bancos de otros países de la Unión Europea que operan aquí: te protege el fondo de su país, con el mismo límite, pero tendrías que tratar con él.",
+        "Fondos de inversión, acciones y seguros no son depósitos: esta garantía no los cubre."
+      ],
+      "visual": {
+        "valor": "100.000 €",
+        "etiqueta": "por titular y por entidad",
+        "nota": "Banco de otro país de la UE: cubre el fondo de su país",
+        "tono": "resuelto",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Letras",
+      "narracion": [
+        "Ahora, la alternativa que muchos olvidan: prestarle al Estado con Letras del Tesoro.",
+        "Son deuda pública a tres, seis, nueve o doce meses: pagas algo menos de mil euros por cada letra y al vencimiento recibes mil.",
+        "Puedes comprarlas sin pasar por tu banco: en la web del Tesoro Público con certificado digital, o abriendo una cuenta directa en el Banco de España.",
+        "Haz una petición no competitiva: aceptas el tipo medio de la subasta, con un mínimo de mil euros.",
+        "Mantenerlas no cuesta nada; al vencer, el Banco de España cobra un uno coma cinco por mil por transferirte el dinero."
+      ],
+      "visual": {
+        "titulo": "Comprar Letras sin intermediarios",
+        "pasos": [
+          {"texto": "Abre una cuenta directa", "detalle": "tesoro.es o Banco de España", "en": 2},
+          {"texto": "Petición no competitiva", "detalle": "Mínimo 1.000 €, tipo medio", "en": 3},
+          {"texto": "Pagas menos de 1.000 € por letra", "en": 3},
+          {"texto": "Al vencer cobras 1.000 €", "detalle": "Comisión: 1,5 por mil", "tono": "resuelto", "en": 4}
+        ]
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Cuánto pagan",
+      "narracion": [
+        "¿Cuánto rinden? En la subasta del uno de diciembre, la letra a doce meses salió a un tipo medio del tres coma cero siete por ciento.",
+        "Con doce letras pagas unos once mil seiscientos treinta y dos euros y, un año después, cobras doce mil: unos trescientos sesenta y ocho euros de rendimiento.",
+        "Ese rendimiento tributa en la base del ahorro, desde el diecinueve por ciento, y no te retienen nada: lo declaras tú en la renta.",
+        "El detalle fiscal lo verás en la lección de fiscalidad del módulo tres."
+      ],
+      "visual": {
+        "titulo": "Letras: tipo medio en subasta",
+        "unidad": "%",
+        "barras": [
+          {"etiqueta": "3 meses", "valor": 2.65, "en": 0},
+          {"etiqueta": "6 meses", "valor": 2.89, "en": 0},
+          {"etiqueta": "9 meses", "valor": 2.94, "en": 0},
+          {"etiqueta": "12 meses", "valor": 3.07, "tono": "resuelto", "en": 0}
+        ],
+        "nota": "Subastas del 10-nov y 1-dic de 2026"
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Monetarios",
+      "narracion": [
+        "Otra opción para el corto plazo son los fondos monetarios.",
+        "Invierten en deuda a muy corto plazo y en depósitos, su rentabilidad sigue de cerca al tipo del Banco Central Europeo y puedes sacar el dinero en pocos días.",
+        "Pero el fondo de garantía de depósitos no los cubre, su valor puede moverse un poco y la comisión se come parte del rendimiento.",
+        "A cambio, puedes traspasarlos a otro fondo sin pagar impuestos hasta que reembolses."
+      ],
+      "visual": {
+        "titulo": "Depósito frente a monetario",
+        "a": {
+          "rotulo": "Depósito o Letra",
+          "tono": "neutro",
+          "puntos": [
+            {"texto": "Tipo fijo al contratar", "en": 1},
+            {"texto": "Depósito: garantía de 100.000 €", "en": 2},
+            {"texto": "Letra: deuda del Estado", "en": 2}
+          ]
+        },
+        "b": {
+          "rotulo": "Fondo monetario",
+          "tono": "neutro",
+          "puntos": [
+            {"texto": "Sigue al tipo del BCE", "en": 1},
+            {"texto": "Liquidez en pocos días", "en": 1},
+            {"texto": "Sin garantía de depósitos", "en": 2},
+            {"texto": "Traspaso sin impuestos", "en": 3}
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Para qué sirve",
+      "narracion": [
+        "Pon cada cosa en su sitio: nada de esto sirve para hacerte rico, sirve para que tu dinero espere perdiendo lo menos posible frente a la inflación.",
+        "La cuenta, para el día a día.",
+        "Cuenta remunerada, depósito, Letras o monetario, para el fondo de emergencia y para lo que vayas a gastar en uno o dos años.",
+        "Lo que no vayas a tocar en muchos años necesita otra herramienta, y la verás en el módulo tres con los fondos indexados.",
+        "Lucía, en Madrid, cambió a una cuenta sin comisiones y repartió doce mil euros entre cuenta remunerada y Letras: unos cuatrocientos cuarenta y cinco euros mejor al año."
+      ],
+      "visual": {
+        "titulo": "Cada euro a su sitio",
+        "items": [
+          {"texto": "Cuenta sin comisiones", "detalle": "Día a día", "en": 1},
+          {"texto": "Remunerada, depósito, Letras", "detalle": "Fondo de emergencia, 1-2 años", "tono": "resuelto", "en": 2},
+          {"texto": "Largo plazo: otra herramienta", "detalle": "Módulo 3", "en": 3},
+          {"texto": "Lucía: +445 € al año", "detalle": "12.000 € reordenados", "tono": "resuelto", "en": 4}
+        ]
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Si te quedas con una sola idea, que sea esta.",
+        "El dinero seguro no está para crecer: está para esperar cobrando algo y sin sustos."
+      ],
+      "visual": {
+        "texto": "El dinero seguro no crece: espera cobrando algo y sin sustos.",
+        "firma": "Lección 2-1"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Cierre",
+      "narracion": [
+        "Tres principios. Uno: no pagues por guardar tu dinero.",
+        "Dos: compara por la te a e y lee topes, plazos y condiciones.",
+        "Tres: si tienes más de cien mil euros en una entidad, repártelos.",
+        "Tu tarea: mira cuánto te paga y te cobra tu cuenta, y compáralo con la última subasta de Letras."
+      ],
+      "visual": {
+        "principios": [
+          {"texto": "No pagues por guardar tu dinero", "en": 0},
+          {"texto": "Compara por TAE y lee la letra pequeña", "en": 1},
+          {"texto": "Máximo 100.000 € por titular y entidad", "en": 2}
+        ],
+        "tarea": "Tu cuenta frente a la última subasta de Letras"
+      }
+    }
+  ],
+  "principios": [
+    "No pagues por guardar tu dinero: elimina comisiones o cambia de cuenta.",
+    "Compara siempre por TAE y lee topes de saldo, plazos de promoción y requisitos.",
+    "No superes 100.000 € por titular y entidad, y comprueba qué fondo de garantía te cubre."
+  ],
+  "tarea": {
+    "titulo": "Auditoría de tu dinero seguro en 30 minutos",
+    "pasos": [
+      "Descarga el extracto anual de comisiones de tu cuenta (los bancos lo envían cada año) y anota cuánto pagaste en euros.",
+      "Anota la TAE real que cobras: intereses del último año divididos entre tu saldo medio.",
+      "Busca en tesoro.es el resultado de la última subasta de Letras a 12 meses y en un comparador la mejor oferta de depósito a 12 meses de una entidad cubierta por un fondo de garantía de la UE.",
+      "Comprueba en la ficha de esa oferta: tope de saldo, duración de la promoción, requisitos y país de su fondo de garantía."
+    ],
+    "hecho_cuando": "Tienes en una nota tres cifras en euros al año para tu saldo: lo que te cuesta y paga tu cuenta actual, lo que darían las Letras a 12 meses y lo que daría el mejor depósito, y has decidido si mueves algo."
+  },
+  "caso_madrid": {
+    "titulo": "Lucía reordena su colchón de 12.000 €",
+    "texto": "Lucía tiene 31 años, trabaja en Madrid y guardaba su fondo de emergencia, 12.000 €, en la cuenta corriente de siempre: 0 % de interés y 10 € al mes de mantenimiento porque cobra la nómina en otro banco. Primero cambia a una cuenta sin comisiones y se ahorra 120 € al año. Después divide el dinero: deja 4.000 € en una cuenta remunerada al 2 % TAE sin tope, para tener liquidez inmediata (80 € al año), y con 8.000 € pide ocho Letras a 12 meses en tesoro.es con petición no competitiva. En la subasta del 1 de diciembre de 2026 el tipo medio fue del 3,071 %: paga unos 7.754,58 € y al vencimiento, el 10 de diciembre de 2027, cobrará 8.000 €, unos 245 € de rendimiento. En total mejora unos 445 € al año antes de impuestos. Antes comprobó que no supera 100.000 € en ninguna entidad y apuntó en su calendario la fecha de vencimiento para decidir si reinvierte.",
+    "numeros": [
+      {"etiqueta": "Comisión eliminada", "valor": "120 €/año"},
+      {"etiqueta": "Cuenta remunerada 4.000 € al 2 %", "valor": "80 €"},
+      {"etiqueta": "8 Letras a 12 meses al 3,071 %", "valor": "≈ 245 €"},
+      {"etiqueta": "Mejora total antes de impuestos", "valor": "≈ 445 €/año"}
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "El banco A ofrece un depósito al 3 % TIN con intereses mensuales. El banco B, uno al 3,02 % TAE. Mismo plazo, sin más condiciones. ¿Cuál paga más?",
+      "opciones": [
+        "El A: un 3 % TIN pagado cada mes equivale a un 3,04 % TAE",
+        "El B: 3,02 es mayor que 3",
+        "Pagan exactamente lo mismo",
+        "No se puede saber sin conocer el tipo del BCE"
+      ],
+      "correcta": 0,
+      "explicacion": "Para comparar hay que pasar todo a TAE. Un 3 % nominal liquidado mensualmente da (1 + 0,03/12)^12 − 1 ≈ 3,04 % TAE, más que el 3,02 % de B. Comparar un TIN con una TAE es mezclar unidades; el tipo del BCE no cambia lo que ya ofrecen los contratos."
+    },
+    {
+      "pregunta": "Tienes 15.000 € y una cuenta anuncia «4 % TAE» solo sobre los primeros 3.000 €; el resto no remunera. ¿Cuánto cobras en un año y qué rentabilidad real tiene tu saldo?",
+      "opciones": [
+        "600 €, un 4 %",
+        "450 €, un 3 %",
+        "120 €, un 0,8 %",
+        "120 €, un 4 %"
+      ],
+      "correcta": 2,
+      "explicacion": "3.000 € × 4 % = 120 €. Repartidos entre 15.000 € son un 0,8 %. 600 € sería aplicar el 4 % a todo; 450 € no sale de ninguna condición; y decir «4 %» con 120 € confunde el tipo del tramo con la rentabilidad de tu saldo, que es lo que importa."
+    },
+    {
+      "pregunta": "En el mismo banco español tienes 60.000 € en un depósito a tu nombre y una cuenta conjunta con tu pareja de 70.000 € a partes iguales. Si el banco quiebra, ¿qué parte de tu dinero cubre el fondo de garantía?",
+      "opciones": [
+        "Solo 50.000 €, porque las cuentas conjuntas no computan",
+        "Todo: tu parte suma 95.000 €, por debajo de 100.000 €",
+        "100.000 € y pierdes el resto",
+        "Nada, porque tienes más de un producto"
+      ],
+      "correcta": 1,
+      "explicacion": "La conjunta se reparte entre titulares: 35.000 € son tuyos. 60.000 + 35.000 = 95.000 €, dentro del límite de 100.000 € por titular y entidad, que suma todas tus cuentas y depósitos. Las conjuntas sí computan y tener varios productos no anula la garantía."
+    },
+    {
+      "pregunta": "Compras 5 Letras a 12 meses y pagas 4.850 €. Al vencimiento, ¿qué ocurre?",
+      "opciones": [
+        "Cobras 4.850 € más un cupón anual, con retención del 19 %",
+        "Cobras 5.000 €, con 150 € de plusvalía exenta",
+        "Cobras 5.000 € menos una retención del 19 % que aplica el Tesoro",
+        "Cobras 5.000 €; los 150 € de rendimiento no tienen retención y los declaras tú en la base del ahorro"
+      ],
+      "correcta": 3,
+      "explicacion": "Las Letras se compran al descuento y se amortizan a 1.000 € cada una: 5 × 1.000 = 5.000 €. La diferencia, 150 €, es rendimiento del capital mobiliario, sin retención y sin exención: va a la base del ahorro de tu declaración. No pagan cupón."
+    },
+    {
+      "pregunta": "Un banco con sede en otro país de la UE abre su web en España y te ofrece un depósito. ¿Qué garantía tiene tu dinero?",
+      "opciones": [
+        "El fondo de garantía de su país de origen, con el mismo límite de 100.000 €",
+        "Ninguna, solo cubre el fondo español",
+        "El fondo español sin límite, porque operan aquí",
+        "El Banco Central Europeo garantiza todos los depósitos"
+      ],
+      "correcta": 0,
+      "explicacion": "Las entidades de la UE que operan en España están cubiertas por el fondo de su país, armonizado en 100.000 € por titular y entidad. No es «ninguna», pero en caso de quiebra tratarías con ese fondo extranjero. El BCE no garantiza depósitos."
+    },
+    {
+      "pregunta": "Tienes 8.000 € de fondo de emergencia que podrías necesitar cualquier mes. En la sucursal te proponen opciones. ¿Cuál encaja mejor?",
+      "opciones": [
+        "Un depósito a 5 años al 3 % con penalización por cancelar",
+        "Un fondo de renta variable de la casa",
+        "Una cuenta remunerada sin comisiones ni permanencia",
+        "Un plan de pensiones, porque desgrava"
+      ],
+      "correcta": 2,
+      "explicacion": "El fondo de emergencia necesita liquidez y no puede caer de valor: una cuenta remunerada sin permanencia cumple. El depósito a 5 años penaliza si lo rompes; la renta variable puede caer justo cuando lo necesitas; y el plan de pensiones inmoviliza el dinero hasta la jubilación salvo supuestos tasados."
+    }
+  ],
+  "ficha": {
+    "titular": "Dinero seguro: dónde y cómo",
+    "dato_gigante": {"valor": "100.000 €", "etiqueta": "garantía por titular y entidad"},
+    "bloques": [
+      {
+        "titulo": "Cuenta corriente",
+        "puntos": [
+          "Objetivo: 0 € de comisiones",
+          "Cuenta de pago básica: máx. 3 €/mes",
+          "Gratis para personas vulnerables"
+        ]
+      },
+      {
+        "titulo": "Cuentas y depósitos",
+        "puntos": [
+          "Compara por TAE, no por TIN",
+          "Mira tope de saldo y duración de la promo",
+          "Dic. 2026: media 2,35 %; mejores ~3,7 %",
+          "Banco de la UE: cubre el fondo de su país"
+        ]
+      },
+      {
+        "titulo": "Letras del Tesoro",
+        "puntos": [
+          "3, 6, 9 y 12 meses; mínimo 1.000 €",
+          "tesoro.es o cuenta directa en Banco de España",
+          "12 meses, 1-dic-2026: 3,071 % medio",
+          "Sin retención: declaras el rendimiento"
+        ]
+      },
+      {
+        "titulo": "Fondos monetarios",
+        "puntos": [
+          "Siguen al tipo del BCE",
+          "Sin garantía de depósitos",
+          "Traspaso entre fondos sin impuestos"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Cuenta sin comisiones para el día a día",
+      "Letras por petición no competitiva",
+      "Repartir si superas 100.000 € en una entidad"
+    ],
+    "no_vale_la_pena": [
+      "Pagar mantenimiento por una cuenta a 0 %",
+      "Elegir por el titular grande sin leer el tope",
+      "Usar todo esto para crecer a largo plazo"
+    ],
+    "ojo": [
+      "Los tipos cambian cada mes: mira la fecha",
+      "Fondos, acciones y seguros no tienen garantía de depósitos",
+      "Las promociones suelen ser solo para clientes nuevos"
+    ]
+  },
+  "glosario": [
+    {"termino": "TIN", "definicion": "Tipo de interés nominal: el porcentaje que se aplica sin tener en cuenta la frecuencia de pago ni los gastos."},
+    {"termino": "TAE", "definicion": "Tasa anual equivalente: rentabilidad o coste anual que incluye frecuencia de pago y gastos. Sirve para comparar productos."},
+    {"termino": "Fondo de Garantía de Depósitos", "definicion": "Organismo que devuelve hasta 100.000 € por titular y entidad si un banco adherido no puede devolver los depósitos."},
+    {"termino": "Letra del Tesoro", "definicion": "Deuda del Estado a 3, 6, 9 o 12 meses. Se compra por menos de 1.000 € y se cobra 1.000 € al vencimiento."},
+    {"termino": "Petición no competitiva", "definicion": "Orden en una subasta del Tesoro en la que aceptas el tipo medio que resulte, sin fijar tú el precio."},
+    {"termino": "Cuenta de pago básica", "definicion": "Cuenta con servicios esenciales a la que tiene derecho quien no tiene otra en España; comisión máxima regulada y gratuita para vulnerables."},
+    {"termino": "Fondo monetario", "definicion": "Fondo que invierte en deuda a muy corto plazo y depósitos; muy líquido, pero sin garantía de depósitos."}
+  ],
+  "fuentes": [
+    {"dato": "Tipos oficiales del BCE: facilidad de depósito 2,50 %, operaciones principales 2,65 %, facilidad marginal 2,90 % (decisión del 29-oct-2026)", "fuente": "Banco Central Europeo, decisión de política monetaria", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.es.html", "consultado": "2026-12"},
+    {"dato": "Expectativa de subida del BCE en diciembre de 2026", "fuente": "CaixaBank Research, Observatorio de bancos centrales (29-oct-2026)", "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-122", "consultado": "2026-12"},
+    {"dato": "Subasta Letras 1-dic-2026: 12 meses tipo medio 3,071 % (marginal 3,096 %); 6 meses 2,892 %; reunión BCE el 17-dic", "fuente": "Raisin, noticia del 2-dic-2026", "url": "https://www.raisin.com/es-es/noticias/letras-tesoro-6-12-meses-rentabilidad-diciembre/", "consultado": "2026-12"},
+    {"dato": "Letras 6 y 12 meses: emisión 4-dic-2026, vencimiento 12 meses 10-dic-2027 (371 días), mínimo 1.000 €, peticiones no competitivas, comisión 1,5 por mil (mín. 0,9 €, máx. 200 €) en cuentas directas; subasta 3-nov-2026 a 12 meses 3,045 % medio", "fuente": "Banco de España, anuncio de subasta de Letras a 6 y 12 meses, diciembre 2026", "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/mercadeuda/subastas/LETRAS6y12meses202612.pdf", "consultado": "2026-12"},
+    {"dato": "Subasta 10-nov-2026: Letras a 3 meses 2,652 % y a 9 meses 2,936 % (tipo medio)", "fuente": "Banco de España, anuncio de subasta de Letras a 3 y 9 meses, diciembre 2026", "url": "https://www.bde.es/f/webbe/INF/MenuHorizontal/entidades-profesionales/operativa_gestiones/subastas/ficheros/LETRAS3y9meses202612.pdf", "consultado": "2026-12"},
+    {"dato": "Tipo medio de nuevos depósitos a plazo de hogares en España: 2,35 % en octubre de 2026 (serie 866012 del Banco de España)", "fuente": "Finanzas Tres Noticias, 9-dic-2026, con datos del Banco de España", "url": "https://finantresnoticias.com/depositos/interes-medio-depositos-espana-235-por-ciento/", "consultado": "2026-12"},
+    {"dato": "Mejores depósitos a 12 meses entre 3,35 % y 3,80 % TAE, de bancos de otros países de la UE con su fondo de garantía nacional", "fuente": "Raisin, actualizado el 9-dic-2026", "url": "https://www.raisin.com/es-es/noticias/mejores-depositos-a-plazo-fijo-diciembre-2026/", "consultado": "2026-12"},
+    {"dato": "Rango de cuentas remuneradas en 2026 (aprox. 2 %-4 % TAE, con topes y promociones)", "fuente": "HelpMyCash, comparador de cuentas remuneradas", "url": "https://www.helpmycash.com/cuentas/cuentas-remuneradas/", "consultado": "2026-12"},
+    {"dato": "FGD: hasta 100.000 € por titular y entidad", "fuente": "Banco de España, Portal del Cliente Bancario", "url": "https://clientebancario.bde.es/pcb/es/blog/cuanto-cubre-el-fgd-.html", "consultado": "2026-12"},
+    {"dato": "Sucursales de bancos de la UE: cubiertas por el fondo de garantía de su país de origen", "fuente": "Banco de España, Portal del Cliente Bancario", "url": "https://clientebancario.bde.es/pcb/es/blog/fondo-garantia-depositos.html", "consultado": "2026-12"},
+    {"dato": "Cuentas con varios titulares se reparten; pago de depósitos en 7 días hábiles", "fuente": "Fondo de Garantía de Depósitos, preguntas frecuentes y pago de importes garantizados", "url": "https://www.fgd.es/en/general-information/whats-deposit-guarantee-fund-fgd/cash-deposits/payment-covered-amounts/", "consultado": "2026-12"},
+    {"dato": "Cuenta de pago básica: comisión máxima de 3 € al mes; gratuita para personas vulnerables", "fuente": "Banco de España, Portal del Cliente Bancario", "url": "https://clientebancario.bde.es/pcb/es/blog/cuenta-de-pago-basica.html", "consultado": "2026-12"},
+    {"dato": "Rendimiento de Letras = valor de amortización menos adquisición; rendimiento del capital mobiliario sin retención", "fuente": "Agencia Tributaria, Manual práctico de Renta", "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024/c05-rendimientos-capital-mobiliario/rendimientos-integrar-base-imponible-ahorro/rendimientos-procedentes-cesion-terceros-capitales-propios/determinacion-rendimiento-integro.html", "consultado": "2026-12"},
+    {"dato": "Escala del ahorro (tramo estatal 9,5 % hasta 6.000 €, igual al autonómico: 19 % en total); traspasos entre fondos sin tributar (art. 94)", "fuente": "BOE, Ley 35/2006 del IRPF, texto consolidado (actualizado 25-nov-2026)", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764", "consultado": "2026-12"},
+    {"dato": "Fondos monetarios: invierten en deuda a corto plazo y no tienen garantía del FGD; su rentabilidad sigue los tipos oficiales", "fuente": "Raisin, guía de fondos monetarios", "url": "https://www.raisin.com/es-es/inversion/fondos-monetarios-que-son-y-ventajas-para-invertir/", "consultado": "2026-12"}
+  ]
+}

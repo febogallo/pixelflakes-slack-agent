@@ -1,0 +1,375 @@
+{
+  "id": "3-1",
+  "modulo": 3,
+  "orden": 1,
+  "titulo": "Fondos indexados y ETF",
+  "idea": "Comprar el mercado entero con costes mínimos suele ganar a casi todos los gestores; aprende a elegir fondo, plataforma y formato en España.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "Si metes diez mil euros en un fondo que cobra un uno y medio por ciento al año, en treinta años puedes dejarte por el camino casi diecisiete mil euros.",
+        "Y lo más incómodo: la gran mayoría de esos fondos caros ni siquiera consigue batir al mercado.",
+        "En esta lección aprendes a comprar el mercado entero, barato, y a hacerlo bien desde España."
+      ],
+      "visual": {
+        "antetitulo": "Módulo 3 · Lección 1",
+        "titular": "Fondos indexados y ETF",
+        "sub": "Comprar el mercado entero, y barato"
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Qué es un índice",
+      "narracion": [
+        "Un índice es una lista de empresas con una regla fija, como la cesta de la compra que se usa para medir los precios.",
+        "El Ibex treinta y cinco recoge las treinta y cinco empresas más negociadas de la bolsa española.",
+        "El ese and pe quinientos sigue a quinientas grandes empresas de Estados Unidos.",
+        "Y el índice mundial de países desarrollados reúne cerca de mil trescientas empresas de veintitrés países.",
+        "Un fondo indexado no elige nada: compra todo el índice, en su proporción, y punto."
+      ],
+      "visual": {
+        "titulo": "Tres índices famosos",
+        "items": [
+          { "texto": "IBEX 35", "detalle": "35 empresas de la bolsa española", "en": 1 },
+          { "texto": "S&P 500", "detalle": "500 grandes empresas de EE. UU.", "en": 2 },
+          { "texto": "MSCI World", "detalle": "≈1.300 empresas de 23 países desarrollados", "tono": "resuelto", "en": 3 }
+        ]
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Activa o pasiva",
+      "narracion": [
+        "¿Y no es mejor que un gestor experto elija las mejores empresas? Los datos dicen que casi nunca.",
+        "Según el informe spiva de cierre de dos mil veinticinco, a diez años, el noventa y siete por ciento de los fondos activos de bolsa europea quedó por detrás de su índice.",
+        "En bolsa global y en bolsa estadounidense, vendidos en euros, la cifra sube al noventa y ocho por ciento.",
+        "Y solo en dos mil veinticinco, el noventa y seis por ciento de los fondos activos de bolsa española perdió contra su índice."
+      ],
+      "visual": {
+        "titulo": "Fondos activos que pierden contra su índice",
+        "unidad": "%",
+        "barras": [
+          { "etiqueta": "Bolsa europea · 10 años", "valor": 97, "tono": "duele", "en": 1 },
+          { "etiqueta": "Bolsa global en € · 10 años", "valor": 98, "tono": "duele", "en": 2 },
+          { "etiqueta": "Bolsa EE. UU. en € · 10 años", "valor": 98, "tono": "duele", "en": 2 },
+          { "etiqueta": "Bolsa España · solo 2025", "valor": 96, "tono": "duele", "en": 3 }
+        ],
+        "nota": "SPIVA Europa, cierre de 2025 (S&P Dow Jones Indices)"
+      }
+    },
+    {
+      "tipo": "curvas",
+      "chip": "Los costes",
+      "narracion": [
+        "La razón principal son los costes, que se cobran cada año pase lo que pase.",
+        "Un fondo indexado global puede costar en torno al cero coma dos por ciento anual; un fondo activo de sucursal puede cobrar un uno y medio.",
+        "Imagina diez mil euros durante treinta años, con una rentabilidad bruta hipotética del seis por ciento anual, que no está garantizada.",
+        "Con el fondo barato acabarías con unos cincuenta y cuatro mil euros; con el caro, con unos treinta y siete mil.",
+        "Casi diecisiete mil euros de diferencia solo por la comisión, y sin ninguna garantía de que el caro lo haga mejor."
+      ],
+      "visual": {
+        "titulo": "10.000 € a 30 años: coste 0,2 % frente a 1,5 %",
+        "ejeX": "años",
+        "unidad": "€",
+        "series": [
+          { "nombre": "Indexado 0,2 %", "tono": "resuelto", "en": 2, "puntos": [[0, 10000], [5, 13256], [10, 17573], [15, 23296], [20, 30883], [25, 40939], [30, 54271]] },
+          { "nombre": "Activo 1,5 %", "tono": "duele", "en": 2, "puntos": [[0, 10000], [5, 12462], [10, 15530], [15, 19353], [20, 24117], [25, 30054], [30, 37453]] }
+        ],
+        "marcas": [
+          { "x": 30, "y": 54271, "texto": "54.271 €", "en": 3 },
+          { "x": 30, "y": 37453, "texto": "37.453 € · −16.818 €", "en": 4 }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Fondo o ETF",
+      "narracion": [
+        "Aquí llega la gran particularidad española: fondo indexado frente a e te efe.",
+        "Un e te efe es un fondo que cotiza en bolsa como una acción, y a menudo es todavía más barato.",
+        "Pero en España los fondos tienen una ventaja fiscal enorme: puedes traspasar tu dinero de un fondo a otro sin pagar impuestos hasta que vendas de verdad.",
+        "Los e te efe, por norma general, no tienen esa ventaja: cambiar de uno a otro es vender, y tributas por la ganancia."
+      ],
+      "visual": {
+        "titulo": "En España, la fiscalidad decide",
+        "a": {
+          "rotulo": "Fondo indexado",
+          "tono": "resuelto",
+          "puntos": [
+            { "texto": "Traspaso sin tributar", "en": 2 },
+            { "texto": "Un precio al día (valor liquidativo)", "en": 1 },
+            { "texto": "Sin comisión de compra en muchas plataformas", "en": 1 }
+          ]
+        },
+        "b": {
+          "rotulo": "ETF",
+          "tono": "duele",
+          "puntos": [
+            { "texto": "Cotiza en tiempo real", "en": 1 },
+            { "texto": "Gastos a veces más bajos", "en": 1 },
+            { "texto": "Cambiar de ETF = vender y tributar", "en": 3 },
+            { "texto": "Comisión del bróker en cada compra", "en": 3 }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Acumular o repartir",
+      "narracion": [
+        "Muchos fondos tienen dos versiones del mismo producto.",
+        "La de acumulación reinvierte los dividendos dentro del fondo, y no pagas nada hasta que vendes.",
+        "La de distribución te ingresa los dividendos en la cuenta, con una retención del diecinueve por ciento, aunque no los necesites.",
+        "Si estás construyendo patrimonio a largo plazo, la versión de acumulación suele ser la más eficiente. Los detalles fiscales los vemos en la lección tres del módulo."
+      ],
+      "visual": {
+        "titulo": "Dos clases del mismo fondo",
+        "items": [
+          { "texto": "Acumulación (Acc)", "detalle": "Reinvierte; tributas solo al vender", "tono": "resuelto", "en": 1 },
+          { "texto": "Distribución (Dist)", "detalle": "Te paga dividendos; retención 19 %", "tono": "duele", "en": 2 }
+        ]
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Dónde se compran",
+      "narracion": [
+        "¿Dónde se contratan? En bancos y plataformas online como MyInvestor, Openbank, Renta cuatro o ING, que venden fondos indexados de gestoras como Vanguard, iShares o Amundi, en algunos casos desde un euro.",
+        "También existen los gestores automatizados, llamados roboadvisors, como Indexa Capital, que te montan y equilibran una cartera de indexados a cambio de una comisión extra; Indexa pide mil euros para empezar.",
+        "Mira la comisión de custodia: según la entidad va de cero a unas pocas décimas al año, y suma.",
+        "Y programa una aportación automática, por ejemplo cien euros cada mes el día después de cobrar: inviertes sin pensarlo ni dudar."
+      ],
+      "visual": {
+        "titulo": "De cero a invertir cada mes",
+        "pasos": [
+          { "texto": "Elige plataforma", "detalle": "Custodia: de 0 % a ≈0,3 % al año", "en": 0 },
+          { "texto": "O un roboadvisor", "detalle": "Cartera hecha; comisión extra", "en": 1 },
+          { "texto": "Compara costes totales", "detalle": "Gastos corrientes + custodia", "tono": "duele", "en": 2 },
+          { "texto": "Aportación automática", "detalle": "Ej.: 100 €/mes tras cobrar", "tono": "resuelto", "en": 3 }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "La ficha",
+      "narracion": [
+        "Antes de comprar, abre la ficha del fondo y mira cuatro cosas.",
+        "El código isin: doce caracteres que identifican ese fondo y esa clase concreta, para no confundirte de producto.",
+        "El documento de datos fundamentales, de unas tres páginas, con el nivel de riesgo y los gastos corrientes.",
+        "La divisa, y si el fondo cubre o no el riesgo de cambio.",
+        "Y la réplica: física si compra las acciones del índice, sintética si lo imita con derivados."
+      ],
+      "visual": {
+        "titulo": "Qué mirar en la ficha",
+        "items": [
+          { "texto": "ISIN", "detalle": "12 caracteres: fondo y clase exactos", "en": 1 },
+          { "texto": "DFI (KID)", "detalle": "Riesgo de 1 a 7 y gastos corrientes", "en": 2 },
+          { "texto": "Divisa", "detalle": "EUR, USD… ¿cubierta o no?", "en": 3 },
+          { "texto": "Réplica", "detalle": "Física o sintética", "en": 4 }
+        ]
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "El riesgo",
+      "narracion": [
+        "Ojo: indexarse es barato, pero no es seguro.",
+        "Entre finales de dos mil siete y marzo de dos mil nueve, el índice mundial de países desarrollados perdió más de la mitad de su valor, y un fondo indexado cae exactamente igual.",
+        "Solo deberías poner en bolsa dinero que no vayas a necesitar en muchos años, y con un fondo de emergencia aparte. Rentabilidad pasada no es rentabilidad garantizada."
+      ],
+      "visual": {
+        "valor": "−56 %",
+        "etiqueta": "Caída máxima del MSCI World en 2007-2009",
+        "nota": "En dólares. Un indexado cae lo mismo que su índice",
+        "tono": "duele",
+        "en": 1
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Vale / no vale",
+      "narracion": [
+        "Piensa en Laura, enfermera en Carabanchel, que aporta doscientos euros al mes: con un indexado en lugar de un fondo de sucursal caro podría acabar, en veinticinco años, con unos veinticuatro mil euros más.",
+        "Vale la pena un fondo indexado global de bajo coste, aportar cada mes en automático y traspasar en lugar de vender.",
+        "No vale la pena pagar comisiones altas sin motivo, comprar y vender por las noticias, ni usar un e te efe si vas a cambiar de producto a menudo."
+      ],
+      "visual": {
+        "titulo": "Qué vale la pena",
+        "a": {
+          "rotulo": "Sí",
+          "tono": "resuelto",
+          "puntos": [
+            { "texto": "Indexado global de bajo coste", "en": 1 },
+            { "texto": "Aportación automática mensual", "en": 1 },
+            { "texto": "Traspasar en vez de vender", "en": 1 }
+          ]
+        },
+        "b": {
+          "rotulo": "No",
+          "tono": "duele",
+          "puntos": [
+            { "texto": "Comisiones del 1,5 % sin motivo", "en": 2 },
+            { "texto": "Comprar y vender por noticias", "en": 2 },
+            { "texto": "ETF si vas a cambiar a menudo", "en": 2 }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Quédate con esta idea, que popularizó John Bogle, el fundador de Vanguard: no busques la aguja, compra el pajar entero, y que sea barato."
+      ],
+      "visual": {
+        "texto": "No busques la aguja: compra el pajar entero, y barato.",
+        "firma": "Idea de John Bogle"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Tu tarea",
+      "narracion": [
+        "Tres principios: el coste es lo único que controlas seguro; en España, el fondo indexado te permite traspasar sin tributar; y la bolsa puede caer a la mitad.",
+        "Tu tarea de hoy: busca la ficha de un fondo indexado global, apunta su código isin, sus gastos corrientes y su réplica, y compáralo con un fondo que te hayan ofrecido en tu banco.",
+        "En la siguiente lección montamos con esto una cartera completa."
+      ],
+      "visual": {
+        "principios": [
+          { "texto": "El coste es lo único que controlas seguro", "en": 0 },
+          { "texto": "Fondo indexado: traspaso sin tributar", "en": 0 },
+          { "texto": "La bolsa puede caer a la mitad", "en": 0 }
+        ],
+        "tarea": "Compara un indexado global con el fondo que te ofrece tu banco: ISIN, gastos corrientes y réplica."
+      }
+    }
+  ],
+  "principios": [
+    "El coste es lo único que controlas seguro: cada décima cuenta durante décadas.",
+    "En España, el fondo indexado permite traspasar sin tributar; el ETF, en general, no.",
+    "Un indexado de bolsa cae lo mismo que el mercado: invierte solo dinero a largo plazo."
+  ],
+  "tarea": {
+    "titulo": "Compara tu fondo con un indexado",
+    "pasos": [
+      "Busca en la web de tu banco el fondo de bolsa que te ofrecieron (o el que tienes) y abre su documento de datos fundamentales.",
+      "Busca la ficha de un fondo indexado global (por ejemplo, uno que replique el MSCI World) en una plataforma o en la web de la gestora.",
+      "Apunta de ambos: ISIN, gastos corrientes, comisión de custodia de la plataforma, divisa, réplica y si es de acumulación o distribución.",
+      "Calcula cuánto pagarías al año en costes por cada 10.000 € invertidos en cada uno."
+    ],
+    "hecho_cuando": "Tienes una tabla con los dos fondos, sus seis datos y el coste anual en euros por cada 10.000 € de cada uno."
+  },
+  "caso_madrid": {
+    "titulo": "Laura, Carabanchel: 200 € al mes durante 25 años",
+    "texto": "Laura tiene 34 años, es enfermera y vive de alquiler en Carabanchel. Ya tiene su fondo de emergencia y puede invertir 200 € al mes. En su sucursal le ofrecen un fondo de bolsa global de gestión activa con unos gastos del 1,6 % anual. En una plataforma online encuentra un fondo indexado al MSCI World con un 0,18 % de gastos corrientes y sin custodia. Para comparar, supone una rentabilidad bruta hipotética del 6 % anual, que no está garantizada, durante 25 años. Habrá aportado 60.000 €. Con un coste del 0,2 %, el resultado sería de unos 131.400 €; con un 1,6 %, unos 107.600 €. La diferencia, unos 23.800 €, se debe solo a los costes. Laura elige la versión de acumulación, programa la aportación el día 2 de cada mes y sabe que en un mal año su cartera puede caer un 40 % o más.",
+    "numeros": [
+      { "etiqueta": "Aportado en 25 años", "valor": "60.000 €" },
+      { "etiqueta": "Final con coste 0,2 %", "valor": "≈131.400 €" },
+      { "etiqueta": "Final con coste 1,6 %", "valor": "≈107.600 €" },
+      { "etiqueta": "Diferencia por costes", "valor": "≈23.800 €" }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Tienes 20.000 € en un fondo indexado español o registrado en la CNMV, con 5.000 € de ganancia, y quieres pasarte a otro fondo indexado. Si haces un traspaso, ¿cuánto pagas hoy a Hacienda?",
+      "opciones": ["950 € (19 % de 5.000 €)", "3.800 € (19 % de 20.000 €)", "0 €: el traspaso difiere la tributación hasta que vendas", "1.050 € (21 % de 5.000 €)"],
+      "correcta": 2,
+      "explicacion": "Entre fondos (no cotizados) el traspaso no tributa ni lleva retención: el nuevo fondo hereda el valor y la fecha de compra del antiguo. Pagarás cuando reembolses de verdad. Los 950 € serían el impuesto de una venta; aplicar el 19 % a los 20.000 € es un error porque solo se tributa por la ganancia."
+    },
+    {
+      "pregunta": "Tienes 30.000 € invertidos. El fondo A cobra 0,2 % anual y el fondo B, 1,5 %. ¿Cuánto pagas de más al año con B, aproximadamente?",
+      "opciones": ["390 €", "450 €", "60 €", "1.300 €"],
+      "correcta": 0,
+      "explicacion": "La diferencia es 1,3 puntos: 1,3 % de 30.000 € = 390 € al año, y además ese dinero deja de crecer. 450 € es solo el coste de B; 60 € es solo el de A; 1.300 € confunde puntos con euros."
+    },
+    {
+      "pregunta": "Vendes un ETF con 3.000 € de ganancia para comprar otro ETF distinto. ¿Qué retención o impuesto aproximado te aplica, si no tienes otras rentas del ahorro?",
+      "opciones": ["0 €, porque reinviertes todo", "300 €", "630 € (21 %)", "570 € (19 % de 3.000 €)"],
+      "correcta": 3,
+      "explicacion": "Los ETF, en general, no pueden acogerse al régimen de traspasos: cambiar de uno a otro es una venta y la ganancia tributa en la base del ahorro. Los primeros 6.000 € tributan al 19 %: 3.000 × 0,19 = 570 €. Reinvertir no evita el impuesto; el 21 % solo se aplica por encima de 6.000 €."
+    },
+    {
+      "pregunta": "Según el informe SPIVA Europa de cierre de 2025, de cada 100 fondos activos de bolsa europea, ¿cuántos batieron a su índice a 10 años, aproximadamente?",
+      "opciones": ["Unos 50", "Unos 3", "Unos 30", "Unos 15"],
+      "correcta": 1,
+      "explicacion": "El 97 % quedó por detrás de su índice, así que solo unos 3 de cada 100 lo batieron. Que haya alguno no ayuda: es muy difícil saber de antemano cuál será."
+    },
+    {
+      "pregunta": "En la web de un banco ves dos fondos con el mismo nombre comercial. ¿Qué dato te asegura cuál es la clase exacta que vas a comprar?",
+      "opciones": ["El nombre de la gestora", "La rentabilidad del último año", "El código ISIN", "La divisa"],
+      "correcta": 2,
+      "explicacion": "El ISIN identifica el fondo y la clase concreta (acumulación o distribución, divisa, comisiones). El nombre o la gestora se repiten entre clases, y la rentabilidad pasada no identifica nada."
+    },
+    {
+      "pregunta": "Tu fondo de distribución te paga 400 € de dividendos este año. ¿Cuánto te retienen en el momento del cobro?",
+      "opciones": ["0 €", "76 €", "84 €", "120 €"],
+      "correcta": 1,
+      "explicacion": "Los dividendos de un fondo de reparto son rendimientos del capital mobiliario con retención del 19 %: 400 × 0,19 = 76 €. En un fondo de acumulación no habría pagado nada hasta vender. 84 € aplicaría un 21 % que no es la retención."
+    }
+  ],
+  "ficha": {
+    "titular": "Compra el mercado entero, y barato",
+    "dato_gigante": { "valor": "97 %", "etiqueta": "fondos activos de bolsa europea que pierden contra su índice a 10 años (SPIVA, cierre 2025)" },
+    "bloques": [
+      {
+        "titulo": "Qué es",
+        "puntos": [
+          "Índice: lista de empresas con regla fija (IBEX 35, S&P 500, MSCI World)",
+          "Fondo indexado: replica el índice, sin elegir valores",
+          "ETF: fondo que cotiza en bolsa como una acción"
+        ]
+      },
+      {
+        "titulo": "Costes",
+        "puntos": [
+          "Gastos corrientes de un indexado global: ≈0,2 % anual",
+          "Custodia de la plataforma: de 0 % a ≈0,3 %",
+          "10.000 € a 30 años: 0,2 % → 54.271 €; 1,5 % → 37.453 € (6 % bruto hipotético)"
+        ]
+      },
+      {
+        "titulo": "En la ficha",
+        "puntos": ["ISIN", "DFI: riesgo y gastos", "Divisa y cobertura", "Réplica física o sintética", "Acumulación o distribución"]
+      }
+    ],
+    "vale_la_pena": [
+      "Indexado global de bajo coste en clase de acumulación",
+      "Aportación automática mensual",
+      "Traspasar entre fondos en vez de vender"
+    ],
+    "no_vale_la_pena": [
+      "Fondos activos caros sin un motivo claro",
+      "ETF si vas a cambiar de producto a menudo (cada cambio tributa)",
+      "Comprar y vender según las noticias"
+    ],
+    "ojo": [
+      "El MSCI World cayó un 56 % en 2007-2009: un indexado cae igual",
+      "Rentabilidad histórica no es rentabilidad garantizada",
+      "Comisiones y mínimos cambian: compruébalos en la web de cada entidad"
+    ]
+  },
+  "glosario": [
+    { "termino": "Índice bursátil", "definicion": "Lista de empresas elegidas con una regla fija que mide cómo evoluciona un mercado; por ejemplo, el IBEX 35 o el MSCI World." },
+    { "termino": "Fondo indexado", "definicion": "Fondo de gestión pasiva que compra los mismos valores que un índice y en la misma proporción, con costes bajos." },
+    { "termino": "ETF", "definicion": "Fondo cotizado: replica un índice y se compra y vende en bolsa como una acción, a través de un bróker." },
+    { "termino": "Gastos corrientes", "definicion": "Porcentaje anual que el fondo descuenta de su valor por gestión, depósito y otros costes. También llamado TER." },
+    { "termino": "Traspaso", "definicion": "Mover el dinero de un fondo a otro sin que pase por tu cuenta; en España no tributa hasta la venta final." },
+    { "termino": "ISIN", "definicion": "Código de 12 caracteres que identifica un valor o una clase concreta de un fondo." },
+    { "termino": "DFI", "definicion": "Documento de datos fundamentales: resumen obligatorio de unas tres páginas con riesgo, costes y escenarios del producto." },
+    { "termino": "Réplica sintética", "definicion": "Forma de seguir un índice mediante derivados en lugar de comprar directamente sus acciones." }
+  ],
+  "fuentes": [
+    { "dato": "97 % de fondos activos de bolsa europea, 98 % de bolsa global y 98 % de bolsa EE. UU. (en euros) por detrás de su índice a 10 años", "fuente": "S&P Dow Jones Indices, SPIVA Europe Year-End 2025 (cifras por categoría vía resumen de Rika Tillsammans)", "url": "https://www.spglobal.com/spdji/en/spiva/article/spiva-europe-year-end-2025/", "consultado": "2026-12" },
+    { "dato": "Desglose por categoría del SPIVA Europa cierre 2025 (1, 3, 5 y 10 años)", "fuente": "Rika Tillsammans, resumen de SPIVA Europe 2025", "url": "https://rikatillsammans.se/studier/spiva-europe-2025/", "consultado": "2026-12" },
+    { "dato": "96 % de los fondos activos de bolsa española por debajo del S&P Spain BMI en 2025", "fuente": "OCU, ¿Gestión pasiva o activa? (mayo 2026)", "url": "https://www.ocu.org/inversiones/invertir/fondos/articulos/2026/05/gestion-activa-vs-pasiva-fondos", "consultado": "2026-12" },
+    { "dato": "MSCI World: grandes y medianas empresas de 23 países desarrollados; ≈1.280 componentes en agosto de 2026", "fuente": "MSCI, ficha del índice MSCI World", "url": "https://www.msci.com/indexes/index/990100", "consultado": "2026-12" },
+    { "dato": "Traspasos entre fondos sin tributar ni retención; no aplica a fondos cotizados (ETF); retención del 19 % en dividendos de fondos de reparto", "fuente": "CNMV, Guía Fiscalidad de los fondos de inversión en el IRPF (enero 2026)", "url": "https://internet.cnmv.es/DocPortal/Publicaciones/Guias/GuiaFiscalidadFondosInversion2026.pdf", "consultado": "2026-12" },
+    { "dato": "Plataformas con fondos indexados (MyInvestor, Openbank, Renta 4, ING…), mínimos desde 1 € y comisiones de custodia de 0 % a 0,3 %", "fuente": "Finect, Mejores plataformas para invertir en fondos indexados (act. 1-12-2026)", "url": "https://www.finect.com/usuario/avillanuevae/articulos/mejores-plataformas-invertir-fondos-indexados", "consultado": "2026-12" },
+    { "dato": "MyInvestor: sin comisiones de custodia, compraventa ni traspaso en fondos indexados", "fuente": "MyInvestor, preguntas frecuentes de inversión", "url": "https://myinvestor.es/ayuda/preguntas-frecuentes/inversion/", "consultado": "2026-12" },
+    { "dato": "Indexa Capital: mínimo inicial de 1.000 € para nuevos clientes en carteras de fondos (junio 2026)", "fuente": "Funds Society", "url": "https://www.fundssociety.com/es/noticias/negocio/indexa-capital-baja-a-1000-euros-la-inversion-inicial-minima/", "consultado": "2026-12" },
+    { "dato": "Ejemplo de gastos corrientes de un indexado global: Vanguard Global Stock Index EUR Acc, 0,18 %", "fuente": "Finect, ficha IE00B03HD191", "url": "https://www.finect.com/fondos-inversion/IE00B03HD191-Vanguard_global_stock_index_fund", "consultado": "2026-12" },
+    { "dato": "Caída máxima del MSCI World del 56 % en la crisis financiera (hasta marzo de 2009)", "fuente": "MSCI, A Historical Look at Market Downturns", "url": "https://www.msci.com/research-and-insights/blog-post/a-historical-look-at-market-downturns-to-inform-scenario-analysis", "consultado": "2026-12" }
+  ]
+}

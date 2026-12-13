@@ -1,0 +1,661 @@
+{
+  "id": "1-3",
+  "modulo": 1,
+  "orden": 3,
+  "titulo": "Riesgo, rentabilidad y diversificación",
+  "idea": "Distingue el riesgo que se aguanta del que se evita y decide cuánto riesgo te corresponde según tu horizonte y tu estómago.",
+  "escenas": [
+    {
+      "tipo": "portada",
+      "chip": "Gancho",
+      "narracion": [
+        "El siete de junio de dos mil diecisiete, un banco español de los grandes se vendió por un euro.",
+        "Quien tenía sus ahorros en acciones de ese banco perdió toda la inversión.",
+        "Hoy hablamos de riesgo: qué es, cuánto puedes aguantar y cuál es el que no tiene excusa."
+      ],
+      "visual": {
+        "antetitulo": "MÓDULO 1 · FUNDAMENTOS",
+        "titular": "RIESGO, RENTABILIDAD Y DIVERSIFICACIÓN",
+        "sub": "Lo que se aguanta y lo que se evita"
+      }
+    },
+    {
+      "tipo": "linea_tiempo",
+      "chip": "Banco Popular",
+      "narracion": [
+        "Era el Banco Popular. El Banco Central Europeo declaró que no podía seguir funcionando por sí solo.",
+        "Al día siguiente, la Junta Única de Resolución, el organismo europeo que gestiona las quiebras de bancos, transfirió todas sus acciones al Banco Santander por un euro.",
+        "Los accionistas perdieron lo invertido. Es el ejemplo español más claro de lo que cuesta meter todo en una sola empresa."
+      ],
+      "visual": {
+        "titulo": "Banco Popular, junio de 2017",
+        "hitos": [
+          {
+            "fecha": "6 JUN 2017",
+            "texto": "El BCE lo declara inviable",
+            "tono": "duele",
+            "en": 0
+          },
+          {
+            "fecha": "7 JUN 2017",
+            "texto": "La Junta Única de Resolución lo traspasa al Santander",
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "fecha": "PRECIO",
+            "texto": "1 € por todas las acciones",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "fecha": "RESULTADO",
+            "texto": "Los accionistas pierden su inversión",
+            "tono": "duele",
+            "en": 2
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Dos riesgos",
+      "narracion": [
+        "Primero, qué es el riesgo. La gente mezcla dos cosas muy distintas.",
+        "Volatilidad es cuánto sube y baja el precio por el camino. Incomoda, pero si el negocio sigue vivo y tú no vendes, el precio puede recuperarse.",
+        "Pérdida permanente es cuando el dinero no vuelve: la empresa quiebra, o tú vendes en el suelo, o pagaste un precio disparatado.",
+        "La primera se aguanta. La segunda se evita."
+      ],
+      "visual": {
+        "titulo": "Dos formas de perder",
+        "a": {
+          "rotulo": "VOLATILIDAD",
+          "tono": "neutro",
+          "puntos": [
+            {
+              "texto": "El precio sube y baja",
+              "en": 1
+            },
+            {
+              "texto": "Puede recuperarse",
+              "en": 1
+            },
+            {
+              "texto": "Se aguanta con horizonte",
+              "en": 3
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "PÉRDIDA PERMANENTE",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "La empresa quiebra",
+              "en": 2
+            },
+            {
+              "texto": "Vendes en el mínimo",
+              "en": 2
+            },
+            {
+              "texto": "Se evita diversificando",
+              "en": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "chip": "Triángulo",
+      "narracion": [
+        "Ahora, tres palancas que siempre van juntas: rentabilidad, riesgo y liquidez.",
+        "Si alguien te ofrece más rentabilidad esperada, te está pidiendo más riesgo, más tiempo bloqueado, o las dos cosas. Si te promete mucha y sin riesgo, desconfía.",
+        "Liquidez es lo rápido que puedes convertir algo en dinero sin perder valor. Una cuenta tiene mucha; un piso, poca.",
+        "Y el horizonte decide cuánto riesgo puedes permitirte: el dinero que necesitas dentro de uno o dos años no debería estar en bolsa; el de dentro de veinte puede aguantar sus vaivenes."
+      ],
+      "visual": {
+        "titulo": "Cuatro piezas, una decisión",
+        "items": [
+          {
+            "texto": "Rentabilidad",
+            "detalle": "Lo que esperas ganar",
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "texto": "Riesgo",
+            "detalle": "Lo que puedes perder o aguantar",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "texto": "Liquidez",
+            "detalle": "Lo que tardas en sacarlo",
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "texto": "Horizonte",
+            "detalle": "Cuándo lo vas a necesitar",
+            "tono": "resuelto",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "mapa_riesgo",
+      "chip": "Mapa de activos",
+      "narracion": [
+        "Este mapa es orientativo: ordena los activos por riesgo y rentabilidad esperada, no por lo que va a pasar.",
+        "En la esquina tranquila, cuentas y depósitos, con poca rentabilidad. Más arriba, Letras del Tesoro, bonos y fondos mixtos.",
+        "La bolsa mundial diversificada ofrece más rentabilidad esperada, con caídas fuertes por el camino. Una acción suelta tiene más riesgo para una rentabilidad esperada parecida.",
+        "Y en la punta están las criptomonedas, donde nadie sabe bien qué rentabilidad esperar."
+      ],
+      "visual": {
+        "titulo": "Orientativo, no una previsión",
+        "ejeX": "Riesgo",
+        "ejeY": "Rentabilidad esperada",
+        "puntos": [
+          {
+            "etiqueta": "Cuenta",
+            "x": 0.5,
+            "y": 0.7,
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "etiqueta": "Letras y bonos",
+            "x": 2.3,
+            "y": 2.4,
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "etiqueta": "Fondo mixto",
+            "x": 4,
+            "y": 4.2,
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "etiqueta": "Bolsa mundial",
+            "x": 6,
+            "y": 6.5,
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "etiqueta": "Acción suelta",
+            "x": 8.2,
+            "y": 6.5,
+            "tono": "duele",
+            "en": 2
+          },
+          {
+            "etiqueta": "Cripto",
+            "x": 9.6,
+            "y": 6,
+            "tono": "duele",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "comparativa",
+      "chip": "Diversificar",
+      "narracion": [
+        "Diversificar es no poner todos los huevos en la misma cesta. Suena a refrán, pero es de las pocas ventajas casi gratis que ofrece la inversión.",
+        "Una sola empresa puede quebrar, como Popular. Miles de empresas de decenas de países no quiebran a la vez.",
+        "Cuidado con la tuya: si trabajas en una empresa, tu sueldo ya depende de ella. Si además tu ahorro está en sus acciones, una mala racha te quita las dos cosas a la vez.",
+        "Un fondo indexado global reparte tu dinero entre miles de empresas. Lo vemos en la lección de fondos indexados."
+      ],
+      "visual": {
+        "titulo": "Una cesta o muchas",
+        "a": {
+          "rotulo": "UNA EMPRESA",
+          "tono": "duele",
+          "puntos": [
+            {
+              "texto": "Si quiebra, pierdes todo",
+              "en": 1
+            },
+            {
+              "texto": "Sueldo y ahorro, mismo riesgo",
+              "en": 2
+            },
+            {
+              "texto": "Caso: Banco Popular 2017",
+              "en": 1
+            }
+          ]
+        },
+        "b": {
+          "rotulo": "MILES DE EMPRESAS",
+          "tono": "resuelto",
+          "puntos": [
+            {
+              "texto": "Una quiebra apenas se nota",
+              "en": 1
+            },
+            {
+              "texto": "Decenas de países y sectores",
+              "en": 1
+            },
+            {
+              "texto": "Se compra con un fondo",
+              "en": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Cuánto cae",
+      "narracion": [
+        "¿Cuánto pueden caer las bolsas? Mucho más de lo que imaginas cuando todo va bien.",
+        "El índice estadounidense Standard and Poor's quinientos cayó casi un cincuenta por ciento entre dos mil y dos mil dos, y cerca del cincuenta y siete entre dos mil siete y dos mil nueve.",
+        "En dos mil veinte perdió treinta y cuatro por ciento en poco más de un mes.",
+        "El Ibex treinta y cinco español, entre dos mil siete y julio de dos mil doce, perdió más del sesenta por ciento.",
+        "Son caídas de máximo a mínimo, y no avisan."
+      ],
+      "visual": {
+        "titulo": "Caída máxima desde el pico",
+        "unidad": "%",
+        "barras": [
+          {
+            "etiqueta": "S&P 500 · 2000-02",
+            "valor": 49,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "S&P 500 · 2007-09",
+            "valor": 57,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "S&P 500 · 2020",
+            "valor": 34,
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "etiqueta": "Ibex 35 · 2007-12",
+            "valor": 63,
+            "tono": "duele",
+            "en": 3
+          }
+        ],
+        "nota": "Índices de precio, sin dividendos. Cifras redondeadas"
+      }
+    },
+    {
+      "tipo": "barras",
+      "chip": "Cuánto tardó",
+      "narracion": [
+        "¿Y cuánto se tardó en recuperar? Medido desde el máximo anterior hasta volver a él.",
+        "Tras el máximo del año dos mil, el Standard and Poor's quinientos tardó más de siete años. Tras el de dos mil siete, unos cinco años y medio. Tras la pandemia, unos seis meses.",
+        "El Ibex treinta y cinco tardó casi dieciocho años, hasta octubre de dos mil veinticinco, sin contar dividendos. Con ellos reinvertidos, algo menos de diez.",
+        "Esta es la factura del riesgo: aguantar la espera."
+      ],
+      "visual": {
+        "titulo": "Años hasta recuperar el máximo",
+        "unidad": "años",
+        "barras": [
+          {
+            "etiqueta": "S&P 500 · 2000",
+            "valor": 7.2,
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "etiqueta": "S&P 500 · 2007",
+            "valor": 5.4,
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "etiqueta": "S&P 500 · 2020",
+            "valor": 0.5,
+            "tono": "resuelto",
+            "en": 1
+          },
+          {
+            "etiqueta": "Ibex 35 · 2007",
+            "valor": 18,
+            "tono": "duele",
+            "en": 2
+          }
+        ],
+        "nota": "Sin dividendos. Pasado no garantiza futuro"
+      }
+    },
+    {
+      "tipo": "cifra",
+      "chip": "La trampa",
+      "narracion": [
+        "Hay una trampa matemática. Si pierdes el cincuenta por ciento, no necesitas ganar cincuenta para volver: necesitas ganar cien.",
+        "Veinte mil euros que caen a diez mil tienen que duplicarse. Si la caída es de treinta y cuatro, como en dos mil veinte, hace falta ganar algo más del cincuenta y uno.",
+        "Por eso proteger lo que no puedes perder importa tanto como ganar."
+      ],
+      "visual": {
+        "valor": "+100 %",
+        "etiqueta": "Para recuperar una caída del 50 %",
+        "nota": "Caída del 34 % → hace falta +51,5 %",
+        "tono": "duele",
+        "en": 0
+      }
+    },
+    {
+      "tipo": "flujo",
+      "chip": "Tu tolerancia",
+      "narracion": [
+        "Tu tolerancia real al riesgo no es la que dices en calma, sino la que tienes con el saldo en rojo.",
+        "Imagina veinte mil euros invertidos que, en tres meses, valen trece mil doscientos.",
+        "Pregúntate qué harías: ¿dormirías?, ¿venderías?, ¿comprarías más? Quien vende en pánico convierte la volatilidad en pérdida permanente.",
+        "Si la respuesta te incomoda, la solución no es adivinar el mercado, sino reducir la parte en bolsa hasta una cifra con la que sí aguantes."
+      ],
+      "visual": {
+        "titulo": "Test de tolerancia",
+        "pasos": [
+          {
+            "texto": "Inviertes 20.000 €",
+            "tono": "neutro",
+            "en": 1
+          },
+          {
+            "texto": "Caen a 13.200 €",
+            "detalle": "−34 %",
+            "tono": "duele",
+            "en": 1
+          },
+          {
+            "texto": "¿Vendes, aguantas o compras?",
+            "tono": "neutro",
+            "en": 2
+          },
+          {
+            "texto": "Ajusta la mezcla a lo que aguantas",
+            "tono": "resuelto",
+            "en": 3
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pildora",
+      "chip": "Para recordar",
+      "narracion": [
+        "Si te quedas con una sola idea: sin riesgo no hay rentabilidad, pero el riesgo concentrado en una sola cesta no te lo pagan."
+      ],
+      "visual": {
+        "texto": "Sin riesgo no hay rentabilidad, pero el riesgo concentrado no te lo pagan.",
+        "firma": "Riesgo y diversificación"
+      }
+    },
+    {
+      "tipo": "cierre",
+      "chip": "Tu tarea",
+      "narracion": [
+        "Tres principios para llevarte.",
+        "Uno: la volatilidad se aguanta, la pérdida permanente se evita.",
+        "Dos: el dinero que necesitas pronto no va a la bolsa.",
+        "Tres: no pongas todos los huevos en la misma cesta, ni en la empresa donde trabajas.",
+        "Tu tarea: calcula qué porcentaje de tu patrimonio está en un solo sitio y qué harías si esa parte cayera un treinta y cuatro por ciento."
+      ],
+      "visual": {
+        "principios": [
+          {
+            "texto": "La volatilidad se aguanta, la pérdida no",
+            "en": 1
+          },
+          {
+            "texto": "Lo que necesitas pronto, fuera de bolsa",
+            "en": 2
+          },
+          {
+            "texto": "Nunca todo en una sola cesta",
+            "en": 3
+          }
+        ],
+        "tarea": "Mide tu concentración y simula una caída del 34 %"
+      }
+    }
+  ],
+  "principios": [
+    "La volatilidad se aguanta; la pérdida permanente se evita.",
+    "El dinero que necesitas pronto no va a la bolsa.",
+    "No pongas todos los huevos en la misma cesta, ni en la empresa donde trabajas."
+  ],
+  "tarea": {
+    "titulo": "Tu mapa de concentración y tolerancia",
+    "pasos": [
+      "Lista todo tu patrimonio financiero (cuentas, fondos, acciones, planes) con su importe.",
+      "Calcula qué porcentaje está en un solo banco, una sola empresa o un solo activo.",
+      "Multiplica la parte arriesgada por 0,66 para simular una caída del 34 % y anota cuánto perderías.",
+      "Escribe en una frase qué harías en ese caso: vender, aguantar o comprar más."
+    ],
+    "hecho_cuando": "Tienes una tabla con porcentajes por activo, la simulación de la caída y tu respuesta por escrito."
+  },
+  "caso_madrid": {
+    "titulo": "Javier y las acciones de su empresa",
+    "texto": "Javier, de treinta y ocho años, trabaja en una empresa cotizada de Madrid. Con los años ha ido comprando acciones de su empleadora y hoy suman treinta mil euros de sus cuarenta mil de patrimonio financiero: el setenta y cinco por ciento en una sola compañía, la misma que le paga el sueldo. Si el negocio fuera mal, perdería a la vez ingresos y ahorros. Una caída del treinta y cuatro por ciento, como la de la bolsa en dos mil veinte, convertiría esas acciones en diecinueve mil ochocientos euros: diez mil doscientos menos. Si la empresa quebrara, como le pasó a Banco Popular en dos mil diecisiete, perdería los treinta mil. Javier decide fijarse un tope del diez por ciento en cualquier empresa, repartir el resto entre un fondo indexado global y su colchón, y revisar el reparto una vez al año. Es un caso ilustrativo, no un consejo personalizado.",
+    "numeros": [
+      {
+        "etiqueta": "Patrimonio financiero",
+        "valor": "40.000 €"
+      },
+      {
+        "etiqueta": "En acciones de su empresa",
+        "valor": "30.000 € (75 %)"
+      },
+      {
+        "etiqueta": "Valor tras caída del 34 %",
+        "valor": "19.800 €"
+      },
+      {
+        "etiqueta": "Tope por empresa que se fija",
+        "valor": "10 %"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "pregunta": "Tu cartera de 20.000 € cae un 34 %, como la bolsa estadounidense en 2020. ¿Cuánto vale ahora?",
+      "opciones": [
+        "13.200 €",
+        "6.800 €",
+        "14.000 €",
+        "16.600 €"
+      ],
+      "correcta": 0,
+      "explicacion": "20.000 x (1 − 0,34) = 13.200 €. 6.800 € es lo que has perdido, no lo que te queda; 14.000 € y 16.600 € salen de aplicar mal el porcentaje."
+    },
+    {
+      "pregunta": "Una cartera pierde el 50 %. ¿Qué ganancia necesita después para volver a su valor inicial?",
+      "opciones": [
+        "+50 %",
+        "+75 %",
+        "+25 %",
+        "+100 %"
+      ],
+      "correcta": 3,
+      "explicacion": "Si 20.000 € caen a 10.000 €, hay que duplicar: +100 %. El error habitual es pensar que cae y sube lo mismo en porcentaje. Las pérdidas pesan más que las ganancias del mismo tamaño."
+    },
+    {
+      "pregunta": "Necesitas 30.000 € para la entrada de un piso dentro de 2 años. ¿Dónde tiene más sentido que estén?",
+      "opciones": [
+        "En un fondo de bolsa mundial, que históricamente sube",
+        "En acciones de una sola empresa que conoces bien",
+        "En cuenta, depósito o Letras del Tesoro, con poco riesgo",
+        "En criptomonedas, por si se disparan"
+      ],
+      "correcta": 2,
+      "explicacion": "Con horizonte de 2 años no hay tiempo para recuperarse de una caída: dos de los ejemplos de la lección tardaron más de 5 años. Histórico no es garantizado, y una sola empresa o una cripto añaden aún más riesgo."
+    },
+    {
+      "pregunta": "Tienes 40.000 € ahorrados y 30.000 € están en acciones de la empresa donde trabajas. ¿Cuál es el principal problema?",
+      "opciones": [
+        "Las acciones pagan pocos dividendos",
+        "Es el 75 % en un solo sitio, y esa empresa también te paga el sueldo",
+        "Pagas demasiados impuestos",
+        "No hay ningún problema si la empresa es grande"
+      ],
+      "correcta": 1,
+      "explicacion": "El riesgo es la concentración: un mal momento de la empresa te quita sueldo y ahorros a la vez. Que sea grande no protege, como mostró Banco Popular en 2017."
+    },
+    {
+      "pregunta": "Tu fondo de bolsa global baja un 25 % en tres meses y entras en pánico. ¿Qué convierte esa volatilidad en pérdida permanente?",
+      "opciones": [
+        "Mantener el fondo",
+        "Vender en ese mínimo para no perder más",
+        "Seguir aportando cada mes",
+        "Esperar a que se recupere"
+      ],
+      "correcta": 1,
+      "explicacion": "La caída solo se hace permanente si vendes en el mínimo. Mantener, seguir aportando o esperar son decisiones que dejan abierta la recuperación, aunque no garantizan que llegue ni cuándo."
+    },
+    {
+      "pregunta": "El Ibex 35 tardó casi 18 años en recuperar su máximo de 2007, sin contar dividendos. ¿Qué enseñanza es correcta?",
+      "opciones": [
+        "La bolsa española no merece la pena nunca",
+        "Los dividendos reinvertidos acortaron mucho la recuperación, y un solo índice nacional también puede decepcionar durante años",
+        "Basta esperar 18 años y siempre se recupera",
+        "Las caídas del Ibex no afectan a quien diversifica por el mundo"
+      ],
+      "correcta": 1,
+      "explicacion": "Con dividendos reinvertidos, el plazo fue algo menor de diez años, y concentrar en un solo país es otra forma de concentración. Nada garantiza que se recupere, y diversificar mundialmente reduce, pero no elimina, las caídas."
+    }
+  ],
+  "ficha": {
+    "titular": "Riesgo, rentabilidad y diversificación",
+    "dato_gigante": {
+      "valor": "+100 %",
+      "etiqueta": "Lo que necesitas ganar para recuperar una caída del 50 %"
+    },
+    "bloques": [
+      {
+        "titulo": "Caídas máximas (índices de precio)",
+        "puntos": [
+          "S&P 500 2000-02: casi −49 %",
+          "S&P 500 2007-09: cerca de −57 %",
+          "S&P 500 2020: −34 % en poco más de un mes",
+          "Ibex 35 2007-12: más de −60 %"
+        ]
+      },
+      {
+        "titulo": "Años hasta recuperar el máximo",
+        "puntos": [
+          "S&P 500 tras 2000: más de 7",
+          "S&P 500 tras 2007: unos 5,5",
+          "S&P 500 tras 2020: unos 6 meses",
+          "Ibex 35 tras 2007: casi 18 (sin dividendos)"
+        ]
+      },
+      {
+        "titulo": "Cuatro piezas",
+        "puntos": [
+          "Rentabilidad esperada",
+          "Riesgo",
+          "Liquidez",
+          "Horizonte temporal"
+        ]
+      }
+    ],
+    "vale_la_pena": [
+      "Distinguir volatilidad de pérdida permanente",
+      "Repartir el dinero entre miles de empresas con un fondo",
+      "Ajustar la bolsa a tu horizonte y a lo que aguantas de verdad"
+    ],
+    "no_vale_la_pena": [
+      "Concentrar ahorros en las acciones de tu empresa",
+      "Meter en bolsa dinero que necesitas en 1 o 2 años",
+      "Vender en pánico en el mínimo"
+    ],
+    "ojo": [
+      "Lo pasado no garantiza lo futuro",
+      "Las caídas citadas son de índices de precio, sin dividendos",
+      "Esto es educación financiera, no asesoramiento personalizado"
+    ]
+  },
+  "glosario": [
+    {
+      "termino": "Volatilidad",
+      "definicion": "Cuánto sube y baja el precio de un activo en el tiempo. Es incomodidad, no pérdida segura."
+    },
+    {
+      "termino": "Pérdida permanente",
+      "definicion": "Pérdida de capital que no se recupera: quiebra de la empresa, venta en el mínimo o precio de compra desproporcionado."
+    },
+    {
+      "termino": "Liquidez",
+      "definicion": "Facilidad para convertir un activo en dinero rápido y sin perder valor."
+    },
+    {
+      "termino": "Horizonte temporal",
+      "definicion": "Tiempo que falta hasta que necesitarás el dinero; determina cuánto riesgo puedes asumir."
+    },
+    {
+      "termino": "Diversificación",
+      "definicion": "Repartir el dinero entre muchos activos distintos para que un fallo aislado no te hunda."
+    },
+    {
+      "termino": "Drawdown (caída máxima)",
+      "definicion": "Caída desde un máximo hasta el mínimo posterior, expresada en porcentaje."
+    },
+    {
+      "termino": "Rentabilidad esperada",
+      "definicion": "Ganancia que se estima de media, sin garantía: lo que puede ocurrir, no lo que ocurrirá."
+    }
+  ],
+  "fuentes": [
+    {
+      "dato": "Banco Popular: el 7 de junio de 2017 las acciones y capital se transfieren a Santander por 1 euro tras declararse inviable",
+      "fuente": "Junta Única de Resolución (SRB), comunicado de 7 de junio de 2017",
+      "url": "https://www.srb.europa.eu/en/node/315",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Resolución del Banco Popular: hechos y consecuencias para accionistas",
+      "fuente": "CaixaBank Research, La resolución de Banco Popular",
+      "url": "https://www.caixabankresearch.com/es/economia-y-mercados/mercados-financieros/resolucion-banco-popular",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "S&P 500: caída 2000-02 de casi el 49 % con recuperación del máximo en mayo de 2007; caída de cerca del 34 % en 2020 con recuperación en unas 126 sesiones",
+      "fuente": "Stacker / Plus500, Every major stock market correction since 1950 and how long recovery took",
+      "url": "https://www.wsbtv.com/news/every-major-stock/ZBTBORLZTA3D7EWPTJEG7HUNV4/",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "S&P 500: mínimo de cierre de 676,53 el 9 de marzo de 2009 (caída de aproximadamente el 57 % desde el máximo de octubre de 2007); nuevo máximo el 28 de marzo de 2013",
+      "fuente": "NPR, S&P 500 Closes At All Time High, Rising Above Oct. 2007 Mark",
+      "url": "https://www.npr.org/sections/thetwo-way/2013/03/28/175610809/1-569-s-p-closes-at-all-time-high-rising-above-oct-2007-mark",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Ibex 35: máximo de cierre de 15.945,7 el 8 de noviembre de 2007 y superado el 27 de octubre de 2025 (cierre 16.000,2); con dividendos reinvertidos ya batía máximos en 2017",
+      "fuente": "Rankia, Máximo histórico del Ibex 35: 18 años para recuperar el récord de 2007",
+      "url": "https://www.rankia.com/blog/bolsa-al-dia/7534472-maximo-historico-ibex-35-18-anos-para-recuperar-record-2007-por-que-dividendos-fueron-muchos-menos",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Ibex 35: mínimo de 5.956,3 puntos el 24 de julio de 2012 (caída de aproximadamente el 62,6 % desde el máximo de 2007, cálculo propio)",
+      "fuente": "Valencia Plaza, El Ibex 35 cumple seis años desde sus mínimos",
+      "url": "https://valenciaplaza.com/valenciaplaza/el-ibex-35-cumple-seis-anos-desde-sus-minimos-historicos-recuperando-casi-dos-tercios-de-su-valor",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Máximo histórico del Ibex 35 en 2007: 15.945,70 puntos",
+      "fuente": "Ara, La bolsa española, a punto de superar los máximos históricos de 2007",
+      "url": "https://es.ara.cat/economia/mercados/bolsa-espanola-punto-superar-maximos-historicos-2007_1_5542283.html",
+      "consultado": "2026-12"
+    }
+  ]
+}
