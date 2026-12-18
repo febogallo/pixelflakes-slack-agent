@@ -552,21 +552,15 @@
   ],
   "fuentes": [
     {
-      "dato": "Inditex 2025: ventas 39.864 M€, beneficio neto 6.220 M€, publicado el 11 de marzo de 2026",
-      "fuente": "Forbes España",
-      "url": "https://forbes.es/economia/887848/inditex-logra-beneficio-record-de-6-220-millones-en-2025-un-6-mas-con-ventas-de-39-864-millones-32/",
-      "consultado": "2026-12"
-    },
-    {
-      "dato": "Inditex: posición financiera neta de 10.958 M€ a 31-1-2026",
-      "fuente": "Modaes",
-      "url": "https://www.modaes.com/empresa/inditex-hace-menos-caja-eleva-solo-en-89-millones-su-posicion-financiera-neta-en-2025",
+      "dato": "Inditex, ejercicio 2025 (1-2-2025 a 31-1-2026): ventas 39.864 M€, beneficio neto 6.220 M€ y caja neta (posición financiera neta) de 10.958 M€ a 31-1-2026; publicado el 11 de marzo de 2026",
+      "fuente": "Inditex, Resultados consolidados del ejercicio 2025 (documento oficial)",
+      "url": "https://www.inditex.com/itxcomweb/api/media/95537a57-b33e-4fcb-8822-a200d9da68c1/INDITEXResultadosEjercicio2025.pdf",
       "consultado": "2026-12"
     },
     {
       "dato": "Inditex: fondo de maniobra operativo de −6.147 M€ a 31 de octubre de 2025 (existencias 4.499, deudores 1.180, acreedores corrientes −11.826) y posición financiera neta de 11.268 M€",
-      "fuente": "Inditex, Resultados 9M2025 (documento oficial, copia en Hispanidad)",
-      "url": "https://www.hispanidad.com/uploads/s1/13/93/61/4/resultados-de-inditex-en-los-nueve-primeros-meses-de-su-ejercicio-fiscal-2025.pdf",
+      "fuente": "Inditex, Resultados consolidados de los nueve primeros meses de 2025 (documento oficial)",
+      "url": "https://www.inditex.com/itxcomweb/api/media/afff8aac-ccfb-440e-ab18-7ed2484ca407/INDITEXResultados9M2025.pdf",
       "consultado": "2026-12"
     },
     {
@@ -576,7 +570,13 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Mercadona 2025: facturación 41.858 M€, beneficio neto 1.729 M€, reinversión 1.383 M€ y dividendos 346 M€",
+      "dato": "Mercadona 2025: facturación consolidada de 41.858 M€ (+8 %) y beneficio neto de 1.729 M€ (+25 %); nota de prensa del 10 de marzo de 2026",
+      "fuente": "Mercadona, nota de prensa oficial",
+      "url": "https://info.mercadona.es/en/current-affairs/mercadona-achieves-turnover-of-e41858-million-up-8-and-net-profit-of-e1729-million/news",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Mercadona 2025: reparto del beneficio neto de 1.729 M€ entre reinversión (1.383 M€) y dividendos (346 M€)",
       "fuente": "elDiario.es",
       "url": "https://www.eldiario.es/comunitat-valenciana/economia/mercadona-gano-1-729-millones-euros-2025-alcanzo-28-5-cuota-mercado-alcanzar-41-500-milloones_1_13054918.html",
       "consultado": "2026-12"
@@ -588,9 +588,9 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Estructura de propiedad de Vanguard (los fondos son de los inversores y poseen la gestora) y primer fondo accesible a particulares",
-      "fuente": "Money",
-      "url": "https://money.com/money/5505122/jack-bogle-obituary",
+      "dato": "Estructura de propiedad de Vanguard: la gestora pertenece a sus fondos, que a su vez son de sus partícipes",
+      "fuente": "Vanguard, Facts and figures",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/sets-us-apart/facts-and-figures.html",
       "consultado": "2026-12"
     },
     {
@@ -612,9 +612,15 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Nueva Rumasa: primera emisión de pagarés en 2009 al 8 % anual; emisiones posteriores del 8 al 10 %",
+      "dato": "Nueva Rumasa: primera emisión de pagarés en febrero de 2009, al 8 % anual; cronología de impagos y concurso en 2011",
       "fuente": "Público, cronología de Nueva Rumasa",
       "url": "https://www.publico.es/actualidad/nueva-rumasa-queda-borde-suspension-pagos.html",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Nueva Rumasa: emisión de pagarés al 10 % anual a dos años (nominal de 50.000 €), anunciada con «garantía solidaria» de empresas del grupo; cuarta advertencia de la CNMV, 23 de diciembre de 2009",
+      "fuente": "CNMV, comunicación sobre una oferta de pagarés de Nueva Rumasa",
+      "url": "https://www.cnmv.es/DocPortalInv/OtrosPDF/ES-comunicnnrumasa4diciembre09.pdf",
       "consultado": "2026-12"
     },
     {
@@ -625,8 +631,8 @@
     },
     {
       "dato": "Berkshire Hathaway: float de seguros de unos 176.000 M$ a cierre de 2025 (5.000 M$ más que en 2024)",
-      "fuente": "Berkshire Hathaway, nota de resultados de 2025 (Business Wire, 28-2-2026)",
-      "url": "https://www.businesswire.com/news/home/20260228505745/en/",
+      "fuente": "Berkshire Hathaway, nota oficial de resultados de 2025 (28-2-2026)",
+      "url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
       "consultado": "2026-12"
     },
     {
@@ -642,9 +648,9 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Abengoa: preconcurso en 2015 con unos 9.000 M€ de deuda bruta financiera",
+      "dato": "Abengoa: anuncio del preconcurso el 25-11-2015 con una deuda bruta declarada de unos 8.900 M€",
       "fuente": "Público",
-      "url": "https://www.publico.es/economia/abengoa-meses-cerrar-acuerdo-acreedores.html",
+      "url": "https://www.publico.es/economia/abengoa-busca-evitar-mayor-suspension-pagos-historia-espana.html",
       "consultado": "2026-12"
     },
     {

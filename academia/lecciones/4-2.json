@@ -77,9 +77,9 @@
       "chip": "El peaje",
       "narracion": [
         "Veamos el peaje de una subasta.",
-        "En las grandes casas internacionales, el comprador paga encima del precio de martillo una prima del veintisiete o el veintiocho por ciento en los tramos más bajos, más impuestos.",
-        "Si pujas diez mil euros, pagas doce mil setecientos; al revender, el vendedor suele dejar en torno a un diez por ciento.",
-        "Necesitas un martillo de unos catorce mil cien euros solo para quedarte igual: un cuarenta y uno por ciento de subida, sin contar seguro ni custodia."
+        "En las grandes casas internacionales, el comprador paga encima del precio de martillo una prima del veintiocho por ciento en el tramo más bajo, más impuestos.",
+        "Si pujas diez mil euros, pagas doce mil ochocientos; al revender, el vendedor suele dejar en torno a un diez por ciento.",
+        "Necesitas un martillo de unos catorce mil doscientos euros solo para quedarte igual: un cuarenta y dos por ciento de subida, sin contar seguro ni custodia."
       ],
       "visual": {
         "titulo": "Ida y vuelta en subasta",
@@ -92,19 +92,19 @@
             "en": 1
           },
           {
-            "etiqueta": "Pagas con prima 27 %",
-            "valor": 12700,
+            "etiqueta": "Pagas con prima 28 %",
+            "valor": 12800,
             "tono": "duele",
             "en": 2
           },
           {
             "etiqueta": "Martillo para no perder",
-            "valor": 14111,
+            "valor": 14222,
             "tono": "duele",
             "en": 3
           }
         ],
-        "nota": "Prima 27 % y comisión de venta 10 %, sin IVA ni seguro"
+        "nota": "Prima 28 % y comisión de venta 10 %, sin IVA ni seguro"
       }
     },
     {
@@ -191,7 +191,7 @@
               ],
               [
                 2026.95,
-                3730
+                3700
               ]
             ]
           }
@@ -217,8 +217,8 @@
           },
           {
             "x": 2026.95,
-            "y": 3730,
-            "texto": "≈ 3.730 $ dic. 2026",
+            "y": 3700,
+            "texto": "≈ 3.700 $ dic. 2026",
             "en": 2
           }
         ]
@@ -510,7 +510,7 @@
   },
   "caso_madrid": {
     "titulo": "Javier, Chamberí: reloj, oro y bitcoin",
-    "texto": "Javier (41) tiene 80.000 € en fondos indexados y quiere 'diversificar' con un reloj de 12.000 €, 5.000 € en bitcoin y 3.000 € en monedas de oro: 20.000 €, un 25 % de lo invertido. Repasa los números. Si el reloj sale a subasta por 10.000 € de martillo, con prima del 27 % paga 12.700 €; para recuperarlos vendiendo con un 10 % de comisión necesita un martillo de 14.111 €, un 41 % más. Con bitcoin, una caída como la de 2026 (−67 %) dejaría sus 5.000 € en unos 1.650 €. Las monedas de 1/10 oz que mira llevan hasta un 8 % de prima; para lo mismo, un ETC de oro físico cobra un 0,12 % al año. Decide aplicar el satélite del 10 %: 8.000 € en total. Se compra un reloj de 5.000 € que llevará a diario, sabiendo que es consumo; pone 2.000 € en un ETC de oro y 1.000 € en bitcoin en una plataforma autorizada bajo MiCA, asumiendo que puede perderlos. El resto sigue en su cartera indexada.",
+    "texto": "Javier (41) tiene 80.000 € en fondos indexados y quiere 'diversificar' con un reloj de 12.000 €, 5.000 € en bitcoin y 3.000 € en monedas de oro: 20.000 €, un 25 % de lo invertido. Repasa los números. Si el reloj sale a subasta por 10.000 € de martillo, con prima del 28 % paga 12.800 €; para recuperarlos vendiendo con un 10 % de comisión necesita un martillo de 14.222 €, un 42 % más. Con bitcoin, una caída como la de 2026 (−67 %) dejaría sus 5.000 € en unos 1.650 €. Las monedas de 1/10 oz que mira llevan hasta un 8 % de prima; para lo mismo, un ETC de oro físico cobra un 0,12 % al año. Decide aplicar el satélite del 10 %: 8.000 € en total. Se compra un reloj de 5.000 € que llevará a diario, sabiendo que es consumo; pone 2.000 € en un ETC de oro y 1.000 € en bitcoin en una plataforma autorizada bajo MiCA, asumiendo que puede perderlos. El resto sigue en su cartera indexada.",
     "numeros": [
       {
         "etiqueta": "Plan inicial",
@@ -522,7 +522,7 @@
       },
       {
         "etiqueta": "Subida para no perder en subasta",
-        "valor": "41 %"
+        "valor": "42 %"
       },
       {
         "etiqueta": "5.000 € en bitcoin con −67 %",
@@ -532,15 +532,15 @@
   },
   "quiz": [
     {
-      "pregunta": "Compras un cuadro en subasta por 20.000 € de martillo con una prima del comprador del 27 %. Años después lo vendes y la casa te cobra un 10 % de comisión. Sin contar impuestos ni seguro, ¿qué martillo necesitas para no perder?",
+      "pregunta": "Compras un cuadro en subasta por 20.000 € de martillo con una prima del comprador del 28 %. Años después lo vendes y la casa te cobra un 10 % de comisión. Sin contar impuestos ni seguro, ¿qué martillo necesitas para no perder?",
       "opciones": [
         "22.000 €",
-        "25.400 €",
-        "Unos 28.200 €",
+        "25.600 €",
+        "Unos 28.400 €",
         "27.000 €"
       ],
       "correcta": 2,
-      "explicacion": "Pagaste 20.000 × 1,27 = 25.400 €. Para recibir 25.400 € tras un 10 % de comisión, el martillo debe ser 25.400 / 0,9 ≈ 28.222 €. 25.400 € olvida la comisión de venta; 22.000 € y 27.000 € suman porcentajes mal."
+      "explicacion": "Pagaste 20.000 × 1,28 = 25.600 €. Para recibir 25.600 € tras un 10 % de comisión, el martillo debe ser 25.600 / 0,9 ≈ 28.444 €. 25.600 € olvida la comisión de venta; 22.000 € y 27.000 € suman porcentajes mal."
     },
     {
       "pregunta": "Tienes 40.000 € invertidos y te atraen los alternativos. Según la regla práctica de la lección, ¿cuánto destinarías como máximo orientativo?",
@@ -601,15 +601,15 @@
   "ficha": {
     "titular": "Alternativos: disfrutar sí, apostar el patrimonio no",
     "dato_gigante": {
-      "valor": "+41 %",
-      "etiqueta": "Lo que debe subir una pieza solo para cubrir prima del 27 % y comisión del 10 %"
+      "valor": "+42 %",
+      "etiqueta": "Lo que debe subir una pieza solo para cubrir prima del 28 % y comisión del 10 %"
     },
     "bloques": [
       {
         "titulo": "Coleccionables",
         "puntos": [
-          "Prima del comprador en Christie's y Sotheby's: 27-28 % en tramos bajos, más impuestos",
-          "Comisión de venta: negociable, a menudo en torno al 10 %",
+          "Prima del comprador en Christie's y Sotheby's: 28 % en el tramo más bajo (hasta 2 M$), más impuestos",
+          "Comisión de venta: se negocia caso a caso, a menudo en torno al 10 %",
           "Knight Frank Luxury Investment Index 2025: −0,4 % (+38,6 % en 10 años)",
           "Relojes de segunda mano: ≈ 29 % bajo el pico de 2022",
           "Arte mundial 2025: 59.600 M$, +4 %, aún por debajo de 2022"
@@ -619,7 +619,7 @@
         "titulo": "Oro",
         "puntos": [
           "No da renta; papel de seguro y diversificador",
-          "Récord > 5.500 $/oz en enero de 2026; ≈ 3.730 $ a mediados de diciembre",
+          "Récord > 5.500 $/oz en enero de 2026; ≈ 3.700 $ a mediados de diciembre",
           "Oro de inversión exento de IVA; primas del 2-8 % en piezas pequeñas",
           "ETC de oro físico: ≈ 0,12 % anual"
         ]
@@ -715,21 +715,21 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Prima del comprador de Christie's: 27 % hasta 1 M£ (1,5 M$), 22 % y 15 % en tramos superiores, vigente desde el 1-9-2025",
+      "dato": "Prima del comprador de Christie's: 28 % hasta 1,5 M£ (2 M$), 22 % hasta 6 M£ (8 M$) y 15 % por encima, vigente desde el 1-9-2026",
       "fuente": "Christie's, información financiera",
-      "url": "https://www.christies.com.cn/buying-services/buying-guide/financial-information",
+      "url": "https://www.christies.com/en/help/buying-guide-important-information/financial-information",
       "consultado": "2026-12"
     },
     {
-      "dato": "Sotheby's: prima del 28 % hasta 2 M$ desde el 13-2-2026",
+      "dato": "Sotheby's: prima del 28 % hasta 2 M$, 22 % hasta 8 M$ y 15 % por encima, desde el 13-2-2026",
       "fuente": "The Art Newspaper",
       "url": "https://www.theartnewspaper.com/2026/02/17/sothebys-adjusts-buyers-premiums-fee-structures-securitisation",
       "consultado": "2026-12"
     },
     {
-      "dato": "Comisión del vendedor en Sotheby's: 10 % sobre los primeros 500.000 $ (estructura de 2024; negociable)",
-      "fuente": "Sotheby's, estructura de comisiones",
-      "url": "https://www.sothebys.com/en/articles/sothebys-fee-structure",
+      "dato": "Comisión del vendedor en Sotheby's: 10 % estándar en la estructura de 2024; desde el 17-2-2025 vuelve a pactarse caso a caso",
+      "fuente": "The Value",
+      "url": "https://en.thevalue.com/articles/sothebys-reverts-to-previous-fees-structure",
       "consultado": "2026-12"
     },
     {
@@ -740,8 +740,8 @@
     },
     {
       "dato": "Relojes de segunda mano ≈ 29 % por debajo del pico de abril de 2022 (datos de Morgan Stanley y WatchCharts, tercer trimestre de 2026)",
-      "fuente": "Time and Tide / resumen de WatchCharts (fuente secundaria)",
-      "url": "https://timeandtidewatches.com/morgan-stanleys-latest-data-suggests-a-more-stable-secondary-market-how-is-that-beneficial-to-the-watch-community/",
+      "fuente": "StashAway, con datos del informe de Morgan Stanley del 13-10-2026 (fuente secundaria)",
+      "url": "https://www.stashaway.ae/r/luxury-watches-investment-returns-risks",
       "consultado": "2026-12"
     },
     {
@@ -751,7 +751,7 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Oro: ≈ 3.730 $/oz el 12-13 de diciembre de 2026; −14,6 % en el año",
+      "dato": "Oro: entre ≈ 3.660 y 3.730 $/oz del 12 al 16 de diciembre de 2026; en torno a un 14 % menos en el año",
       "fuente": "Kitco / GoldPrice.com",
       "url": "https://www.kitco.com/charts/gold",
       "consultado": "2026-12"

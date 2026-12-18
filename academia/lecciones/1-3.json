@@ -301,7 +301,7 @@
       "narracion": [
         "¿Y cuánto se tardó en recuperar? Medido desde el máximo anterior hasta volver a él.",
         "Tras el máximo del año dos mil, el Standard and Poor's quinientos tardó más de siete años. Tras el de dos mil siete, unos cinco años y medio. Tras la pandemia, unos seis meses.",
-        "El Ibex treinta y cinco tardó casi dieciocho años, hasta octubre de dos mil veinticinco, sin contar dividendos. Con ellos reinvertidos, algo menos de diez.",
+        "El Ibex treinta y cinco tardó casi dieciocho años, hasta octubre de dos mil veinticinco, sin contar dividendos. Con ellos reinvertidos, en dos mil quince ya lo había superado: menos de ocho años.",
         "Esta es la factura del riesgo: aguantar la espera."
       ],
       "visual": {
@@ -530,7 +530,7 @@
         "Las caídas del Ibex no afectan a quien diversifica por el mundo"
       ],
       "correcta": 1,
-      "explicacion": "Con dividendos reinvertidos, el plazo fue algo menor de diez años, y concentrar en un solo país es otra forma de concentración. Nada garantiza que se recupere, y diversificar mundialmente reduce, pero no elimina, las caídas."
+      "explicacion": "Con dividendos reinvertidos, el máximo de 2007 ya estaba superado en 2015, en menos de ocho años, y concentrar en un solo país es otra forma de concentración. Nada garantiza que se recupere, y diversificar mundialmente reduce, pero no elimina, las caídas."
     }
   ],
   "ficha": {
@@ -630,7 +630,7 @@
     {
       "dato": "S&P 500: caída 2000-02 de casi el 49 % con recuperación del máximo en mayo de 2007; caída de cerca del 34 % en 2020 con recuperación en unas 126 sesiones",
       "fuente": "Stacker / Plus500, Every major stock market correction since 1950 and how long recovery took",
-      "url": "https://www.wsbtv.com/news/every-major-stock/ZBTBORLZTA3D7EWPTJEG7HUNV4/",
+      "url": "https://stacker.com/stories/business-economy/every-major-stock-market-correction-1950-and-how-long-recovery-took",
       "consultado": "2026-12"
     },
     {
@@ -640,9 +640,15 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Ibex 35: máximo de cierre de 15.945,7 el 8 de noviembre de 2007 y superado el 27 de octubre de 2025 (cierre 16.000,2); con dividendos reinvertidos ya batía máximos en 2017",
+      "dato": "Ibex 35: máximo de cierre de 15.945,7 el 8 de noviembre de 2007 y superado el 27 de octubre de 2025 (cierre 16.000,2)",
       "fuente": "Rankia, Máximo histórico del Ibex 35: 18 años para recuperar el récord de 2007",
       "url": "https://www.rankia.com/blog/bolsa-al-dia/7534472-maximo-historico-ibex-35-18-anos-para-recuperar-record-2007-por-que-dividendos-fueron-muchos-menos",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Ibex 35 con dividendos: 25.470 puntos en noviembre de 2007 y 28.485 en abril de 2015, es decir, el máximo de 2007 ya estaba superado en 2015 (menos de ocho años); nuevo récord en mayo de 2017",
+      "fuente": "La República, El Ibex 35 en máximos históricos incluyendo dividendos (4 de mayo de 2017); Ara cita la recuperación con dividendos en 2015",
+      "url": "https://www.larepublica.co/el-ibex-35-en-m%C3%A1ximos-hist%C3%B3ricos-incluyendo-dividendos_504426",
       "consultado": "2026-12"
     },
     {

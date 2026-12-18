@@ -313,7 +313,7 @@
       "narracion": [
         "Luego están los seguros de ahorro.",
         "El plan individual de ahorro sistemático admite hasta ocho mil euros al año, y la ganancia queda exenta si, tras cinco años, lo cobras como renta vitalicia.",
-        "El plan de ahorro a largo plazo admite cinco mil euros al año, garantiza al menos el ochenta y cinco por ciento y deja exenta la ganancia si no tocas nada en cinco años.",
+        "El seguro individual de ahorro a largo plazo admite cinco mil euros al año, garantiza al menos el ochenta y cinco por ciento y deja exenta la ganancia si no tocas nada en cinco años.",
         "El unit linked es un seguro que invierte en fondos: puede sumar costes del seguro a los del fondo.",
         "Y en los depósitos combinados, el tipo alto solo se aplica a la parte del depósito si metes el resto en un fondo; en los estructurados, cobrar depende de una bolsa o un índice."
       ],
@@ -704,8 +704,8 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Nuevo SIALP «Financia Europa» (SIALPFE): hasta 10.000 €/año, sin garantía legal del 85 %, exención a 5 años; convive con el SIALP ordinario de 5.000 €/año y garantía del 85 %. Convalidado el 12-nov-2026; comercialización pendiente de desarrollo",
-      "fuente": "BOE, Real Decreto-ley 29/2026, de 6 de octubre",
+      "dato": "Nuevo SIALP «Financia Europa» (SIALPFE): hasta 10.000 €/año, sin la garantía legal del 85 %, exención a 5 años; el SIALP ordinario sigue en 5.000 €/año con garantía del 85 %, y solo se puede ser titular de un plan de ahorro a largo plazo a la vez (DA 26.ª de la Ley 35/2006). En vigor desde el 8-oct-2026 y convalidado el 12-nov-2026; comercialización pendiente de orden ministerial",
+      "fuente": "BOE, Real Decreto-ley 29/2026, de 6 de octubre (art. que modifica la Ley 35/2006)",
       "url": "https://www.boe.es/boe/dias/2026/10/07/pdfs/BOE-A-2026-20823.pdf",
       "consultado": "2026-12"
     },
@@ -779,6 +779,12 @@
       "dato": "Documento de datos fundamentales: indicador de riesgo de 1 a 7; la categoría 1 no significa inversión sin riesgo",
       "fuente": "CNMV, portal del inversor",
       "url": "https://www.cnmv.es/portal/inversor/fondos-dfi?lang=es",
+      "consultado": "2026-12"
+    },
+    {
+      "dato": "Documento de datos fundamentales de productos empaquetados: indicador resumido de riesgo de 1 a 7, escenarios de rentabilidad y costes expresados en euros y en porcentaje (anexos I a VII)",
+      "fuente": "Diario Oficial de la UE, Reglamento Delegado (UE) 2017/653",
+      "url": "https://www.boe.es/doue/2017/100/L00001-00052.pdf",
       "consultado": "2026-12"
     },
     {

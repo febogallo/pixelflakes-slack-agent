@@ -82,7 +82,7 @@
       "narracion": [
         "Supón ahora que la inflación se queda en el dos por ciento anual, que es el objetivo del Banco Central Europeo.",
         "En diez años, tus diez mil euros compran lo que hoy compran unos ocho mil doscientos.",
-        "En treinta, lo que hoy compran unos cinco mil quinientos. La mitad, sin que el saldo baje ni un euro.",
+        "En treinta, lo que hoy compran unos cinco mil quinientos. Poco más de la mitad, sin que el saldo baje ni un euro.",
         "Por eso el dinero parado no es seguro: lo es en euros, no en lo que puedes comprar con ellos."
       ],
       "visual": {
@@ -652,7 +652,7 @@
     "titular": "Inflación e interés compuesto",
     "dato_gigante": {
       "valor": "8.675 €",
-      "etiqueta": "Lo que compran hoy 10.000 € parados desde dic. 2021"
+      "etiqueta": "Lo que compraban en dic. 2025 10.000 € parados desde dic. 2021"
     },
     "bloques": [
       {

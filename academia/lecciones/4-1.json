@@ -320,7 +320,7 @@
       "tipo": "flujo",
       "chip": "Comprar para alquilar",
       "narracion": [
-        "Ahora como inversor: doce mil setecientos veinte euros sobre trescientos mil son un cuatro coma dos por ciento bruto, en línea con lo que publica idealista para Madrid.",
+        "Ahora como inversor: doce mil setecientos veinte euros sobre trescientos mil son un cuatro coma dos por ciento bruto, algo por debajo del cuatro coma siete que publica idealista para Madrid.",
         "Resta un mes vacío, impuesto de bienes inmuebles, comunidad, seguro de impago y reparaciones, y divide entre todo lo que pusiste: queda un dos coma nueve por ciento.",
         "Si alquilas como vivienda habitual, Hacienda te deja deducir la amortización y reducir parte del rendimiento; con una reducción del cincuenta por ciento y un tipo marginal del treinta, quedas en un dos coma seis.",
         "Y eso sin derramas, sin un inquilino que deje de pagar y sin contar tus horas."
@@ -646,7 +646,7 @@
           "Fija: cuota estable; variable: euríbor + diferencial; mixta: fija unos años y luego variable",
           "Euríbor 12M: −0,5 % (2021), 4,16 % (oct. 2023), ≈ 3,3 % (nov. 2026)",
           "Compara TAE, no TIN; calcula el coste de cada vinculación",
-          "Comisión por amortizar: variable 0,25 % (3 años), 0,15 % (5 años), luego 0; fija 2 % (10 años) y 1,5 %"
+          "Comisión por amortizar: variable 0,25 % (3 primeros años) o 0,15 % (5 primeros), luego 0; fija 2 % (10 años) y después 1,5 %"
         ]
       },
       {
@@ -680,7 +680,7 @@
     ],
     "ojo": [
       "Aval ICO para menores de 35: hasta el 20 % del préstamo, prorrogado hasta 31-12-2027; ayuda con la entrada, no con los impuestos",
-      "Las bonificaciones fiscales y los programas de la Comunidad cambian: compruébalos en comunidad.madrid antes de firmar",
+      "Las bonificaciones fiscales y los programas de la Comunidad cambian (para 2027 se tramita un ITP del 4 % y un AJD del 0,4 % para menores de 40, aún sin aprobar): compruébalos en comunidad.madrid antes de firmar",
       "Reducción en IRPF por alquiler de vivienda: en contratos desde el 1-12-2026 (RDL 29/2026) va del 15 % al 100 % según renta, zona y edad del inquilino; 50 % en un primer alquiler a precio de mercado"
     ]
   },
@@ -738,7 +738,7 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Euríbor 12M media de noviembre de 2026: 3,314 %; diciembre provisional 3,317 %",
+      "dato": "Euríbor 12M media de noviembre de 2026: 3,314 %; diciembre provisional ≈ 3,32 % (a 17-dic-2026)",
       "fuente": "euribor.com.es (con datos del Banco de España)",
       "url": "https://euribor.com.es/euribor-noviembre-2026/",
       "consultado": "2026-12"
@@ -762,7 +762,7 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Rebajas anunciadas en octubre de 2026 para menores de 40 (ITP 4 % hasta 450.000 €, AJD 0,4 %) previstas para los presupuestos de 2027: no vigentes en 2026",
+      "dato": "Rebajas anunciadas en octubre de 2026 para menores de 40 (ITP 4 % hasta 450.000 €, AJD 0,4 %) incluidas en el proyecto de presupuestos de 2027, en tramitación en la Asamblea a 18-dic-2026: no vigentes en 2026",
       "fuente": "Forbes España, 5-oct-2026",
       "url": "https://forbes.es/?p=1036715",
       "consultado": "2026-12"
@@ -794,7 +794,7 @@
     {
       "dato": "Tipo medio de las hipotecas sobre vivienda: 3,05 % en septiembre de 2026 (fijo 3,06 %, variable 3,04 %)",
       "fuente": "INE, Estadística de Hipotecas",
-      "url": "https://ine.es/dyngs/Prensa/H0926.pdf",
+      "url": "https://www.ine.es/dyngs/Prensa/H0926.htm",
       "consultado": "2026-12"
     },
     {

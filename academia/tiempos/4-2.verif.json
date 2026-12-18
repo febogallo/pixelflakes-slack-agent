@@ -2,79 +2,79 @@
  {
   "e": 0,
   "i": 0,
-  "parecido": 0.973,
+  "parecido": 1.0,
   "texto": "En noviembre de dos mil veinticinco, un retrato de Klimt se vendió por doscientos treinta y seis millones de dólares, y más de treinta y uno de esos millones fueron la comisión de la casa de subastas.",
-  "oido": "En noviembre de 2025 un retrato de Climb se vendió por 236 millones de dólares y más de 30 y uno de esos millones fueron la Comisión de la Casa de Subastas."
+  "oido": "En noviembre de 2025 un retrato de Klimt se vendió por 236 millones de dólares y más de 31 de esos millones fueron la Comisión de la Casa de Subastas."
  },
  {
   "e": 0,
   "i": 1,
   "parecido": 1.0,
   "texto": "Detrás de cada historia de revalorización hay costes que no salen en el titular.",
-  "oido": "Detrás de cada historia de revalorización hay costes que no salen en el titular."
+  "oido": "Detrás de cada historia de revalorización, hay costes que no salen en el titular."
  },
  {
   "e": 0,
   "i": 2,
   "parecido": 1.0,
   "texto": "Hoy vas a ver qué hay de verdad en el arte, los coches, los relojes, el oro, las criptomonedas y el crowdfunding.",
-  "oido": "Hoy vas a ver qué hay de verdad en el arte. Los coches, los relojes, el oro, las criptomonedas y el crowdfunding."
+  "oido": "Hoy vas a ver qué hay de verdad en el arte, los coches, los relojes, el oro, las criptomonedas y el crowdfunding."
  },
  {
   "e": 1,
   "i": 0,
   "parecido": 1.0,
   "texto": "La idea: un alternativo puede ser una gran pasión, pero rara vez es una buena base para tu patrimonio.",
-  "oido": "La idea, un alternativo puede ser una gran pasión, pero rara vez es una buena base para tu patrimonio."
+  "oido": "La idea. Un alternativo puede ser una gran pasión, pero rara vez es una buena base para tu patrimonio."
  },
  {
   "e": 1,
   "i": 1,
   "parecido": 1.0,
   "texto": "Atraen por las historias: en dos mil veintidós, un Mercedes de mil novecientos cincuenta y cinco se vendió por ciento treinta y cinco millones de euros, el coche más caro jamás subastado.",
-  "oido": "Atraen por las historias. En 2022, un Mercedes de 1950 y 5 se vendió por 130 y 5 millones de euros. El coche más caro jamás subastado."
+  "oido": "Atraen por las historias. En 2022, un Mercedes de 1955 se vendió por 135 millones de euros, el coche más caro jamás subastado."
  },
  {
   "e": 1,
   "i": 2,
-  "parecido": 1.0,
+  "parecido": 0.971,
   "texto": "Lo que no sale en la foto: un cuadro o un reloj no pagan dividendos ni alquiler.",
-  "oido": "Lo que no sale en la foto, un cuadro o un reloj no pagan dividendos ni alquiler."
+  "oido": "En lo que no sale en la foto, un cuadro o un reloj no pagan dividendos ni alquiler."
  },
  {
   "e": 1,
   "i": 3,
   "parecido": 1.0,
   "texto": "Solo ganas si alguien paga más que tú, después de comisiones, seguro, custodia y dudas sobre su autenticidad.",
-  "oido": "Sólo ganas si alguien paga más que tú, después de comisiones, seguro, custodia y dudas sobre su autenticidad."
+  "oido": "Solo ganas si alguien paga más que tú, después de comisiones, seguro, custodia y dudas sobre su autenticidad."
  },
  {
   "e": 2,
   "i": 0,
-  "parecido": 1.0,
+  "parecido": 0.909,
   "texto": "Veamos el peaje de una subasta.",
-  "oido": "Veamos el peaje de una subasta."
+  "oido": "el peaje de una subasta."
  },
  {
   "e": 2,
   "i": 1,
   "parecido": 1.0,
-  "texto": "En las grandes casas internacionales, el comprador paga encima del precio de martillo una prima del veintisiete o el veintiocho por ciento en los tramos más bajos, más impuestos.",
-  "oido": "En las grandes casas internacionales, el comprador paga encima del precio de martillo una prima del 27 o el 28% en los tramos más bajos, más impuestos."
+  "texto": "En las grandes casas internacionales, el comprador paga encima del precio de martillo una prima del veintiocho por ciento en el tramo más bajo, más impuestos.",
+  "oido": "En las grandes casas internacionales, el comprador paga encima del precio de martillo una prima del 28% en el tramo más bajo, más impuestos."
  },
  {
   "e": 2,
   "i": 2,
   "parecido": 1.0,
-  "texto": "Si pujas diez mil euros, pagas doce mil setecientos; al revender, el vendedor suele dejar en torno a un diez por ciento.",
-  "oido": "Si pujas 10.000 euros, pagas 12.700. Al revender, el vendedor suele dejar en torno a un 10%."
+  "texto": "Si pujas diez mil euros, pagas doce mil ochocientos; al revender, el vendedor suele dejar en torno a un diez por ciento.",
+  "oido": "Si pujas 10.000 euros, pagas 12.800. Al revender, el vendedor suele dejar en torno a un 10%."
  },
  {
   "e": 2,
   "i": 3,
   "parecido": 0.943,
-  "texto": "Necesitas un martillo de unos catorce mil cien euros solo para quedarte igual: un cuarenta y uno por ciento de subida, sin contar seguro ni custodia.",
-  "oido": "Necesitas un martillo de unos 14.100€ solo para quedarte igual, un 41% de su vida sin contar seguro ni custodia."
+  "texto": "Necesitas un martillo de unos catorce mil doscientos euros solo para quedarte igual: un cuarenta y dos por ciento de subida, sin contar seguro ni custodia.",
+  "oido": "Necesitas un martillo de unos 14.200 euros solo para quedarte igual, un 42% de su vida, sin contar seguro ni custodia."
  },
  {
   "e": 3,
@@ -86,51 +86,51 @@
  {
   "e": 3,
   "i": 1,
-  "parecido": 0.964,
+  "parecido": 1.0,
   "texto": "Aun así, el índice de inversiones de lujo de Knight Frank cerró dos mil veinticinco con un cero coma cuatro por ciento negativo, tras dos años de pérdidas.",
-  "oido": "Aún así, el índice de inversiones de lujo de Kanik Frank cerró 2025 con un 0,4% negativo tras dos años de pérdidas."
+  "oido": "Aun así, el índice de inversiones de lujo de Knight Frank cerró 2025 con un 0,4% negativo, tras dos años de pérdidas."
  },
  {
   "e": 3,
   "i": 2,
   "parecido": 1.0,
   "texto": "Los relojes de segunda mano, según Morgan Stanley y WatchCharts, siguen cerca de un treinta por ciento por debajo de su pico de dos mil veintidós.",
-  "oido": "Los relojes de segunda mano, según Morgan Stanley y Watchcharts, siguen cerca de un 30% por debajo de su pico de 2022."
+  "oido": "Los relojes de segunda mano, según Morgan Stanley y WatchCharts, siguen cerca de un 30% por debajo de su pico de 2022."
  },
  {
   "e": 3,
   "i": 3,
   "parecido": 1.0,
   "texto": "Y el mercado mundial del arte subió un cuatro por ciento en dos mil veinticinco tras dos años de caídas, sin recuperar aún el nivel de dos mil veintidós.",
-  "oido": "Y el mercado mundial del arte subió un 4% en 2025, tras dos años de caídas, sin recuperar aún el nivel de 2022."
+  "oido": "Y el mercado mundial del arte subió un 4% en 2025 tras dos años de caídas, sin recuperar aún el nivel de 2022."
  },
  {
   "e": 4,
   "i": 0,
   "parecido": 1.0,
   "texto": "El oro tampoco da renta, pero cumple otro papel: un seguro frente a crisis y frente a la pérdida de valor del dinero.",
-  "oido": "El oro tampoco da renta, pero cumple otro papel. Un seguro frente a crisis y frente a la pérdida de valor del dinero."
+  "oido": "El oro tampoco da renta, pero cumple otro papel, un seguro frente a crisis y frente a la pérdida de valor del dinero."
  },
  {
   "e": 4,
   "i": 1,
-  "parecido": 1.0,
+  "parecido": 0.982,
   "texto": "No es estable: tras el máximo de mil novecientos ochenta pasó casi veinte años cayendo, y entre dos mil once y dos mil quince perdió casi la mitad.",
-  "oido": "No es estable, tras el máximo de 1980 pasó casi 20 años cayendo, y entre 2011 y 2015 perdió casi la mitad."
+  "oido": "y no es estable. Tras el máximo de 1980 pasó casi 20 años cayendo y entre 2011 y 2015 perdió casi la mitad"
  },
  {
   "e": 4,
   "i": 2,
-  "parecido": 0.982,
+  "parecido": 1.0,
   "texto": "En enero de dos mil veintiséis superó los cinco mil quinientos dólares la onza, y a mediados de diciembre ronda los tres mil setecientos: cerca de un tercio menos.",
-  "oido": "En enero de 2026 superó los $5.500 la onza y a mediados de diciembre ronda los $3.700, cerca de un tercio menos."
+  "oido": "En enero de 2026 superó los 5.500 dólares la onza y a mediados de diciembre ronda los 3.700, cerca de un tercio menos."
  },
  {
   "e": 4,
   "i": 3,
   "parecido": 0.956,
   "texto": "Físico, el oro de inversión no paga impuesto sobre el valor añadido, pero pagas una prima de entre el dos y el ocho por ciento según la pieza; un e te ce de oro físico cobra en torno al cero coma doce por ciento al año.",
-  "oido": "Físico, el oro de inversión no paga impuesto sobre el valor añadido, pero pagas una prima de entre el 2 y el 8% según la pieza. Un ETC de oro físico cobra en torno al 0,12% al año."
+  "oido": "Físico. El oro de inversión no paga impuesto sobre el valor añadido, pero pagas una prima de entre el 2 y el 8% según la pieza. Un ETC de oro físico cobra en torno al 0,12% al año."
  },
  {
   "e": 5,
@@ -144,35 +144,35 @@
   "i": 1,
   "parecido": 1.0,
   "texto": "Bitcoin tocó unos ciento veintiséis mil dólares en octubre de dos mil veinticinco y a primeros de diciembre de dos mil veintiséis bajó de cuarenta y dos mil: dos tercios menos.",
-  "oido": "Bitcoin tocó unos 126 mil dólares en octubre de 2025 y a primeros de diciembre de 2026 bajó de 42 mil, dos tercios menos."
+  "oido": "Bitcoin tocó unos 126.000 dólares en octubre de 2025 y a primeros de diciembre de 2026 bajó de 42.000, dos tercios menos."
  },
  {
   "e": 5,
   "i": 2,
   "parecido": 0.958,
   "texto": "No es nuevo: cayó un ochenta y cuatro por ciento en dos mil dieciocho y un setenta y siete en dos mil veintidós.",
-  "oido": "No es nuevo, cayó un 84% en 2018 y un 77% en 2022."
+  "oido": "no es nuevo, cayó un 84% en 2018 y un 77% en 2022."
  },
  {
   "e": 5,
   "i": 3,
-  "parecido": 0.958,
+  "parecido": 1.0,
   "texto": "Desde julio de dos mil veintiséis, el reglamento europeo MiCA exige en España plataformas autorizadas, lo que protege tu custodia pero no el precio.",
-  "oido": "Desde julio de 2026, el Reglamento Europeo Misea exige en España plataformas autorizadas, lo que protege tu custodia pero no el precio."
+  "oido": "Desde julio de 2026, el reglamento europeo MICA exige en España plataformas autorizadas, lo que protege tu custodia, pero no el precio."
  },
  {
   "e": 5,
   "i": 4,
   "parecido": 0.95,
   "texto": "Y Hacienda grava las ganancias entre el diecinueve y el treinta por ciento, también cuando cambias una cripto por otra.",
-  "oido": "Y Hacienda graba las ganancias entre el 19 y el 30% también cuando cambias una cripto por otra."
+  "oido": "Y Hacienda graba las ganancias entre el 19 y el 30%, también cuando cambias una cripto por otra."
  },
  {
   "e": 6,
   "i": 0,
-  "parecido": 0.957,
+  "parecido": 1.0,
   "texto": "En mayo de dos mil seis, la Audiencia Nacional intervino Fórum Filatélico y Afinsa, que vendían sellos como inversión con una revalorización pactada.",
-  "oido": "En mayo de 2006, la Audiencia Nacional intervino Forum Filatelico y Afinza, que vendían sellos como inversión con una revalorización pactada."
+  "oido": "En mayo de 2006, la Audiencia Nacional intervinó Forum Filatélico y Afínsa, que vendían sellos como inversión con una revalorización pactada."
  },
  {
   "e": 6,
@@ -207,14 +207,14 @@
   "i": 1,
   "parecido": 1.0,
   "texto": "En el crowdlending prestas a empresas o promotores a cambio de un interés; el riesgo es el impago, y si pones en un proyecto más de mil euros y más del cinco por ciento de tu patrimonio, la plataforma debe advertirte.",
-  "oido": "En el crowdlending prestas a empresas o promotores a cambio de un interés. El riesgo es el impago y si pones en un proyecto más de 1000 euros y más del 5% de tu patrimonio, la plataforma debe advertirte."
+  "oido": "En el crowdlending prestas a empresas o promotores a cambio de un interés. El riesgo es el impago, y si pones en un proyecto más de 1.000 euros y más del 5% de tu patrimonio, la plataforma debe advertirte."
  },
  {
   "e": 7,
   "i": 2,
   "parecido": 1.0,
   "texto": "Desde la ley Crea y Crece puedes entrar en capital riesgo con diez mil euros si te asesoran, sin pasar del diez por ciento de tu patrimonio financiero cuando este no llega a quinientos mil.",
-  "oido": "Desde la ley crea y crece, puedes entrar en capital riesgo con 10.000 euros si te asesoran, sin pasar del 10% de tu patrimonio financiero cuando este no llega a 500.000."
+  "oido": "Desde la ley crea y crece, puedes entrar en capital riesgo con 10.000 euros si te asesoran, sin pasar del 10% de tu patrimonio financiero cuando éste no llega a 500.000."
  },
  {
   "e": 7,
@@ -228,21 +228,21 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "La regla práctica: pasión primero.",
-  "oido": "La regla práctica, pasión primero."
+  "oido": "La regla práctica. Pasión primero."
  },
  {
   "e": 8,
   "i": 1,
-  "parecido": 1.0,
+  "parecido": 0.938,
   "texto": "Si te encantan los relojes o el arte, cómpralos para disfrutarlos, y si además suben, mejor.",
-  "oido": "Si te encantan los relojes o el arte, compralos para disfrutarlos y si además suben mejor."
+  "oido": "Si te encantan los relojes o el arte, cómpralos para disfrutarlos y si además sumen, mejor."
  },
  {
   "e": 8,
   "i": 2,
   "parecido": 1.0,
   "texto": "Como inversión, los alternativos son un satélite pequeño, orientativamente entre el cinco y el diez por ciento como mucho, y solo con dinero que puedas perder.",
-  "oido": "Como inversión, los alternativos son un satélite pequeño, orientativamente entre el 5 y el 10% como mucho y solo con dinero que puedas perder."
+  "oido": "Como inversión, los alternativos son un satélite pequeño, orientativamente entre el 5 y el 10% como mucho, y solo con dinero que puedas perder."
  },
  {
   "e": 8,
@@ -270,7 +270,7 @@
   "i": 2,
   "parecido": 1.0,
   "texto": "Cuánto cuesta entrar, mantener y salir, todo sumado; y en cuánto tiempo podría venderlo, y a quién.",
-  "oido": "¿Cuánto cuesta entrar, mantener y salir todo sumado y en cuánto tiempo podría venderlo y a quién?"
+  "oido": "cuánto cuesta entrar, mantener y salir todo sumado y en cuánto tiempo podría venderlo y a quién."
  },
  {
   "e": 9,
@@ -282,16 +282,16 @@
  {
   "e": 10,
   "i": 0,
-  "parecido": 0.923,
+  "parecido": 0.933,
   "texto": "Vale la pena coleccionar lo que entiendes y disfrutas, y aprender mirando antes de comprar: en Madrid tienes ARCOmadrid cada año a finales de invierno, la próxima del tres al siete de marzo de dos mil veintisiete.",
-  "oido": "Vale la pena coleccionar lo que entiendes y disfrutas y aprender mirando antes de comprar. En Madrid tienes a R.C.O. Madrid cada año a finales de invierno, la próxima del 3 al 7 de marzo de 2027."
+  "oido": "Tiene la pena coleccionar lo que entiendes y disfrutas y aprender mirando antes de comprar. En Madrid tienes Arco Madrid cada año a finales de invierno, la próxima del 3 al 7 de marzo de 2027."
  },
  {
   "e": 10,
   "i": 1,
   "parecido": 1.0,
   "texto": "Vale la pena, si quieres oro, una porción pequeña y barata de mantener.",
-  "oido": "Vale la pena si quieres oro una porción pequeña y barata de mantener."
+  "oido": "Vale la pena, si quieres oro, una porción pequeña y barata de mantener."
  },
  {
   "e": 10,
@@ -312,7 +312,7 @@
   "i": 1,
   "parecido": 1.0,
   "texto": "Lo que no da renta solo te hace ganar si otro paga más que tú, y entre medias pagas tú todos los peajes.",
-  "oido": "Lo que no da renta solo te hace ganar si otro paga más que tú y entre medias pagas tú todos los peajes."
+  "oido": "Lo que no da renta solo te hace ganar si otro paga más que tú, y entre medias pagas tú todos los peajes."
  },
  {
   "e": 12,
@@ -324,29 +324,29 @@
  {
   "e": 12,
   "i": 1,
-  "parecido": 0.9,
+  "parecido": 1.0,
   "texto": "Uno: pasión primero; como inversión, un satélite de como mucho el diez por ciento y de dinero que puedas perder.",
-  "oido": "Una opción primero, como inversión, un satélite de como mucho el 10% y de dinero que puedas perder."
+  "oido": "1. Pasión primero. Como inversión, un satélite de como mucho el 10% y de dinero que puedas perder."
  },
  {
   "e": 12,
   "i": 2,
   "parecido": 1.0,
   "texto": "Dos: suma los costes de ida y vuelta antes de soñar con la revalorización.",
-  "oido": "Dos, suma los costes de ida y vuelta antes de soñar con la revalorización."
+  "oido": "2. Suma los costes de ida y vuelta antes de soñar con la revalorización."
  },
  {
   "e": 12,
   "i": 3,
   "parecido": 1.0,
   "texto": "Tres: ninguna inversión sin pasar las cinco preguntas ni sin mirar la lista de advertencias.",
-  "oido": "Tres, ninguna inversión sin pasar las cinco preguntas ni sin mirar la lista de advertencias."
+  "oido": "3. Ninguna inversión sin pasar las 5 preguntas ni sin mirar la lista de advertencias."
  },
  {
   "e": 12,
   "i": 4,
-  "parecido": 0.914,
+  "parecido": 1.0,
   "texto": "Tu tarea: elige el alternativo que más te tiente y pásalo por las cinco preguntas, en media hora.",
-  "oido": "Tu tarea, elige el alternativo que más detiente y pásalo por las 5 preguntas en media hora."
+  "oido": "Tu tarea. Elige el alternativo que más te tiente y pásalo por las 5 preguntas. En media hora."
  }
 ]

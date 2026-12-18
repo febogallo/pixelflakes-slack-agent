@@ -357,7 +357,7 @@
       "narracion": [
         "Vivir en Madrid tiene ventajas fiscales claras. El impuesto sobre el patrimonio está bonificado al cien por cien para casi todos.",
         "La excepción es el impuesto estatal de solidaridad de las grandes fortunas, para patrimonios netos de más de tres millones tras el mínimo exento: en Madrid, quien lo supera paga lo equivalente a la Comunidad.",
-        "Y en herencias y donaciones entre padres, hijos, abuelos, nietos y cónyuges, Madrid bonifica el noventa y nueve por ciento. Si donas dinero, hazlo ante notario y justificando su origen, o puedes perder la bonificación."
+        "Y en herencias y donaciones entre padres, hijos, abuelos, nietos y cónyuges, Madrid bonifica el noventa y nueve por ciento. Si donas más de diez mil euros, ve al notario y justifica su origen, o pierdes la bonificación."
       ],
       "visual": {
         "titulo": "Bonificaciones en Madrid, 2026",
@@ -486,7 +486,7 @@
   },
   "caso_madrid": {
     "titulo": "Sergio, Moratalaz: compensar antes de fin de año",
-    "texto": "Sergio, 45 años, vive en Moratalaz. En noviembre necesita 25.000 € para la entrada de un piso y decide reembolsar un fondo indexado con una ganancia de 10.000 €. Por separado, en su cuenta de valores tiene unas acciones sueltas que compró por impulso y que acumulan una pérdida de 3.000 €; ya no cree en ellas. Además cobró 800 € de dividendos (le retuvieron 152 €, el 19 %), que van a la misma base del ahorro. Si solo vende el fondo, su base será de 10.800 €: 6.000 × 19 % + 4.800 × 21 % = 2.148 €. Si además vende las acciones ese mismo año, la pérdida se resta de la ganancia: base de 7.800 € e impuesto de 6.000 × 19 % + 1.800 × 21 % = 1.518 €. Se ahorra 630 € y no recompra esas acciones en dos meses. Lo retenido (1.900 € del fondo y 152 € de dividendos) se descuenta en la renta. Como reside en Madrid, si algún día sus padres le donan dinero, sabe que debe hacerse en escritura pública y justificando el origen para aplicar la bonificación del 99 %.",
+    "texto": "Sergio, 45 años, vive en Moratalaz. En noviembre necesita 25.000 € para la entrada de un piso y decide reembolsar un fondo indexado con una ganancia de 10.000 €. Por separado, en su cuenta de valores tiene unas acciones sueltas que compró por impulso y que acumulan una pérdida de 3.000 €; ya no cree en ellas. Además cobró 800 € de dividendos (le retuvieron 152 €, el 19 %), que van a la misma base del ahorro. Si solo vende el fondo, su base será de 10.800 €: 6.000 × 19 % + 4.800 × 21 % = 2.148 €. Si además vende las acciones ese mismo año, la pérdida se resta de la ganancia: base de 7.800 € e impuesto de 6.000 × 19 % + 1.800 × 21 % = 1.518 €. Se ahorra 630 € y no recompra esas acciones en dos meses. Lo retenido (1.900 € del fondo y 152 € de dividendos) se descuenta en la renta. Como reside en Madrid, si algún día sus padres le donan dinero, sabe que, por encima de 10.000 €, debe hacerse en escritura pública y justificando el origen para aplicar la bonificación del 99 %.",
     "numeros": [
       {
         "etiqueta": "Ganancia del fondo",
@@ -618,7 +618,7 @@
     "no_vale_la_pena": [
       "Vender solo para ahorrar impuestos sin motivo inversor",
       "Recomprar en dos meses esperando compensar",
-      "Donaciones de dinero sin escritura ni origen justificado"
+      "Donaciones de más de 10.000 € sin escritura ni origen justificado"
     ],
     "ojo": [
       "Escala vigente en 2026; revísala cada año en la Agencia Tributaria",
@@ -704,6 +704,12 @@
       "consultado": "2026-12"
     },
     {
+      "dato": "Dividendos de EE. UU.: gravamen máximo en origen del 15 % del importe bruto para el inversor particular (artículo 10.2 del convenio)",
+      "fuente": "BOE, Convenio entre España y Estados Unidos para evitar la doble imposición (BOE-A-1990-30940)",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1990-30940",
+      "consultado": "2026-12"
+    },
+    {
       "dato": "Doble imposición de dividendos extranjeros: retención en origen habitual del 15 % por convenio y deducción limitada",
       "fuente": "OCU, Dividendos extranjeros en la Renta 2025 (mayo 2026)",
       "url": "https://www.ocu.org/inversiones/fiscalidad-y-derechos/impuestos/articulos/2026/05/dividendos-extranjeros-renta-2025-evite-pagar-dos-veces",
@@ -746,7 +752,7 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Madrid: bonificación del 99 % en donaciones a los grupos I y II, con documento público y origen de fondos justificado",
+      "dato": "Madrid: bonificación del 99 % en donaciones a los grupos I y II, con documento público y origen de fondos justificado; desde el 1-7-2025 basta documento privado entre 1.000,01 € y 10.000 € (acumulando tres años) y hasta 1.000 € la bonificación es del 100 %",
       "fuente": "Comunidad de Madrid, Atención al contribuyente: Donaciones",
       "url": "https://www.comunidad.madrid/atencion-contribuyente/donaciones",
       "consultado": "2026-12"

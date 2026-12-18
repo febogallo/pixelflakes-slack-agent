@@ -4,7 +4,7 @@
   "i": 0,
   "parecido": 0.957,
   "texto": "Para comprar un piso de trescientos mil euros en Madrid no te bastan sesenta mil euros ahorrados: necesitas unos ochenta y un mil.",
-  "oido": "Para comprar un piso de 300.000 euros en Madrid, no te bastan 60.000 euros ahorrados. Necesitas unos 81.000."
+  "oido": "Para comprar un piso de 300.000 euros en Madrid no te bastan 60.000 euros ahorrados. Necesitas unos 81.000."
  },
  {
   "e": 0,
@@ -23,37 +23,37 @@
  {
   "e": 1,
   "i": 0,
-  "parecido": 0.923,
+  "parecido": 1.0,
   "texto": "La idea clave: tu vivienda es sobre todo consumo, un techo que usas cada día, y solo después una inversión.",
-  "oido": "La idea clave, tu vivienda es sobretodo consumo, un techo que usas cada día y solo después una inversión."
+  "oido": "La idea clave, tu vivienda es sobre todo consumo, un techo que usas cada día y solo después una inversión."
  },
  {
   "e": 1,
   "i": 1,
   "parecido": 1.0,
   "texto": "Como consumo te da estabilidad y libertad para reformarla a tu gusto.",
-  "oido": "Como consumo te da estabilidad y libertad para reformarla a tu gusto."
+  "oido": "Como consumo, te da estabilidad y libertad para reformarla a tu gusto."
  },
  {
   "e": 1,
   "i": 2,
-  "parecido": 1.0,
+  "parecido": 0.936,
   "texto": "Como inversión es rara: todo tu dinero en un solo activo, en una sola calle, difícil de vender deprisa y comprado con deuda.",
-  "oido": "Como inversión es rara, todo tu dinero en un solo activo, en una sola calle, difícil de vender deprisa y comprado con deuda."
+  "oido": "Como inversión es rara, todo tu dinero en un solo activo, en una sola calle, difícil de vender de prisa y comprado con deuda."
  },
  {
   "e": 2,
   "i": 0,
   "parecido": 1.0,
   "texto": "El banco suele financiar como máximo el ochenta por ciento del valor de tasación, así que de un piso de trescientos mil pones sesenta mil de entrada.",
-  "oido": "El banco suele financiar como máximo el 80% del valor de tasación, así que de un piso de 300 mil pones, 60 mil de entrada."
+  "oido": "El banco suele financiar como máximo el 80% del valor de tasación, así que de un piso de 300.000 pones 60.000 de entrada."
  },
  {
   "e": 2,
   "i": 1,
   "parecido": 1.0,
   "texto": "Si es de segunda mano, en Madrid pagas además el impuesto de transmisiones patrimoniales, del seis por ciento: dieciocho mil euros.",
-  "oido": "Si es de segunda mano, en Madrid pagas además el impuesto de transmisiones patrimoniales del 6 por ciento, 18 mil euros."
+  "oido": "Si es de segunda mano, en Madrid pagas además el impuesto de transmisiones patrimoniales, del 6%, 18.000 euros."
  },
  {
   "e": 2,
@@ -88,7 +88,7 @@
   "i": 2,
   "parecido": 1.0,
   "texto": "La regla prudente es que la cuota no pase del treinta o el treinta y cinco por ciento de tus ingresos netos.",
-  "oido": "La regla prudente es que la cuota no pase del 30 o el 30 y 5% de tus ingresos netos."
+  "oido": "La regla prudente es que la cuota no pase del 30 o el 35% de tus ingresos netos."
  },
  {
   "e": 3,
@@ -100,23 +100,23 @@
  {
   "e": 4,
   "i": 0,
-  "parecido": 0.9,
+  "parecido": 0.95,
   "texto": "En una hipoteca variable pagas el euríbor más un diferencial, y la cuota se revisa cada seis o doce meses.",
-  "oido": "En una hipoteca variable paga el eurívor más un diferencial y la cuota se revisa cada seis o doce meses."
+  "oido": "En una hipoteca variable pagues el euribor más un diferencial y la cuota se revisa cada seis o doce meses."
  },
  {
   "e": 4,
   "i": 1,
-  "parecido": 0.925,
+  "parecido": 0.95,
   "texto": "El euríbor estuvo en negativo en dos mil veintiuno, pasó del cuatro por ciento en dos mil veintitrés, bajó cerca del dos en dos mil veinticinco y a finales de dos mil veintiséis ronda el tres coma tres.",
-  "oido": "El Eurívor estuvo en negativo en 2021, pasó del 4% en 2023, bajó cerca del 2% en 2025 y a finales de 2026 ronda el 3,3%."
+  "oido": "El Euribor estuvo en negativo en 2021, pasó del 4% en 2023, bajó cerca del 2% en 2025 y a finales de 2026 ronda el 3,3%."
  },
  {
   "e": 4,
   "i": 2,
   "parecido": 1.0,
   "texto": "Con la variable asumes tú ese vaivén; con la fija lo asume el banco y te lo cobra; la mixta es fija unos años y luego variable.",
-  "oido": "Con la variable asumes tú ese vaivén, con la fija lo asume el banco y te lo cobra, la mixta es fija unos años y luego variable."
+  "oido": "Con la variable asumes tú ese vaivén. Con la fija, lo asume el banco y te lo cobra. La mixta es fija unos años y luego variable."
  },
  {
   "e": 4,
@@ -137,7 +137,7 @@
   "i": 1,
   "parecido": 1.0,
   "texto": "El primer año pagas unos doce mil ciento cuarenta euros, y casi sesenta de cada cien son intereses.",
-  "oido": "El primer año pagas unos 12.140 euros y casi 60 de cada 100 son intereses."
+  "oido": "El primer año pagas unos 12.140 euros, y casi 60 de cada 100 son intereses."
  },
  {
   "e": 5,
@@ -149,9 +149,9 @@
  {
   "e": 5,
   "i": 3,
-  "parecido": 1.0,
+  "parecido": 0.9,
   "texto": "Ojo con las vinculaciones: el seguro o la nómina que te abaratan el tipo también cuestan su dinero cada año.",
-  "oido": "Ojo con las vinculaciones, el seguro o la nómina que te abaratan el tipo también cuestan su dinero cada año."
+  "oido": "con las vinculaciones. El seguro o la nómina que te abaratan el tipo también cuesta en su dinero cada año."
  },
  {
   "e": 6,
@@ -170,44 +170,44 @@
  {
   "e": 6,
   "i": 2,
-  "parecido": 0.985,
+  "parecido": 0.971,
   "texto": "Comprando, lo que no recuperas el primer año son intereses, impuesto de bienes inmuebles, comunidad, seguro, mantenimiento y lo que dejarían de rendir tus ochenta y un mil euros a un tres por ciento.",
-  "oido": "Comprando lo que no recuperas el primer año son intereses, impuesto de bienes inmuebles, comunidad, seguro, mantenimiento y lo que dejarían de rendir tus 80 y 1000 euros a un 3%."
+  "oido": "Comprando, lo que no recuperas el primer año son intereses, impuesto de bienes inmuebles, comunidad, seguro, mantenimiento y lo que dejarían de rendir tus 81.000€ a un 3%."
  },
  {
   "e": 6,
   "i": 3,
   "parecido": 0.96,
   "texto": "Sale casi lo mismo, pero comprar exige pagar antes veintiún mil euros de impuesto y gastos, que solo se diluyen si te quedas muchos años.",
-  "oido": "Sale casi lo mismo, pero comprar exige pagar antes 21.000 euros de impuesto y gastos, que solo se diluyen si te quedas muchos años."
+  "oido": "sale casi lo mismo, pero comprar exige pagar antes 21.000 euros de impuesto y gastos, que solo se diluyen si te quedas muchos años."
  },
  {
   "e": 7,
   "i": 0,
   "parecido": 1.0,
-  "texto": "Ahora como inversor: doce mil setecientos veinte euros sobre trescientos mil son un cuatro coma dos por ciento bruto, en línea con lo que publica idealista para Madrid.",
-  "oido": "Ahora como inversor, 12.720 euros sobre 300.000 son un 4,2% bruto, en línea con lo que publica Idealista para Madrid."
+  "texto": "Ahora como inversor: doce mil setecientos veinte euros sobre trescientos mil son un cuatro coma dos por ciento bruto, algo por debajo del cuatro coma siete que publica idealista para Madrid.",
+  "oido": "Ahora como inversor, doce mil setecientos veinte euros sobre trescientos mil son un cuatro coma dos por ciento bruto, algo por debajo del cuatro coma siete que publica idealista para Madrid."
  },
  {
   "e": 7,
   "i": 1,
-  "parecido": 0.964,
+  "parecido": 1.0,
   "texto": "Resta un mes vacío, impuesto de bienes inmuebles, comunidad, seguro de impago y reparaciones, y divide entre todo lo que pusiste: queda un dos coma nueve por ciento.",
-  "oido": "Presta un mes vacío, impuesto de bienes inmuebles, comunidad, seguro de impago y reparaciones y divide entre todo lo que pusiste. Queda un 2,9%."
+  "oido": "Resta un mes vacío, impuesto de bienes inmuebles, comunidad, seguro de impago y reparaciones, y divide entre todo lo que pusiste. Queda un 2,9%."
  },
  {
   "e": 7,
   "i": 2,
-  "parecido": 0.943,
+  "parecido": 1.0,
   "texto": "Si alquilas como vivienda habitual, Hacienda te deja deducir la amortización y reducir parte del rendimiento; con una reducción del cincuenta por ciento y un tipo marginal del treinta, quedas en un dos coma seis.",
-  "oido": "Si alquilas como vivienda habitual, haciéndate deja de deducir la amortización y reducir parte del rendimiento, con una reducción del 50% y un tipo marginal del 30, quedas en un 2,6."
+  "oido": "Si alquilas como vivienda habitual, Hacienda te deja deducir la amortización y reducir parte del rendimiento. Con una reducción del 50% y un tipo marginal del 30, quedas en un 2,6."
  },
  {
   "e": 7,
   "i": 3,
   "parecido": 1.0,
   "texto": "Y eso sin derramas, sin un inquilino que deje de pagar y sin contar tus horas.",
-  "oido": "Y eso sin derramas, sin un inquilino que deje de pagar y sin contar tus horas."
+  "oido": "y eso sin derramas, sin un inquilino que deje de pagar y sin contar tus horas."
  },
  {
   "e": 8,
@@ -221,14 +221,14 @@
   "i": 1,
   "parecido": 1.0,
   "texto": "Entre dos mil siete y dos mil catorce, la vivienda en España cayó un treinta y siete por ciento según el Banco de España, y un cuarenta y cinco descontando la inflación.",
-  "oido": "Entre 2007 y 2014, la vivienda en España cayó un 37% según el Banco de España y un 45 descontando la inflación."
+  "oido": "Entre 2007 y 2014, la vivienda en España cayó un 37% según el Banco de España, y un 45 descontando la inflación."
  },
  {
   "e": 8,
   "i": 2,
   "parecido": 0.947,
   "texto": "En nuestro ejemplo, esa caída serían ciento once mil euros: más que los ochenta y un mil que pusiste.",
-  "oido": "En nuestro ejemplo esa caída serían 111 mil euros, más que los 81 mil que pusiste."
+  "oido": "En nuestro ejemplo esa caída serían 111.000 euros, más que los 81.000 que pusiste."
  },
  {
   "e": 8,
@@ -242,21 +242,21 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "Hay formas de tener ladrillo sin comprar un piso.",
-  "oido": "Hay formas de tener ladrillo sin comprar un piso."
+  "oido": "hay formas de tener ladrillo sin comprar un piso."
  },
  {
   "e": 9,
   "i": 1,
-  "parecido": 0.818,
+  "parecido": 0.879,
   "texto": "Las socimis, que fuera llaman reits, son inmobiliarias cotizadas obligadas a repartir buena parte de sus beneficios; con un fondo o un e te efe tienes cientos de edificios y vendes en un día.",
-  "oido": "Las osimis, que fuera Yaman Raids, son inmobiliarias cotizadas obligadas a repartir buena parte de sus beneficios. Con un fondo o un ETF tiene cientos de edificios y vendes en un día."
+  "oido": "Las ozimis, que fuera llaman raids, son inmobiliarias cotizadas obligadas a repartir buena parte de sus beneficios. Con un fondo o un ETF, tienes cientos de edificios y vendes en un día."
  },
  {
   "e": 9,
   "i": 2,
-  "parecido": 0.923,
+  "parecido": 1.0,
   "texto": "Eso sí, cotizan, y en una crisis pueden caer tanto como la bolsa.",
-  "oido": "Esos sí cotizan y en una crisis pueden caer tanto como la bolsa."
+  "oido": "Eso sí, cotizan, y en una crisis pueden caer tanto como la bolsa."
  },
  {
   "e": 9,
@@ -284,14 +284,14 @@
   "i": 2,
   "parecido": 1.0,
   "texto": "Si tienes hasta treinta y cinco años, el Estado avala hasta un veinte por ciento del préstamo a través del Instituto de Crédito Oficial, y la línea está prorrogada hasta finales de dos mil veintisiete.",
-  "oido": "Si tienes hasta 35 años, el estado avala hasta un 20% del préstamo a través del Instituto de Crédito Oficial, y la línea está prorrogada hasta finales de 2027."
+  "oido": "Si tienes hasta 35 años, el estado avala hasta un 20% del préstamo a través del Instituto de Crédito Oficial y la línea está prorrogada hasta finales de 2027."
  },
  {
   "e": 10,
   "i": 3,
-  "parecido": 0.828,
+  "parecido": 1.0,
   "texto": "Ese aval te ayuda con la entrada, no con los impuestos, y significa más deuda.",
-  "oido": "Se abalte ayuda con la entrada, no con los impuestos y significa más deuda."
+  "oido": "Ese aval te ayuda con la entrada, no con los impuestos, y significa más deuda."
  },
  {
   "e": 11,
@@ -305,7 +305,7 @@
   "i": 1,
   "parecido": 1.0,
   "texto": "Primero decide dónde quieres vivir y cuánto tiempo; después deja que los números digan si compras o alquilas.",
-  "oido": "Primero decide dónde quieres vivir y cuánto tiempo, después deja que los números digan si compras o alquilas."
+  "oido": "Primero decide dónde quieres vivir y cuánto tiempo. Después, deja que los números digan si compras o alquilas."
  },
  {
   "e": 11,
@@ -340,13 +340,13 @@
   "i": 3,
   "parecido": 1.0,
   "texto": "Tres: si inviertes en ladrillo, mira la rentabilidad neta y la liquidez, no el precio soñado de reventa.",
-  "oido": "Tres, si inviertes en ladrillo, mira la rentabilidad neta y la liquidez, no el precio soñado de reventa."
+  "oido": "3. Si inviertes en ladrillo, mira la rentabilidad neta y la liquidez. No el precio soñado de reventa."
  },
  {
   "e": 12,
   "i": 4,
-  "parecido": 0.929,
+  "parecido": 0.966,
   "texto": "Tu tarea: haz estas cuentas con el piso que te gustaría, en media hora.",
-  "oido": "Tu tarea hace estas cuentas con el piso que te gustaría en media hora."
+  "oido": "Si tu tarea, haz estas cuentas con el piso que te gustaría, en media hora."
  }
 ]

@@ -10,7 +10,7 @@
           "modulo": 1,
           "titulo": "Tu mapa del dinero",
           "idea": "Aprende a leer tu nómina, repartirla y pagarte primero, para decidir qué hacer antes de invertir un solo euro.",
-          "duracion": 299,
+          "duracion": 303,
           "disponible": true,
           "audio": true
         },
@@ -19,7 +19,7 @@
           "modulo": 1,
           "titulo": "Inflación e interés compuesto",
           "idea": "Entiende cómo la inflación se come el dinero parado y cómo el tiempo y las comisiones deciden cuánto crece el que invierte.",
-          "duracion": 288,
+          "duracion": 284,
           "disponible": true,
           "audio": true
         },
@@ -28,7 +28,7 @@
           "modulo": 1,
           "titulo": "Riesgo, rentabilidad y diversificación",
           "idea": "Distingue el riesgo que se aguanta del que se evita y decide cuánto riesgo te corresponde según tu horizonte y tu estómago.",
-          "duracion": 302,
+          "duracion": 309,
           "disponible": true,
           "audio": true
         }
@@ -43,7 +43,7 @@
           "modulo": 2,
           "titulo": "Cuentas, depósitos, Letras del Tesoro y Fondo de Garantía",
           "idea": "Dónde aparcar el dinero que no puedes arriesgar: sin pagar comisiones, comparando por TAE, dentro de la garantía de 100.000 € y sabiendo comprar Letras sin intermediarios.",
-          "duracion": 355,
+          "duracion": 351,
           "disponible": true,
           "audio": true
         },
@@ -52,7 +52,7 @@
           "modulo": 2,
           "titulo": "Lo que te venderán en la sucursal",
           "idea": "Tu banco gana dinero con lo que te vende: aprende a traducir cualquier producto a euros de coste, salida y garantía antes de firmar.",
-          "duracion": 316,
+          "duracion": 312,
           "disponible": true,
           "audio": true
         }
@@ -67,7 +67,7 @@
           "modulo": 3,
           "titulo": "Fondos indexados y ETF",
           "idea": "Comprar el mercado entero con costes mínimos suele ganar a casi todos los gestores; aprende a elegir fondo, plataforma y formato en España.",
-          "duracion": 326,
+          "duracion": 316,
           "disponible": true,
           "audio": true
         },
@@ -76,7 +76,7 @@
           "modulo": 3,
           "titulo": "Acciones, bonos y cómo armar una cartera",
           "idea": "Qué son acciones y bonos, por qué no elegir valores sueltos y cómo repartir tu dinero según tu horizonte y las caídas que puedes aguantar.",
-          "duracion": 332,
+          "duracion": 328,
           "disponible": true,
           "audio": true
         },
@@ -85,7 +85,7 @@
           "modulo": 3,
           "titulo": "Fiscalidad del inversor en España (y Madrid)",
           "idea": "Cuánto y cuándo tributan tus inversiones en 2026, y cómo decidir entre vender, traspasar o compensar pérdidas para pagar lo justo.",
-          "duracion": 338,
+          "duracion": 327,
           "disponible": true,
           "audio": true
         }
@@ -100,7 +100,7 @@
           "modulo": 4,
           "titulo": "Vivienda en Madrid: comprar, alquilar o invertir",
           "idea": "Tu casa es consumo antes que inversión: calcula la entrada real, la cuota prudente y el coste que no recuperas antes de decidir si compras, alquilas o metes dinero en ladrillo.",
-          "duracion": 364,
+          "duracion": 359,
           "disponible": true,
           "audio": true
         },
@@ -109,7 +109,7 @@
           "modulo": 4,
           "titulo": "Alternativos: coleccionables, oro, cripto y crowdfunding",
           "idea": "Los alternativos pueden ser una pasión, pero no dan renta y cuestan mucho entrar y salir: trátalos como un satélite pequeño de dinero que puedas perder y pásalos por cinco preguntas antes de comprar.",
-          "duracion": 375,
+          "duracion": 363,
           "disponible": true,
           "audio": true
         }
@@ -124,7 +124,7 @@
           "modulo": 5,
           "titulo": "Lo que valía la pena y ya no (y lo que ahora sí)",
           "idea": "Las reglas del dinero cambian cada pocos años; si sabes cuáles caducan y cuáles no, revisas tu plan una vez al año en lugar de heredar el de tus padres.",
-          "duracion": 305,
+          "duracion": 295,
           "disponible": true,
           "audio": true
         },
@@ -133,7 +133,7 @@
           "modulo": 5,
           "titulo": "Conceptos transversales y casos de éxito y fracaso",
           "idea": "Un puñado de ideas (caja, margen, deuda, liquidez, incentivos) explican por qué prosperan unos negocios y se hunden otros, y te sirven para decidir en tu propio bolsillo.",
-          "duracion": 300,
+          "duracion": 291,
           "disponible": true,
           "audio": true
         },

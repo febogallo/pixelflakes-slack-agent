@@ -4,28 +4,28 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "Tienes diez mil euros en una cuenta que no paga nada.",
-  "oido": "Tienes 10.000 euros en una cuenta que no paga nada."
+  "oido": "tienes 10.000 euros en una cuenta que no paga nada."
  },
  {
   "e": 0,
   "i": 1,
   "parecido": 1.0,
   "texto": "Entre diciembre de dos mil veintiuno y diciembre de dos mil veinticinco, esos diez mil euros han perdido más de mil trescientos euros de poder de compra, sin que nadie tocara tu cuenta.",
-  "oido": "Entre diciembre de 2021 y diciembre de 2025, esos 10.000 euros han perdido más de 1.300 euros de poder de compra, sin que nadie tocará tu cuenta."
+  "oido": "Entre diciembre de 2021 y diciembre de 2025, esos 10.000 euros han perdido más de 1.300 euros de poder de compra, sin que nadie tocara tu cuenta."
  },
  {
   "e": 0,
   "i": 2,
   "parecido": 1.0,
   "texto": "Hoy vemos las dos fuerzas que mueven tu dinero en silencio: la inflación, que lo erosiona, y el interés compuesto, que bien usado lo multiplica.",
-  "oido": "Hoy vemos las dos fuerzas que mueven tu dinero en silencio, la inflación que lo erosiona y el interés compuesto que bien usado lo multiplica."
+  "oido": "Hoy vemos las dos fuerzas que mueven tu dinero en silencio, la inflación, que lo erosiona, y el interés compuesto, que bien usado lo multiplica."
  },
  {
   "e": 1,
   "i": 0,
   "parecido": 1.0,
   "texto": "La inflación es la subida general de los precios. En España la mide el Instituto Nacional de Estadística con el índice de precios de consumo.",
-  "oido": "La inflación es la subida general de los precios. En España la mide el Instituto Nacional de Estadística con el índice de precios de consumo."
+  "oido": "La inflación es la subida general de los precios. En España la mide el Instituto Nacional de Estadística con el Índice de Precios de Consumo."
  },
  {
   "e": 1,
@@ -53,7 +53,7 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "Encadenados, esos cuatro años suman una subida de precios de algo más del quince por ciento.",
-  "oido": "Encadenados, esos 4 años suman una subida de precios de algo más del 15%."
+  "oido": "Encadenados. Esos 4 años suman una subida de precios de algo más del 15%."
  },
  {
   "e": 2,
@@ -67,56 +67,56 @@
   "i": 2,
   "parecido": 1.0,
   "texto": "Dicho al revés: tus diez mil euros quietos compran lo que entonces se compraba con ocho mil seiscientos setenta y cinco.",
-  "oido": "Dicho al revés, tus 10.000 euros quietos compran lo que entonces se compraba con 8.675."
+  "oido": "dicho al revés. Tus 10.000 euros quietos compran lo que entonces se compraba con 8.675."
  },
  {
   "e": 3,
   "i": 0,
-  "parecido": 1.0,
+  "parecido": 0.952,
   "texto": "Supón ahora que la inflación se queda en el dos por ciento anual, que es el objetivo del Banco Central Europeo.",
-  "oido": "Supon ahora que la inflación se queda en el 2% anual, que es el objetivo del Banco Central Europeo."
+  "oido": "Supone ahora que la inflación se queda en el 2% anual, que es el objetivo del Banco Central Europeo."
  },
  {
   "e": 3,
   "i": 1,
   "parecido": 1.0,
   "texto": "En diez años, tus diez mil euros compran lo que hoy compran unos ocho mil doscientos.",
-  "oido": "En 10 años tus 10.000 euros compran lo que hoy compran unos 8.200."
+  "oido": "En 10 años, tus 10.000 euros compran lo que hoy compran unos 8.200."
  },
  {
   "e": 3,
   "i": 2,
-  "parecido": 1.0,
-  "texto": "En treinta, lo que hoy compran unos cinco mil quinientos. La mitad, sin que el saldo baje ni un euro.",
-  "oido": "En 30, lo que hoy compran unos 5.500, la mitad sin que el saldo baje ni un euro."
+  "parecido": 0.913,
+  "texto": "En treinta, lo que hoy compran unos cinco mil quinientos. Poco más de la mitad, sin que el saldo baje ni un euro.",
+  "oido": "30 lo que hoy compra en unos 5.500 poco más de la mitad sin que el saldo baje ni un euro"
  },
  {
   "e": 3,
   "i": 3,
   "parecido": 1.0,
   "texto": "Por eso el dinero parado no es seguro: lo es en euros, no en lo que puedes comprar con ellos.",
-  "oido": "Por eso el dinero parado no es seguro, lo es en euros no en lo que puedes comprar con ellos."
+  "oido": "Por eso el dinero parado no es seguro, lo es en euros, no en lo que puedes comprar con ellos."
  },
  {
   "e": 4,
   "i": 0,
-  "parecido": 1.0,
+  "parecido": 0.977,
   "texto": "Ahora, la parte buena. Imagina diez mil euros al cinco por ciento anual. Es un ejemplo, no la promesa de nadie.",
-  "oido": "Ahora, la parte buena. Imagina 10.000 euros al 5% anual. Es un ejemplo, no la promesa de nadie."
+  "oido": "Ahora, la parte buena. Imagina 10.000 euros al 5% anual. Es un ejemplo, no a la promesa de nadie."
  },
  {
   "e": 4,
   "i": 1,
   "parecido": 1.0,
   "texto": "Con interés simple cobras quinientos euros cada año, siempre sobre los diez mil iniciales. A los treinta años tienes veinticinco mil.",
-  "oido": "Con interés simple cobras 500 euros cada año, siempre sobre los 10.000 iniciales. A los 30 años tienes 25.000."
+  "oido": "Con interés simple cobras 500 euros cada año, siempre sobre los 10.000 iniciales, a los 30 años tienes 25.000."
  },
  {
   "e": 4,
   "i": 2,
   "parecido": 1.0,
   "texto": "Con interés compuesto reinviertes lo que ganas, y los intereses empiezan a generar intereses.",
-  "oido": "Con interés compuesto reinviertes lo que ganas y los intereses empiezan a generar intereses."
+  "oido": "Con interés compuesto, reinviertes lo que ganas y los intereses empiezan a generar intereses."
  },
  {
   "e": 4,
@@ -142,9 +142,9 @@
  {
   "e": 5,
   "i": 2,
-  "parecido": 0.647,
+  "parecido": 0.828,
   "texto": "Al dos por ciento, treinta y seis años. Al cuatro, dieciocho. Al seis, doce.",
-  "oido": "al 2,36% al 4,18%, al 6,12%."
+  "oido": "al 2,36 años, al 4,18, al 6,12."
  },
  {
   "e": 5,
@@ -172,7 +172,7 @@
   "i": 2,
   "parecido": 1.0,
   "texto": "Marta habrá puesto noventa y seis mil euros; Pablo, setenta y dos mil. Veinticuatro mil de diferencia.",
-  "oido": "Marta habrá puesto 96 mil euros, Pablo 72 mil, 24 mil de diferencia."
+  "oido": "Marta habrá puesto 96.000 euros, Pablo 72.000, 24.000 de diferencia."
  },
  {
   "e": 6,
@@ -186,28 +186,28 @@
   "i": 4,
   "parecido": 1.0,
   "texto": "Esos diez primeros años valen más de ciento treinta mil euros. El tiempo pesa más que la cantidad.",
-  "oido": "Esos 10 primeros años valen más de 130.000 euros, el tiempo pesa más que la cantidad."
+  "oido": "Esos 10 primeros años valen más de 130.000 euros. El tiempo pesa más que la cantidad."
  },
  {
   "e": 6,
   "i": 5,
   "parecido": 1.0,
   "texto": "Y no hace falta empezar con mucho: hace falta empezar.",
-  "oido": "Y no hace falta empezar con mucho, hace falta empezar."
+  "oido": "Y no hace falta empezar con mucho. Hace falta empezar."
  },
  {
   "e": 7,
   "i": 0,
   "parecido": 1.0,
   "texto": "Hay un tercer enemigo, silencioso: las comisiones.",
-  "oido": "Hay un tercer enemigo silencioso, las comisiones."
+  "oido": "Hay un tercer enemigo, silencioso, las comisiones."
  },
  {
   "e": 7,
   "i": 1,
   "parecido": 1.0,
   "texto": "Mismos doscientos euros al mes durante treinta años y mismo cinco por ciento antes de costes. Solo cambia la comisión anual del producto.",
-  "oido": "Mismos 200 euros al mes durante 30 años y mismo 5% antes de costes. Sólo cambia la comisión anual del producto."
+  "oido": "mismos 200 euros al mes durante 30 años y mismo 5% antes de costes. Sólo cambia la comisión anual del producto."
  },
  {
   "e": 7,
@@ -219,9 +219,9 @@
  {
   "e": 7,
   "i": 3,
-  "parecido": 0.93,
+  "parecido": 1.0,
   "texto": "Con una comisión del uno coma cinco por ciento acabas con unos ciento veinticinco mil ochocientos setenta euros. Con una del cero coma dos, unos ciento cincuenta y siete mil cuatrocientos cuarenta y cinco.",
-  "oido": "Con una comisión del 1,5% a cabas con unos 125.870 euros, con una del 0,2% unos 150 y 7.445."
+  "oido": "Con una comisión del 1,5% acabas con unos 125.870 euros, con una del 0,2, unos 157.445."
  },
  {
   "e": 7,
@@ -235,7 +235,7 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "Última pieza: rentabilidad nominal y rentabilidad real. La nominal es la que te anuncian. La real es lo que queda después de restar la inflación.",
-  "oido": "Última pieza, rentabilidad nominal y rentabilidad real. La nominal es la que te anuncian. La real es lo que queda después de restar la inflación."
+  "oido": "Última pieza, rentabilidad nominal y rentabilidad real. La nominal es la que te anuncian, la real es lo que queda después de restar la inflación."
  },
  {
   "e": 8,
@@ -249,7 +249,7 @@
   "i": 2,
   "parecido": 1.0,
   "texto": "Y ojo: los intereses tributan, así que la rentabilidad real es aún menor. Lo vemos en la lección de fiscalidad.",
-  "oido": "Y ojo, los intereses tributan, así que la rentabilidad real es aún menor. Lo vemos en la lección de fiscalidad."
+  "oido": "y, ojo, los intereses tributan, así que la rentabilidad real es aún menor. Lo vemos en la lección de fiscalidad."
  },
  {
   "e": 8,
@@ -270,14 +270,14 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "Tres principios para llevarte.",
-  "oido": "tres principios para llevarte."
+  "oido": "Tres principios para llevarte."
  },
  {
   "e": 10,
   "i": 1,
   "parecido": 1.0,
   "texto": "Uno: el dinero parado pierde poder de compra todos los años.",
-  "oido": "Uno, el dinero parado pierde poder de compra todos los años."
+  "oido": "1. El dinero parado pierde poder de compra todos los años."
  },
  {
   "e": 10,
@@ -298,6 +298,6 @@
   "i": 4,
   "parecido": 1.0,
   "texto": "Tu tarea: entra en la web del Instituto Nacional de Estadística, mira la última inflación anual y compárala con lo que paga tu cuenta. Calcula en euros cuánto poder de compra pierdes al año.",
-  "oido": "Tu tarea entra en la web del Instituto Nacional de Estadística, mira la última inflación anual y compárala con lo que paga tu cuenta. Calcula en euros cuánto poder de compra pierdes al año."
+  "oido": "Tu tarea Entra en la web del Instituto Nacional de Estadística Mira la última inflación anual y compárala con lo que paga tu cuenta Calcula en euros cuánto poder de compra pierdes al año"
  }
 ]

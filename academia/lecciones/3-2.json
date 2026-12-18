@@ -176,7 +176,7 @@
       "tipo": "barras",
       "chip": "Caídas posibles",
       "narracion": [
-        "Pon números a tu estómago con el peor año natural de cada mezcla, según Vanguard, con bolsa y bonos de Estados Unidos en dólares desde mil novecientos veintiocho.",
+        "Pon números a tu estómago con el peor año natural de cada mezcla, según Vanguard, con carteras en dólares, sobre todo de bolsa y bonos de Estados Unidos, desde mil novecientos veintiocho.",
         "Una cartera de ochenta por ciento en bolsa y veinte en bonos llegó a perder un treinta y cinco por ciento en un año; una sesenta cuarenta, casi un veintisiete; una cuarenta sesenta, cerca de un diecinueve.",
         "Y dentro de un año la caída puede ser aún mayor que la del cierre. Si con cien mil euros no podrías ver sesenta y cinco mil sin vender, el ochenta veinte no es para ti.",
         "Como regla orientativa, el dinero que necesitarás en menos de cinco años no debería estar en bolsa."
@@ -210,7 +210,7 @@
             "en": 1
           }
         ],
-        "nota": "Vanguard: bolsa y bonos de EE. UU., en dólares. Orientativo"
+        "nota": "Vanguard: bolsa y bonos, sobre todo de EE. UU., en dólares. Orientativo"
       }
     },
     {
@@ -400,7 +400,7 @@
   },
   "caso_madrid": {
     "titulo": "Marta y Diego, Alcalá de Henares: 70/30 con fondo de emergencia aparte",
-    "texto": "Marta (41) y Diego (39) viven en Alcalá de Henares con su hijo de cuatro años y gastan unos 2.500 € al mes. Tienen 30.000 € ahorrados. Primero apartan 15.000 € como fondo de emergencia (seis meses de gastos) en una cuenta remunerada. Los otros 15.000 € los invierten pensando en dentro de 20 años, y añaden 300 € al mes. Eligen un ejemplo de cartera 70/30 con tres fondos indexados: 60 % bolsa de países desarrollados, 10 % emergentes y 30 % renta fija en euros. Antes de decidir hicieron la cuenta con los datos históricos de Vanguard (bolsa y bonos de EE. UU.): una 60/40 perdió un 26,9 % en su peor año natural y una 80/20, un 35,1 %; con 15.000 €, eso supondría ver entre unos 4.000 y 5.300 € menos. Lo aceptan. Cada enero comprueban si alguna parte se ha desviado más de cinco puntos y, si es así, lo corrigen con un traspaso o con las nuevas aportaciones.",
+    "texto": "Marta (41) y Diego (39) viven en Alcalá de Henares con su hijo de cuatro años y gastan unos 2.500 € al mes. Tienen 30.000 € ahorrados. Primero apartan 15.000 € como fondo de emergencia (seis meses de gastos) en una cuenta remunerada. Los otros 15.000 € los invierten pensando en dentro de 20 años, y añaden 300 € al mes. Eligen un ejemplo de cartera 70/30 con tres fondos indexados: 60 % bolsa de países desarrollados, 10 % emergentes y 30 % renta fija en euros. Antes de decidir hicieron la cuenta con los datos históricos de Vanguard (bolsa y bonos, sobre todo de EE. UU.): una 60/40 perdió un 26,9 % en su peor año natural y una 80/20, un 35,1 %; con 15.000 €, eso supondría ver entre unos 4.000 y 5.300 € menos. Lo aceptan. Cada enero comprueban si alguna parte se ha desviado más de cinco puntos y, si es así, lo corrigen con un traspaso o con las nuevas aportaciones.",
     "numeros": [
       {
         "etiqueta": "Fondo de emergencia",
@@ -492,7 +492,7 @@
     "titular": "Reparte según tu horizonte y la caída que aguantas",
     "dato_gigante": {
       "valor": "−26,9 %",
-      "etiqueta": "peor año natural de una cartera 60/40 de EE. UU. en dólares (Vanguard, 1928-2025)"
+      "etiqueta": "peor año natural de una cartera 60/40 en dólares, sobre todo de EE. UU. (Vanguard, 1928-2025)"
     },
     "bloques": [
       {
@@ -504,7 +504,7 @@
         ]
       },
       {
-        "titulo": "Peor año natural (EE. UU., USD, 1928-2025)",
+        "titulo": "Peor año natural (sobre todo EE. UU., USD, 1928-2025)",
         "puntos": [
           "100 % bolsa: −43,3 %",
           "80/20: −35,1 %",
@@ -621,7 +621,7 @@
       "consultado": "2026-12"
     },
     {
-      "dato": "Página original de Vanguard con las carteras modelo (datos desde 1928, Morningstar a 31-12-2025)",
+      "dato": "Página original de Vanguard con las carteras modelo (datos desde 1928, Morningstar a 31-12-2025). Composición: bolsa 100 % EE. UU. hasta 1969 y 60 % EE. UU. / 40 % internacional desde 1970; bonos 100 % EE. UU. hasta 1990 y 70 % / 30 % internacional cubierto desde 1991",
       "fuente": "Vanguard, Investor education",
       "url": "https://investor.vanguard.com/investor-resources-education/education/model-portfolio-allocation",
       "consultado": "2026-12"

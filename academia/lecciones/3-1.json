@@ -698,6 +698,12 @@
       "fuente": "MSCI, ficha del índice MSCI World (USD), noviembre de 2026",
       "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb",
       "consultado": "2026-12"
+    },
+    {
+      "dato": "Sin retención en las ganancias por transmisión o reembolso de fondos cotizados (ETF), españoles o extranjeros (art. 75.3 del Reglamento del IRPF, tras el RD 249/2023)",
+      "fuente": "Agencia Tributaria, novedades del Real Decreto 249/2023",
+      "url": "https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2023/principales-novedades-real-decreto-249-abril.html",
+      "consultado": "2026-12"
     }
   ]
 }

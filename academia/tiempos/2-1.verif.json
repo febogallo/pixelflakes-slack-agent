@@ -3,8 +3,8 @@
   "e": 0,
   "i": 0,
   "parecido": 1.0,
-  "texto": "Si tienes doce mil euros parados en la cuenta corriente, tu banco puede sacarles unos trescientos euros al año, y tú, cero.",
-  "oido": "Si tienes 12.000 euros parados en la cuenta corriente, tu banco puede sacarles unos 300 euros al año y tu cero."
+  "texto": "Si tienes doce mil euros parados en la cuenta corriente, tu banco puede sacarles unos trescientos treinta euros al año, y tú, cero.",
+  "oido": "Si tienes 12.000 euros parados en la cuenta corriente, tu banco puede sacarles unos 330 euros al año. Y tú, cero."
  },
  {
   "e": 0,
@@ -25,28 +25,28 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "Un banco es, en esencia, un intermediario: recoge depósitos y los presta o los invierte.",
-  "oido": "Un banco es, en esencia, un intermediario, recoge depósitos y los presta o los invierte."
+  "oido": "Un banco es, en esencia, un intermediario. Recoge depósitos y los presta o los invierte."
  },
  {
   "e": 1,
   "i": 1,
-  "parecido": 0.944,
+  "parecido": 1.0,
   "texto": "Su negocio es el margen: lo que gana con tu dinero menos lo que te paga a ti.",
-  "oido": "Tu negocio es el margen, lo que gana con tu dinero menos lo que te paga a ti."
+  "oido": "Su negocio es el margen, lo que gana con tu dinero menos lo que te paga a ti."
  },
  {
   "e": 1,
   "i": 2,
   "parecido": 1.0,
-  "texto": "A mediados de diciembre de dos mil veintiséis, el Banco Central Europeo remunera los depósitos de los bancos al dos coma cinco por ciento.",
-  "oido": "A mediados de diciembre de 2026, el Banco Central Europeo remunera los depósitos de los bancos al 2,5%."
+  "texto": "Desde el veintitrés de diciembre de dos mil veintiséis, el Banco Central Europeo remunera los depósitos de los bancos al dos coma setenta y cinco por ciento.",
+  "oido": "Desde el 23 de diciembre de 2026, el Banco Central Europeo remunera los depósitos de los bancos al 2,75%."
  },
  {
   "e": 1,
   "i": 3,
-  "parecido": 1.0,
+  "parecido": 0.929,
   "texto": "Si tu cuenta te paga cero, todo ese diferencial se lo queda el banco.",
-  "oido": "Si tu cuenta te paga cero, todo ese diferencial se lo queda el banco."
+  "oido": "Si tu cuenta te paga cero, todo ese diferencial se lo queda al banco."
  },
  {
   "e": 2,
@@ -65,37 +65,37 @@
  {
   "e": 2,
   "i": 2,
-  "parecido": 1.0,
+  "parecido": 0.974,
   "texto": "Muchas entidades eximen del mantenimiento si domicilias la nómina o algunos recibos, y hay cuentas por internet sin comisiones.",
-  "oido": "Muchas entidades eximen del mantenimiento si domicilias la nómina o algunos recibos, y hay cuentas por internet sin comisiones."
+  "oido": "En muchas entidades eximen del mantenimiento, si domicilias la nómina o algunos recibos y hay cuentas por internet sin comisiones."
  },
  {
   "e": 2,
   "i": 3,
   "parecido": 1.0,
   "texto": "Y si no tienes otra cuenta en España, tienes derecho a una cuenta de pago básica: como máximo tres euros al mes, y gratis si estás en situación de vulnerabilidad.",
-  "oido": "Y si no tienes otra cuenta en España, tienes derecho a una cuenta de pago básica, como máximo 3 euros al mes y gratis si estás en situación de vulnerabilidad."
+  "oido": "Y si no tienes otra cuenta en España, tienes derecho a una cuenta de pago básica, como máximo 3 euros al mes, y gratis si estás en situación de vulnerabilidad."
  },
  {
   "e": 3,
   "i": 0,
-  "parecido": 0.692,
+  "parecido": 0.733,
   "texto": "Segunda decisión: compara siempre por la te a e, no por el te i ene.",
-  "oido": "Segunda decisión compara siempre por la TAE, no por el TIN."
+  "oido": "Segunda decisión. Compara siempre por la T a E, no por el T y N."
  },
  {
   "e": 3,
   "i": 1,
   "parecido": 0.857,
   "texto": "El te i ene es el interés pelado; la te a e tiene en cuenta cada cuánto te pagan y los gastos, y por eso sirve para comparar productos distintos.",
-  "oido": "El TIN es el interés pelado, la TEA tiene en cuenta cada cuanto te pagan y los gastos y por eso sirve para comparar productos distintos."
+  "oido": "El TIN es el interés pelado. La TAE tiene en cuenta cada cuánto te pagan y los gastos, y por eso sirve para comparar productos distintos."
  },
  {
   "e": 3,
   "i": 2,
-  "parecido": 0.842,
+  "parecido": 0.872,
   "texto": "Un tres por ciento nominal pagado cada mes equivale a una te a e del tres coma cero cuatro por ciento.",
-  "oido": "un 3% nominal pagado cada mes equivale a una TIDL 3,04%."
+  "oido": "Un 3% nominal pagado cada mes equivale a una TAE del 3,04%."
  },
  {
   "e": 3,
@@ -109,7 +109,7 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "Tercera decisión: lee las condiciones, porque el número grande casi nunca es lo que cobras.",
-  "oido": "Tercera decisión, lee las condiciones porque el número grande casi nunca es lo que cobras."
+  "oido": "Tercera decisión, lee las condiciones, porque el número grande casi nunca es lo que cobras."
  },
  {
   "e": 4,
@@ -121,30 +121,30 @@
  {
   "e": 4,
   "i": 2,
-  "parecido": 1.0,
+  "parecido": 0.944,
   "texto": "Cobras ciento cincuenta euros al año: en realidad, un uno coma veinticinco por ciento sobre tu saldo.",
-  "oido": "Cobras 150 euros al año. En realidad, un 1,25% sobre tu saldo."
+  "oido": "Cobras 150 euros al año. En realidad, un 1,25% sobre tu saldo. Un de."
  },
  {
   "e": 4,
   "i": 3,
   "parecido": 1.0,
   "texto": "Un depósito a un año al dos coma cinco por ciento te daría trescientos euros por el mismo dinero.",
-  "oido": "Un depósito a un año al 2,5% te daría 300 euros por el mismo dinero."
+  "oido": "un depósito a un año al 2,5% te daría 300 euros por el mismo dinero."
  },
  {
   "e": 4,
   "i": 4,
-  "parecido": 1.0,
+  "parecido": 0.947,
   "texto": "Mira también si exige nómina, si la oferta dura solo unos meses o si es solo para clientes nuevos.",
-  "oido": "Mira también si exige nómina, si la oferta dura solo unos meses o si es solo para clientes nuevos."
+  "oido": "Termina también si exige nómina, si la oferta dura solo unos meses o si es solo para clientes nuevos."
  },
  {
   "e": 5,
   "i": 0,
   "parecido": 1.0,
   "texto": "¿Qué se paga hoy? Esta es la foto de diciembre de dos mil veintiséis, y caduca rápido.",
-  "oido": "Que se paga hoy. Esta es la foto de diciembre de 2026 y caduca rápido."
+  "oido": "¿Qué se paga hoy? Esta es la foto de diciembre de 2026 y caduca rápido."
  },
  {
   "e": 5,
@@ -172,21 +172,21 @@
   "i": 4,
   "parecido": 1.0,
   "texto": "Para comprobarlo, mira las estadísticas del Banco de España y los comparadores independientes, y lee siempre la ficha del producto.",
-  "oido": "Para comprobarlo, mira las estadísticas del Banco de España y los comparadores independientes y lee siempre la ficha del producto."
+  "oido": "Para comprobarlo, mira las estadísticas del Banco de España y los Comparadores Independientes y lee siempre la ficha del producto."
  },
  {
   "e": 6,
   "i": 0,
   "parecido": 1.0,
   "texto": "¿Y si el banco quiebra? Para eso existe el fondo de garantía de depósitos.",
-  "oido": "Y si el banco quiebra, para eso existe el Fondo de Garantía de Depósitos."
+  "oido": "¿Y si el banco quiebra? Para eso existe el Fondo de Garantía de Depósitos."
  },
  {
   "e": 6,
   "i": 1,
   "parecido": 1.0,
   "texto": "Cubre hasta cien mil euros por titular y por entidad, sumando todas tus cuentas y depósitos en ese banco, y debe pagarte en siete días hábiles.",
-  "oido": "Cubre hasta 100.000 euros por titular y por entidad, sumando todas tus cuentas y depósitos en ese banco y debe pagarte en 7 días hábiles."
+  "oido": "Cubre hasta 100.000 euros por titular y por entidad, sumando todas tus cuentas y depósitos en ese banco, y debe pagarte en 7 días hábiles."
  },
  {
   "e": 6,
@@ -200,14 +200,14 @@
   "i": 3,
   "parecido": 1.0,
   "texto": "Ojo con los bancos de otros países de la Unión Europea que operan aquí: te protege el fondo de su país, con el mismo límite, pero tendrías que tratar con él.",
-  "oido": "Ojo con los bancos de otros países de la Unión Europea que operan aquí. Te protege el fondo de su país con el mismo límite, pero tendrías que tratar con él."
+  "oido": "Ojo con los bancos de otros países de la Unión Europea que operan aquí. Te protege el fondo de su país, con el mismo límite, pero tendrías que tratar con él."
  },
  {
   "e": 6,
   "i": 4,
   "parecido": 1.0,
   "texto": "Y no te protege de las caídas: si tus fondos o tus acciones pierden valor, esa pérdida es tuya, y los seguros tampoco son depósitos.",
-  "oido": "Y no te protege de las caídas. Si tus fondos o tus acciones pierden valor, esa pérdida es tuya y los seguros tampoco son depósitos."
+  "oido": "y no te protege de las caídas. Si tus fondos o tus acciones pierden valor, esa pérdida es tuya y los seguros tampoco son depósitos."
  },
  {
   "e": 7,
@@ -235,7 +235,7 @@
   "i": 3,
   "parecido": 1.0,
   "texto": "Haz una petición no competitiva: aceptas el tipo medio de la subasta, con un mínimo de mil euros.",
-  "oido": "Haz una petición no competitiva, aceptas el tipo medio de la subasta con un mínimo de mil euros."
+  "oido": "Haz una petición no competitiva, aceptas el tipo medio de la subasta, con un mínimo de mil euros."
  },
  {
   "e": 7,
@@ -247,23 +247,23 @@
  {
   "e": 8,
   "i": 0,
-  "parecido": 0.98,
+  "parecido": 0.941,
   "texto": "¿Cuánto rinden? En la subasta del uno de diciembre, la letra a doce meses salió a un tipo medio del tres coma cero siete por ciento.",
-  "oido": "Cuanto rinden, en la subasta del 1 de diciembre, la letra a 12 meses salió a un tipo medio del 3,07%."
+  "oido": "¿Cuánto rinde? En la subasta del 1 de diciembre, la letra a 12 meses salió a un tipo medio del 3,07%."
  },
  {
   "e": 8,
   "i": 1,
   "parecido": 1.0,
   "texto": "Con doce letras pagas unos once mil seiscientos treinta y dos euros y, un año después, cobras doce mil: unos trescientos sesenta y ocho euros de rendimiento.",
-  "oido": "Con 12 letras pagas unos 11.632 euros y un año después cobras 12.000, unos 368 euros de rendimiento."
+  "oido": "Con 12 letras pagas unos 11.632 euros y, un año después, cobras 12.000, unos 368 euros de rendimiento."
  },
  {
   "e": 8,
   "i": 2,
   "parecido": 0.958,
   "texto": "Ese rendimiento tributa en la base del ahorro, desde el diecinueve por ciento, y no te retienen nada: lo declaras tú en la renta.",
-  "oido": "Ese rendimiento tributa en la base del ahorro desde el 19% y no te retiene nada, lo declaras tú en la renta."
+  "oido": "Ese rendimiento tributa en la base del ahorro, desde el 19%, y no te retiene nada, lo declaras tú en la renta."
  },
  {
   "e": 8,
@@ -282,30 +282,30 @@
  {
   "e": 9,
   "i": 1,
-  "parecido": 0.966,
+  "parecido": 0.949,
   "texto": "Invierten en deuda a muy corto plazo y en depósitos, su rentabilidad sigue de cerca al tipo del Banco Central Europeo y puedes sacar el dinero en pocos días.",
-  "oido": "Invierten en deuda a muy corto plazo y en depósitos. Su rentabilidad sigue de cerca al tipo del banco central europeo y puede sacar el dinero en pocos días."
+  "oido": "invierten en deuda a un muy corto plazo y en depósitos. Su rentabilidad sigue de cerca al tipo del Banco Central Europeo y puede sacar el dinero en pocos días."
  },
  {
   "e": 9,
   "i": 2,
   "parecido": 1.0,
   "texto": "Pero el fondo de garantía de depósitos no los cubre, su valor puede moverse un poco y la comisión se come parte del rendimiento.",
-  "oido": "Pero el Fondo de Garantía de Depósitos no los cubre. Su valor puede moverse un poco y la comisión se come parte del rendimiento."
+  "oido": "Pero el fondo de garantía de depósitos no los cubre, su valor puede moverse un poco y la comisión se come parte del rendimiento."
  },
  {
   "e": 9,
   "i": 3,
   "parecido": 1.0,
   "texto": "A cambio, puedes traspasarlos a otro fondo sin pagar impuestos hasta que reembolses.",
-  "oido": "A cambio puedes traspasarlos a otro fondo sin pagar impuestos hasta que reembolses."
+  "oido": "A cambio, puedes traspasarlos a otro fondo sin pagar impuestos hasta que reembolses."
  },
  {
   "e": 10,
   "i": 0,
   "parecido": 1.0,
   "texto": "Pon cada cosa en su sitio: nada de esto sirve para hacerte rico, sirve para que tu dinero espere perdiendo lo menos posible frente a la inflación.",
-  "oido": "Pon cada cosa en su sitio. Nada de esto sirve para hacerte rico, sirve para que tu dinero espere perdiendo lo menos posible frente a la inflación."
+  "oido": "Pon cada cosa en su sitio. Nada de esto sirve para hacerte rico. Sirve para que tu dinero espere perdiendo lo menos posible frente a la inflación."
  },
  {
   "e": 10,
@@ -319,7 +319,7 @@
   "i": 2,
   "parecido": 1.0,
   "texto": "Cuenta remunerada, depósito, Letras o monetario, para el fondo de emergencia y para lo que vayas a gastar en uno o dos años.",
-  "oido": "Cuenta remunerada, depósito, letras o monetario para el fondo de emergencia y para lo que vayas a gastar en uno o dos años."
+  "oido": "Cuenta remunerada, depósito, letras o monetario, para el fondo de emergencia y para lo que vayas a gastar en 1 o 2 años."
  },
  {
   "e": 10,
@@ -340,41 +340,41 @@
   "i": 0,
   "parecido": 1.0,
   "texto": "Si te quedas con una sola idea, que sea esta.",
-  "oido": "Si te quedas con una sola idea que sea esta."
+  "oido": "Si te quedas con una sola idea, que sea esta."
  },
  {
   "e": 11,
   "i": 1,
-  "parecido": 1.0,
+  "parecido": 0.933,
   "texto": "El dinero seguro no está para crecer: está para esperar cobrando algo y sin sustos.",
-  "oido": "El dinero seguro no está para crecer, está para esperar cobrando algo y sin sustos."
+  "oido": "El dinero seguro no está para crecer, está para esperar cobrando algo y sin asustos."
  },
  {
   "e": 12,
   "i": 0,
   "parecido": 1.0,
   "texto": "Tres principios. Uno: no pagues por guardar tu dinero.",
-  "oido": "Tres principios, uno no pagues por guardar tu dinero."
+  "oido": "tres principios. Uno, no pagues por guardar tu dinero."
  },
  {
   "e": 12,
   "i": 1,
   "parecido": 0.833,
   "texto": "Dos: compara por la te a e y lee topes, plazos y condiciones.",
-  "oido": "2. Compara por la TEA y lee topes, plazos y condiciones."
+  "oido": "2. Compara por la TAE y lee topes, plazos y condiciones."
  },
  {
   "e": 12,
   "i": 2,
   "parecido": 1.0,
   "texto": "Tres: si tienes más de cien mil euros en una entidad, repártelos.",
-  "oido": "Tres si tienes más de 100 mil euros en una entidad repártelos."
+  "oido": "3. Si tienes más de 100.000 euros en una entidad, repártelos."
  },
  {
   "e": 12,
   "i": 3,
   "parecido": 1.0,
   "texto": "Tu tarea: mira cuánto te paga y te cobra tu cuenta, y compáralo con la última subasta de Letras.",
-  "oido": "Tu tarea, mira cuánto te paga y te cobra tu cuenta y compáralo con la última subasta de letras."
+  "oido": "Tu tarea. Mira cuánto te paga y te cobra tu cuenta y compáralo con la última subasta de letras."
  }
 ]
